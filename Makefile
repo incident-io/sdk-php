@@ -57,12 +57,15 @@ generate: openapi.json $(GENERATOR) ## Regenerate the client from the committed 
 	# model removed upstream would otherwise leave a stale class behind that
 	# the autoloader still finds.
 	rm -rf src .openapi-generator
+	# model_name is renamed because its getter, getModelName(), is already a
+	# method on every generated model. The JSON key stays model_name.
 	java -jar $(GENERATOR) generate \
 		--input-spec openapi.json \
 		--generator-name php-nextgen \
 		--output . \
 		--additional-properties=invokerPackage=IncidentIo,variableNamingConvention=camelCase,httpUserAgent=incident-io-sdk-php/dev \
 		--global-property=apiDocs=false,modelDocs=false,apiTests=false,modelTests=false \
+		--name-mappings model_name=deviceModelName \
 		> /tmp/openapi-generator.log 2>&1 || (tail -40 /tmp/openapi-generator.log && exit 1)
 	python3 scripts/fix_generated.py src openapi.json
 
