@@ -2115,7 +2115,6 @@ const IncidentIo\Model\AlertRoutesUpdateResultV3::DISCRIMINATOR
 const IncidentIo\Model\AlertRuleActionV3::DISCRIMINATOR
 const IncidentIo\Model\AlertRuleActionV3::TYPE_CREATE_INCIDENT
 const IncidentIo\Model\AlertRuleActionV3::TYPE_ESCALATE
-const IncidentIo\Model\AlertRuleActionV3::TYPE_INVESTIGATE
 const IncidentIo\Model\AlertRuleActionV3::TYPE_POST_MICROSOFT_TEAMS
 const IncidentIo\Model\AlertRuleActionV3::TYPE_POST_SLACK
 const IncidentIo\Model\AlertRuleBlockV3::DISCRIMINATOR

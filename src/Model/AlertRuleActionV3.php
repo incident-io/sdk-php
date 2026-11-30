@@ -34,7 +34,7 @@ use IncidentIo\ObjectSerializer;
 /**
  * AlertRuleActionV3 Class Doc Comment
  *
- * @description One action a branch takes. Set type, and the object of the same name with the action&#39;s parameters. An investigate action has no parameters.
+ * @description One action a branch takes. Set type, and the object of the same name with the action&#39;s parameters.
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
@@ -241,7 +241,6 @@ class AlertRuleActionV3 implements ModelInterface, ArrayAccess, JsonSerializable
     public const TYPE_POST_SLACK = 'post_slack';
     public const TYPE_POST_MICROSOFT_TEAMS = 'post_microsoft_teams';
     public const TYPE_CREATE_INCIDENT = 'create_incident';
-    public const TYPE_INVESTIGATE = 'investigate';
 
     /**
      * Gets allowable values of the enum
@@ -255,7 +254,6 @@ class AlertRuleActionV3 implements ModelInterface, ArrayAccess, JsonSerializable
             self::TYPE_POST_SLACK,
             self::TYPE_POST_MICROSOFT_TEAMS,
             self::TYPE_CREATE_INCIDENT,
-            self::TYPE_INVESTIGATE,
         ];
     }
 
