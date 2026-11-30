@@ -56,6 +56,7 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
+        'expiresAt' => '\DateTime',
         'gracePeriodMinutes' => 'int'
     ];
 
@@ -65,6 +66,7 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
+        'expiresAt' => 'date-time',
         'gracePeriodMinutes' => 'int64'
     ];
 
@@ -74,6 +76,7 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
+        'expiresAt' => false,
         'gracePeriodMinutes' => false
     ];
 
@@ -153,6 +156,7 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      * @var array<string, string>
      */
     protected static array $attributeMap = [
+        'expiresAt' => 'expires_at',
         'gracePeriodMinutes' => 'grace_period_minutes'
     ];
 
@@ -162,6 +166,7 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      * @var array<string, string>
      */
     protected static array $setters = [
+        'expiresAt' => 'setExpiresAt',
         'gracePeriodMinutes' => 'setGracePeriodMinutes'
     ];
 
@@ -171,6 +176,7 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      * @var array<string, string>
      */
     protected static array $getters = [
+        'expiresAt' => 'getExpiresAt',
         'gracePeriodMinutes' => 'getGracePeriodMinutes'
     ];
 
@@ -221,6 +227,7 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      */
     public function __construct(?array $data = null)
     {
+        $this->setIfExists('expiresAt', $data ?? [], null);
         $this->setIfExists('gracePeriodMinutes', $data ?? [], 30);
     }
 
@@ -271,6 +278,33 @@ class APIKeysRotatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
         return count($this->listInvalidProperties()) === 0;
     }
 
+
+    /**
+     * Gets expiresAt
+     *
+     * @return \DateTime|null
+     */
+    public function getExpiresAt(): ?\DateTime
+    {
+        return $this->container['expiresAt'];
+    }
+
+    /**
+     * Sets expiresAt
+     *
+     * @param \DateTime|null $expiresAt A new expiry for the API key. Leave it blank to keep its current expiry. It must be in the future and within your organization's maximum lifetime for API keys.
+     *
+     * @return $this
+     */
+    public function setExpiresAt(?\DateTime $expiresAt): static
+    {
+        if (is_null($expiresAt)) {
+            throw new InvalidArgumentException('non-nullable expiresAt cannot be null');
+        }
+        $this->container['expiresAt'] = $expiresAt;
+
+        return $this;
+    }
 
     /**
      * Gets gracePeriodMinutes

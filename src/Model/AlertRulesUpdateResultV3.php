@@ -1,6 +1,6 @@
 <?php
 /**
- * EscalationsShowPathResultV2
+ * AlertRulesUpdateResultV3
  *
  * PHP version 8.1
  *
@@ -32,14 +32,14 @@ use ReturnTypeWillChange;
 use IncidentIo\ObjectSerializer;
 
 /**
- * EscalationsShowPathResultV2 Class Doc Comment
+ * AlertRulesUpdateResultV3 Class Doc Comment
  *
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements ArrayAccess<string, mixed>
  */
-class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSerializable
+class AlertRulesUpdateResultV3 implements ModelInterface, ArrayAccess, JsonSerializable
 {
     public const DISCRIMINATOR = null;
 
@@ -48,7 +48,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      *
      * @var string
      */
-    protected static string $openAPIModelName = 'EscalationsShowPathResultV2';
+    protected static string $openAPIModelName = 'AlertRulesUpdateResultV3';
 
     /**
      * Array of property to type mappings. Used for (de)serialization
@@ -56,7 +56,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'escalationPath' => '\IncidentIo\Model\EscalationPathV2'
+        'alertRuleSet' => '\IncidentIo\Model\AlertRuleSetV3'
     ];
 
     /**
@@ -65,7 +65,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
-        'escalationPath' => null
+        'alertRuleSet' => null
     ];
 
     /**
@@ -74,7 +74,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
-        'escalationPath' => false
+        'alertRuleSet' => false
     ];
 
     /**
@@ -153,7 +153,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $attributeMap = [
-        'escalationPath' => 'escalation_path'
+        'alertRuleSet' => 'alert_rule_set'
     ];
 
     /**
@@ -162,7 +162,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $setters = [
-        'escalationPath' => 'setEscalationPath'
+        'alertRuleSet' => 'setAlertRuleSet'
     ];
 
     /**
@@ -171,7 +171,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $getters = [
-        'escalationPath' => 'getEscalationPath'
+        'alertRuleSet' => 'getAlertRuleSet'
     ];
 
     /**
@@ -221,7 +221,7 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
      */
     public function __construct(?array $data = null)
     {
-        $this->setIfExists('escalationPath', $data ?? [], null);
+        $this->setIfExists('alertRuleSet', $data ?? [], null);
     }
 
     /**
@@ -249,8 +249,8 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
     {
         $invalidProperties = [];
 
-        if ($this->container['escalationPath'] === null) {
-            $invalidProperties[] = "'escalationPath' can't be null";
+        if ($this->container['alertRuleSet'] === null) {
+            $invalidProperties[] = "'alertRuleSet' can't be null";
         }
         return $invalidProperties;
     }
@@ -265,28 +265,28 @@ class EscalationsShowPathResultV2 implements ModelInterface, ArrayAccess, JsonSe
 
 
     /**
-     * Gets escalationPath
+     * Gets alertRuleSet
      *
-     * @return \IncidentIo\Model\EscalationPathV2
+     * @return \IncidentIo\Model\AlertRuleSetV3
      */
-    public function getEscalationPath(): \IncidentIo\Model\EscalationPathV2
+    public function getAlertRuleSet(): \IncidentIo\Model\AlertRuleSetV3
     {
-        return $this->container['escalationPath'];
+        return $this->container['alertRuleSet'];
     }
 
     /**
-     * Sets escalationPath
+     * Sets alertRuleSet
      *
-     * @param \IncidentIo\Model\EscalationPathV2 $escalationPath escalationPath
+     * @param \IncidentIo\Model\AlertRuleSetV3 $alertRuleSet alertRuleSet
      *
      * @return $this
      */
-    public function setEscalationPath(\IncidentIo\Model\EscalationPathV2 $escalationPath): static
+    public function setAlertRuleSet(\IncidentIo\Model\AlertRuleSetV3 $alertRuleSet): static
     {
-        if (is_null($escalationPath)) {
-            throw new InvalidArgumentException('non-nullable escalationPath cannot be null');
+        if (is_null($alertRuleSet)) {
+            throw new InvalidArgumentException('non-nullable alertRuleSet cannot be null');
         }
-        $this->container['escalationPath'] = $escalationPath;
+        $this->container['alertRuleSet'] = $alertRuleSet;
 
         return $this;
     }

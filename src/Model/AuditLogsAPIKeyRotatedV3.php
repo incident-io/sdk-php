@@ -1,6 +1,6 @@
 <?php
 /**
- * EscalationsCreatePathPayloadV2
+ * AuditLogsAPIKeyRotatedV3
  *
  * PHP version 8.1
  *
@@ -32,14 +32,14 @@ use ReturnTypeWillChange;
 use IncidentIo\ObjectSerializer;
 
 /**
- * EscalationsCreatePathPayloadV2 Class Doc Comment
+ * AuditLogsAPIKeyRotatedV3 Class Doc Comment
  *
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements ArrayAccess<string, mixed>
  */
-class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, JsonSerializable
+class AuditLogsAPIKeyRotatedV3 implements ModelInterface, ArrayAccess, JsonSerializable
 {
     public const DISCRIMINATOR = null;
 
@@ -48,7 +48,7 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      *
      * @var string
      */
-    protected static string $openAPIModelName = 'EscalationsCreatePathPayloadV2';
+    protected static string $openAPIModelName = 'AuditLogsAPIKeyRotatedV3';
 
     /**
      * Array of property to type mappings. Used for (de)serialization
@@ -56,14 +56,13 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'kind' => 'string',
-        'name' => 'string',
-        'paramBindings' => 'array<string,\IncidentIo\Model\EngineParamBindingPayloadV2>',
-        'path' => '\IncidentIo\Model\EscalationPathNodePayloadV2[]',
-        'repeatConfig' => '\IncidentIo\Model\EscalationPathRepeatConfigV2',
-        'teamIds' => 'string[]',
-        'templateId' => 'string',
-        'workingHours' => '\IncidentIo\Model\WeekdayIntervalConfigV2[]'
+        'action' => 'string',
+        'actor' => '\IncidentIo\Model\AuditLogActorV2',
+        'context' => '\IncidentIo\Model\AuditLogEntryContextV2',
+        'metadata' => '\IncidentIo\Model\AuditLogAPIKeyExpiryMetadataV2',
+        'occurredAt' => '\DateTime',
+        'targets' => '\IncidentIo\Model\AuditLogTargetV2[]',
+        'version' => 'int'
     ];
 
     /**
@@ -72,14 +71,13 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
-        'kind' => null,
-        'name' => null,
-        'paramBindings' => null,
-        'path' => null,
-        'repeatConfig' => null,
-        'teamIds' => null,
-        'templateId' => null,
-        'workingHours' => null
+        'action' => null,
+        'actor' => null,
+        'context' => null,
+        'metadata' => null,
+        'occurredAt' => 'date-time',
+        'targets' => null,
+        'version' => 'int64'
     ];
 
     /**
@@ -88,14 +86,13 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
-        'kind' => false,
-        'name' => false,
-        'paramBindings' => false,
-        'path' => false,
-        'repeatConfig' => false,
-        'teamIds' => false,
-        'templateId' => false,
-        'workingHours' => false
+        'action' => false,
+        'actor' => false,
+        'context' => false,
+        'metadata' => false,
+        'occurredAt' => false,
+        'targets' => false,
+        'version' => false
     ];
 
     /**
@@ -174,14 +171,13 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $attributeMap = [
-        'kind' => 'kind',
-        'name' => 'name',
-        'paramBindings' => 'param_bindings',
-        'path' => 'path',
-        'repeatConfig' => 'repeat_config',
-        'teamIds' => 'team_ids',
-        'templateId' => 'template_id',
-        'workingHours' => 'working_hours'
+        'action' => 'action',
+        'actor' => 'actor',
+        'context' => 'context',
+        'metadata' => 'metadata',
+        'occurredAt' => 'occurred_at',
+        'targets' => 'targets',
+        'version' => 'version'
     ];
 
     /**
@@ -190,14 +186,13 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $setters = [
-        'kind' => 'setKind',
-        'name' => 'setName',
-        'paramBindings' => 'setParamBindings',
-        'path' => 'setPath',
-        'repeatConfig' => 'setRepeatConfig',
-        'teamIds' => 'setTeamIds',
-        'templateId' => 'setTemplateId',
-        'workingHours' => 'setWorkingHours'
+        'action' => 'setAction',
+        'actor' => 'setActor',
+        'context' => 'setContext',
+        'metadata' => 'setMetadata',
+        'occurredAt' => 'setOccurredAt',
+        'targets' => 'setTargets',
+        'version' => 'setVersion'
     ];
 
     /**
@@ -206,14 +201,13 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $getters = [
-        'kind' => 'getKind',
-        'name' => 'getName',
-        'paramBindings' => 'getParamBindings',
-        'path' => 'getPath',
-        'repeatConfig' => 'getRepeatConfig',
-        'teamIds' => 'getTeamIds',
-        'templateId' => 'getTemplateId',
-        'workingHours' => 'getWorkingHours'
+        'action' => 'getAction',
+        'actor' => 'getActor',
+        'context' => 'getContext',
+        'metadata' => 'getMetadata',
+        'occurredAt' => 'getOccurredAt',
+        'targets' => 'getTargets',
+        'version' => 'getVersion'
     ];
 
     /**
@@ -248,21 +242,6 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
         return self::$openAPIModelName;
     }
 
-    public const KIND_STANDALONE = 'standalone';
-    public const KIND_TEMPLATED = 'templated';
-
-    /**
-     * Gets allowable values of the enum
-     *
-     * @return string[]
-     */
-    public static function getKindAllowableValues()
-    {
-        return [
-            self::KIND_STANDALONE,
-            self::KIND_TEMPLATED,
-        ];
-    }
 
     /**
      * Associative array for storing property values
@@ -278,14 +257,13 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      */
     public function __construct(?array $data = null)
     {
-        $this->setIfExists('kind', $data ?? [], null);
-        $this->setIfExists('name', $data ?? [], null);
-        $this->setIfExists('paramBindings', $data ?? [], null);
-        $this->setIfExists('path', $data ?? [], null);
-        $this->setIfExists('repeatConfig', $data ?? [], null);
-        $this->setIfExists('teamIds', $data ?? [], null);
-        $this->setIfExists('templateId', $data ?? [], null);
-        $this->setIfExists('workingHours', $data ?? [], null);
+        $this->setIfExists('action', $data ?? [], null);
+        $this->setIfExists('actor', $data ?? [], null);
+        $this->setIfExists('context', $data ?? [], null);
+        $this->setIfExists('metadata', $data ?? [], null);
+        $this->setIfExists('occurredAt', $data ?? [], null);
+        $this->setIfExists('targets', $data ?? [], null);
+        $this->setIfExists('version', $data ?? [], null);
     }
 
     /**
@@ -313,11 +291,26 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
     {
         $invalidProperties = [];
 
-        if ($this->container['name'] === null) {
-            $invalidProperties[] = "'name' can't be null";
+        if ($this->container['action'] === null) {
+            $invalidProperties[] = "'action' can't be null";
         }
-        if ($this->container['path'] === null) {
-            $invalidProperties[] = "'path' can't be null";
+        if ($this->container['actor'] === null) {
+            $invalidProperties[] = "'actor' can't be null";
+        }
+        if ($this->container['context'] === null) {
+            $invalidProperties[] = "'context' can't be null";
+        }
+        if ($this->container['metadata'] === null) {
+            $invalidProperties[] = "'metadata' can't be null";
+        }
+        if ($this->container['occurredAt'] === null) {
+            $invalidProperties[] = "'occurredAt' can't be null";
+        }
+        if ($this->container['targets'] === null) {
+            $invalidProperties[] = "'targets' can't be null";
+        }
+        if ($this->container['version'] === null) {
+            $invalidProperties[] = "'version' can't be null";
         }
         return $invalidProperties;
     }
@@ -332,217 +325,190 @@ class EscalationsCreatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
 
 
     /**
-     * Gets kind
-     *
-     * @return string|null
-     */
-    public function getKind(): ?string
-    {
-        return $this->container['kind'];
-    }
-
-    /**
-     * Sets kind
-     *
-     * @param string|null $kind Whether this path carries its own nodes, or is built from an escalation path template.
-     *
-     * @return $this
-     */
-    public function setKind(?string $kind): static
-    {
-        if (is_null($kind)) {
-            throw new InvalidArgumentException('non-nullable kind cannot be null');
-        }
-        $this->container['kind'] = $kind;
-
-        return $this;
-    }
-
-    /**
-     * Gets name
+     * Gets action
      *
      * @return string
      */
-    public function getName(): string
+    public function getAction(): string
     {
-        return $this->container['name'];
+        return $this->container['action'];
     }
 
     /**
-     * Sets name
+     * Sets action
      *
-     * @param string $name The name of this escalation path, for the user's reference.
+     * @param string $action The type of log entry that this is
      *
      * @return $this
      */
-    public function setName(string $name): static
+    public function setAction(string $action): static
     {
-        if (is_null($name)) {
-            throw new InvalidArgumentException('non-nullable name cannot be null');
+        if (is_null($action)) {
+            throw new InvalidArgumentException('non-nullable action cannot be null');
         }
-        $this->container['name'] = $name;
+        $this->container['action'] = $action;
 
         return $this;
     }
 
     /**
-     * Gets paramBindings
+     * Gets actor
      *
-     * @return array<string,\IncidentIo\Model\EngineParamBindingPayloadV2>|null
+     * @return \IncidentIo\Model\AuditLogActorV2
      */
-    public function getParamBindings(): ?array
+    public function getActor(): \IncidentIo\Model\AuditLogActorV2
     {
-        return $this->container['paramBindings'];
+        return $this->container['actor'];
     }
 
     /**
-     * Sets paramBindings
+     * Sets actor
      *
-     * @param array<string,\IncidentIo\Model\EngineParamBindingPayloadV2>|null $paramBindings For a templated path, the values to bind to the template's declared parameters, keyed by parameter name.
+     * @param \IncidentIo\Model\AuditLogActorV2 $actor actor
      *
      * @return $this
      */
-    public function setParamBindings(?array $paramBindings): static
+    public function setActor(\IncidentIo\Model\AuditLogActorV2 $actor): static
     {
-        if (is_null($paramBindings)) {
-            throw new InvalidArgumentException('non-nullable paramBindings cannot be null');
+        if (is_null($actor)) {
+            throw new InvalidArgumentException('non-nullable actor cannot be null');
         }
-        $this->container['paramBindings'] = $paramBindings;
+        $this->container['actor'] = $actor;
 
         return $this;
     }
 
     /**
-     * Gets path
+     * Gets context
      *
-     * @return \IncidentIo\Model\EscalationPathNodePayloadV2[]
+     * @return \IncidentIo\Model\AuditLogEntryContextV2
      */
-    public function getPath(): array
+    public function getContext(): \IncidentIo\Model\AuditLogEntryContextV2
     {
-        return $this->container['path'];
+        return $this->container['context'];
     }
 
     /**
-     * Sets path
+     * Sets context
      *
-     * @param \IncidentIo\Model\EscalationPathNodePayloadV2[] $path The nodes that form the levels and branches of this escalation path.
+     * @param \IncidentIo\Model\AuditLogEntryContextV2 $context context
      *
      * @return $this
      */
-    public function setPath(array $path): static
+    public function setContext(\IncidentIo\Model\AuditLogEntryContextV2 $context): static
     {
-        if (is_null($path)) {
-            throw new InvalidArgumentException('non-nullable path cannot be null');
+        if (is_null($context)) {
+            throw new InvalidArgumentException('non-nullable context cannot be null');
         }
-        $this->container['path'] = $path;
+        $this->container['context'] = $context;
 
         return $this;
     }
 
     /**
-     * Gets repeatConfig
+     * Gets metadata
      *
-     * @return \IncidentIo\Model\EscalationPathRepeatConfigV2|null
+     * @return \IncidentIo\Model\AuditLogAPIKeyExpiryMetadataV2
      */
-    public function getRepeatConfig(): ?\IncidentIo\Model\EscalationPathRepeatConfigV2
+    public function getMetadata(): \IncidentIo\Model\AuditLogAPIKeyExpiryMetadataV2
     {
-        return $this->container['repeatConfig'];
+        return $this->container['metadata'];
     }
 
     /**
-     * Sets repeatConfig
+     * Sets metadata
      *
-     * @param \IncidentIo\Model\EscalationPathRepeatConfigV2|null $repeatConfig repeatConfig
+     * @param \IncidentIo\Model\AuditLogAPIKeyExpiryMetadataV2 $metadata metadata
      *
      * @return $this
      */
-    public function setRepeatConfig(?\IncidentIo\Model\EscalationPathRepeatConfigV2 $repeatConfig): static
+    public function setMetadata(\IncidentIo\Model\AuditLogAPIKeyExpiryMetadataV2 $metadata): static
     {
-        if (is_null($repeatConfig)) {
-            throw new InvalidArgumentException('non-nullable repeatConfig cannot be null');
+        if (is_null($metadata)) {
+            throw new InvalidArgumentException('non-nullable metadata cannot be null');
         }
-        $this->container['repeatConfig'] = $repeatConfig;
+        $this->container['metadata'] = $metadata;
 
         return $this;
     }
 
     /**
-     * Gets teamIds
+     * Gets occurredAt
      *
-     * @return string[]|null
+     * @return \DateTime
      */
-    public function getTeamIds(): ?array
+    public function getOccurredAt(): \DateTime
     {
-        return $this->container['teamIds'];
+        return $this->container['occurredAt'];
     }
 
     /**
-     * Sets teamIds
+     * Sets occurredAt
      *
-     * @param string[]|null $teamIds IDs of the teams that own this escalation path. This will automatically sync escalation paths with the right teams in Catalog. If you have an escalation paths attribute on your Teams, this attribute is required.
+     * @param \DateTime $occurredAt When the entry occurred
      *
      * @return $this
      */
-    public function setTeamIds(?array $teamIds): static
+    public function setOccurredAt(\DateTime $occurredAt): static
     {
-        if (is_null($teamIds)) {
-            throw new InvalidArgumentException('non-nullable teamIds cannot be null');
+        if (is_null($occurredAt)) {
+            throw new InvalidArgumentException('non-nullable occurredAt cannot be null');
         }
-        $this->container['teamIds'] = $teamIds;
+        $this->container['occurredAt'] = $occurredAt;
 
         return $this;
     }
 
     /**
-     * Gets templateId
+     * Gets targets
      *
-     * @return string|null
+     * @return \IncidentIo\Model\AuditLogTargetV2[]
      */
-    public function getTemplateId(): ?string
+    public function getTargets(): array
     {
-        return $this->container['templateId'];
+        return $this->container['targets'];
     }
 
     /**
-     * Sets templateId
+     * Sets targets
      *
-     * @param string|null $templateId For a templated path, the template to build it from. Required when kind is templated.
+     * @param \IncidentIo\Model\AuditLogTargetV2[] $targets The custom field that was created
      *
      * @return $this
      */
-    public function setTemplateId(?string $templateId): static
+    public function setTargets(array $targets): static
     {
-        if (is_null($templateId)) {
-            throw new InvalidArgumentException('non-nullable templateId cannot be null');
+        if (is_null($targets)) {
+            throw new InvalidArgumentException('non-nullable targets cannot be null');
         }
-        $this->container['templateId'] = $templateId;
+        $this->container['targets'] = $targets;
 
         return $this;
     }
 
     /**
-     * Gets workingHours
+     * Gets version
      *
-     * @return \IncidentIo\Model\WeekdayIntervalConfigV2[]|null
+     * @return int
      */
-    public function getWorkingHours(): ?array
+    public function getVersion(): int
     {
-        return $this->container['workingHours'];
+        return $this->container['version'];
     }
 
     /**
-     * Sets workingHours
+     * Sets version
      *
-     * @param \IncidentIo\Model\WeekdayIntervalConfigV2[]|null $workingHours The working hours for this escalation path.
+     * @param int $version Which version the event is
      *
      * @return $this
      */
-    public function setWorkingHours(?array $workingHours): static
+    public function setVersion(int $version): static
     {
-        if (is_null($workingHours)) {
-            throw new InvalidArgumentException('non-nullable workingHours cannot be null');
+        if (is_null($version)) {
+            throw new InvalidArgumentException('non-nullable version cannot be null');
         }
-        $this->container['workingHours'] = $workingHours;
+        $this->container['version'] = $version;
 
         return $this;
     }

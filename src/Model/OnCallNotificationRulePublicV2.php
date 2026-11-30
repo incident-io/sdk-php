@@ -59,6 +59,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         'app' => '\IncidentIo\Model\OnCallNotificationRuleAppDetailsPublicV2',
         'delaySeconds' => 'int',
         'id' => 'string',
+        'interruptionLevel' => 'string',
         'methodTarget' => '\IncidentIo\Model\OnCallNotificationRuleMethodTargetPublicV2',
         'methodType' => 'string',
         'phone' => '\IncidentIo\Model\OnCallNotificationRulePhoneDetailsPublicV2',
@@ -74,6 +75,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         'app' => null,
         'delaySeconds' => 'int64',
         'id' => null,
+        'interruptionLevel' => null,
         'methodTarget' => null,
         'methodType' => null,
         'phone' => null,
@@ -89,6 +91,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         'app' => false,
         'delaySeconds' => false,
         'id' => false,
+        'interruptionLevel' => false,
         'methodTarget' => false,
         'methodType' => false,
         'phone' => false,
@@ -174,6 +177,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         'app' => 'app',
         'delaySeconds' => 'delay_seconds',
         'id' => 'id',
+        'interruptionLevel' => 'interruption_level',
         'methodTarget' => 'method_target',
         'methodType' => 'method_type',
         'phone' => 'phone',
@@ -189,6 +193,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         'app' => 'setApp',
         'delaySeconds' => 'setDelaySeconds',
         'id' => 'setId',
+        'interruptionLevel' => 'setInterruptionLevel',
         'methodTarget' => 'setMethodTarget',
         'methodType' => 'setMethodType',
         'phone' => 'setPhone',
@@ -204,6 +209,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         'app' => 'getApp',
         'delaySeconds' => 'getDelaySeconds',
         'id' => 'getId',
+        'interruptionLevel' => 'getInterruptionLevel',
         'methodTarget' => 'getMethodTarget',
         'methodType' => 'getMethodType',
         'phone' => 'getPhone',
@@ -242,6 +248,8 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         return self::$openAPIModelName;
     }
 
+    public const INTERRUPTION_LEVEL_HIGH = 'high';
+    public const INTERRUPTION_LEVEL_LOW = 'low';
     public const METHOD_TYPE_APP = 'app';
     public const METHOD_TYPE_EMAIL = 'email';
     public const METHOD_TYPE_MICROSOFT_TEAMS = 'microsoft_teams';
@@ -250,6 +258,19 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
     public const METHOD_TYPE_WHATSAPP_MESSAGE = 'whatsapp_message';
     public const RULE_TYPE_HIGH_URGENCY = 'high_urgency';
     public const RULE_TYPE_LOW_URGENCY = 'low_urgency';
+
+    /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public static function getInterruptionLevelAllowableValues()
+    {
+        return [
+            self::INTERRUPTION_LEVEL_HIGH,
+            self::INTERRUPTION_LEVEL_LOW,
+        ];
+    }
 
     /**
      * Gets allowable values of the enum
@@ -298,6 +319,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
         $this->setIfExists('app', $data ?? [], null);
         $this->setIfExists('delaySeconds', $data ?? [], null);
         $this->setIfExists('id', $data ?? [], null);
+        $this->setIfExists('interruptionLevel', $data ?? [], null);
         $this->setIfExists('methodTarget', $data ?? [], null);
         $this->setIfExists('methodType', $data ?? [], null);
         $this->setIfExists('phone', $data ?? [], null);
@@ -339,6 +361,9 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
 
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
+        }
+        if ($this->container['interruptionLevel'] === null) {
+            $invalidProperties[] = "'interruptionLevel' can't be null";
         }
         if ($this->container['methodTarget'] === null) {
             $invalidProperties[] = "'methodTarget' can't be null";
@@ -450,6 +475,33 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
     }
 
     /**
+     * Gets interruptionLevel
+     *
+     * @return string
+     */
+    public function getInterruptionLevel(): string
+    {
+        return $this->container['interruptionLevel'];
+    }
+
+    /**
+     * Sets interruptionLevel
+     *
+     * @param string $interruptionLevel The interruption level of the pages this rule applies to: high or low.
+     *
+     * @return $this
+     */
+    public function setInterruptionLevel(string $interruptionLevel): static
+    {
+        if (is_null($interruptionLevel)) {
+            throw new InvalidArgumentException('non-nullable interruptionLevel cannot be null');
+        }
+        $this->container['interruptionLevel'] = $interruptionLevel;
+
+        return $this;
+    }
+
+    /**
      * Gets methodTarget
      *
      * @return \IncidentIo\Model\OnCallNotificationRuleMethodTargetPublicV2
@@ -543,7 +595,7 @@ class OnCallNotificationRulePublicV2 implements ModelInterface, ArrayAccess, Jso
     /**
      * Sets ruleType
      *
-     * @param string $ruleType The urgency level this rule applies to
+     * @param string $ruleType Deprecated: use interruption_level, which always has the same value.
      *
      * @return $this
      */

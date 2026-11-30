@@ -1,6 +1,6 @@
 <?php
 /**
- * EscalationsUpdatePathPayloadV2
+ * AuditLogMobileKeyArchivedMetadataV2
  *
  * PHP version 8.1
  *
@@ -32,14 +32,14 @@ use ReturnTypeWillChange;
 use IncidentIo\ObjectSerializer;
 
 /**
- * EscalationsUpdatePathPayloadV2 Class Doc Comment
+ * AuditLogMobileKeyArchivedMetadataV2 Class Doc Comment
  *
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements ArrayAccess<string, mixed>
  */
-class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, JsonSerializable
+class AuditLogMobileKeyArchivedMetadataV2 implements ModelInterface, ArrayAccess, JsonSerializable
 {
     public const DISCRIMINATOR = null;
 
@@ -48,7 +48,7 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      *
      * @var string
      */
-    protected static string $openAPIModelName = 'EscalationsUpdatePathPayloadV2';
+    protected static string $openAPIModelName = 'AuditLogMobileKeyArchivedMetadataV2';
 
     /**
      * Array of property to type mappings. Used for (de)serialization
@@ -56,14 +56,10 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'kind' => 'string',
-        'name' => 'string',
-        'paramBindings' => 'array<string,\IncidentIo\Model\EngineParamBindingPayloadV2>',
-        'path' => '\IncidentIo\Model\EscalationPathNodePayloadV2[]',
-        'repeatConfig' => '\IncidentIo\Model\EscalationPathRepeatConfigV2',
-        'teamIds' => 'string[]',
-        'templateId' => 'string',
-        'workingHours' => '\IncidentIo\Model\WeekdayIntervalConfigV2[]'
+        'deviceName' => 'string',
+        'deviceModelName' => 'string',
+        'platform' => 'string',
+        'reason' => 'string'
     ];
 
     /**
@@ -72,14 +68,10 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
-        'kind' => null,
-        'name' => null,
-        'paramBindings' => null,
-        'path' => null,
-        'repeatConfig' => null,
-        'teamIds' => null,
-        'templateId' => null,
-        'workingHours' => null
+        'deviceName' => null,
+        'deviceModelName' => null,
+        'platform' => null,
+        'reason' => null
     ];
 
     /**
@@ -88,14 +80,10 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
-        'kind' => false,
-        'name' => false,
-        'paramBindings' => false,
-        'path' => false,
-        'repeatConfig' => false,
-        'teamIds' => false,
-        'templateId' => false,
-        'workingHours' => false
+        'deviceName' => false,
+        'deviceModelName' => false,
+        'platform' => false,
+        'reason' => false
     ];
 
     /**
@@ -174,14 +162,10 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $attributeMap = [
-        'kind' => 'kind',
-        'name' => 'name',
-        'paramBindings' => 'param_bindings',
-        'path' => 'path',
-        'repeatConfig' => 'repeat_config',
-        'teamIds' => 'team_ids',
-        'templateId' => 'template_id',
-        'workingHours' => 'working_hours'
+        'deviceName' => 'device_name',
+        'deviceModelName' => 'model_name',
+        'platform' => 'platform',
+        'reason' => 'reason'
     ];
 
     /**
@@ -190,14 +174,10 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $setters = [
-        'kind' => 'setKind',
-        'name' => 'setName',
-        'paramBindings' => 'setParamBindings',
-        'path' => 'setPath',
-        'repeatConfig' => 'setRepeatConfig',
-        'teamIds' => 'setTeamIds',
-        'templateId' => 'setTemplateId',
-        'workingHours' => 'setWorkingHours'
+        'deviceName' => 'setDeviceName',
+        'deviceModelName' => 'setDeviceModelName',
+        'platform' => 'setPlatform',
+        'reason' => 'setReason'
     ];
 
     /**
@@ -206,14 +186,10 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $getters = [
-        'kind' => 'getKind',
-        'name' => 'getName',
-        'paramBindings' => 'getParamBindings',
-        'path' => 'getPath',
-        'repeatConfig' => 'getRepeatConfig',
-        'teamIds' => 'getTeamIds',
-        'templateId' => 'getTemplateId',
-        'workingHours' => 'getWorkingHours'
+        'deviceName' => 'getDeviceName',
+        'deviceModelName' => 'getDeviceModelName',
+        'platform' => 'getPlatform',
+        'reason' => 'getReason'
     ];
 
     /**
@@ -248,21 +224,6 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
         return self::$openAPIModelName;
     }
 
-    public const KIND_STANDALONE = 'standalone';
-    public const KIND_TEMPLATED = 'templated';
-
-    /**
-     * Gets allowable values of the enum
-     *
-     * @return string[]
-     */
-    public static function getKindAllowableValues()
-    {
-        return [
-            self::KIND_STANDALONE,
-            self::KIND_TEMPLATED,
-        ];
-    }
 
     /**
      * Associative array for storing property values
@@ -278,14 +239,10 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
      */
     public function __construct(?array $data = null)
     {
-        $this->setIfExists('kind', $data ?? [], null);
-        $this->setIfExists('name', $data ?? [], null);
-        $this->setIfExists('paramBindings', $data ?? [], null);
-        $this->setIfExists('path', $data ?? [], null);
-        $this->setIfExists('repeatConfig', $data ?? [], null);
-        $this->setIfExists('teamIds', $data ?? [], null);
-        $this->setIfExists('templateId', $data ?? [], null);
-        $this->setIfExists('workingHours', $data ?? [], null);
+        $this->setIfExists('deviceName', $data ?? [], null);
+        $this->setIfExists('deviceModelName', $data ?? [], null);
+        $this->setIfExists('platform', $data ?? [], null);
+        $this->setIfExists('reason', $data ?? [], null);
     }
 
     /**
@@ -313,11 +270,11 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
     {
         $invalidProperties = [];
 
-        if ($this->container['name'] === null) {
-            $invalidProperties[] = "'name' can't be null";
+        if ($this->container['platform'] === null) {
+            $invalidProperties[] = "'platform' can't be null";
         }
-        if ($this->container['path'] === null) {
-            $invalidProperties[] = "'path' can't be null";
+        if ($this->container['reason'] === null) {
+            $invalidProperties[] = "'reason' can't be null";
         }
         return $invalidProperties;
     }
@@ -332,217 +289,109 @@ class EscalationsUpdatePathPayloadV2 implements ModelInterface, ArrayAccess, Jso
 
 
     /**
-     * Gets kind
+     * Gets deviceName
      *
      * @return string|null
      */
-    public function getKind(): ?string
+    public function getDeviceName(): ?string
     {
-        return $this->container['kind'];
+        return $this->container['deviceName'];
     }
 
     /**
-     * Sets kind
+     * Sets deviceName
      *
-     * @param string|null $kind Whether this path carries its own nodes, or is built from an escalation path template.
+     * @param string|null $deviceName The name of the device, absent when the app did not send one
      *
      * @return $this
      */
-    public function setKind(?string $kind): static
+    public function setDeviceName(?string $deviceName): static
     {
-        if (is_null($kind)) {
-            throw new InvalidArgumentException('non-nullable kind cannot be null');
+        if (is_null($deviceName)) {
+            throw new InvalidArgumentException('non-nullable deviceName cannot be null');
         }
-        $this->container['kind'] = $kind;
+        $this->container['deviceName'] = $deviceName;
 
         return $this;
     }
 
     /**
-     * Gets name
+     * Gets deviceModelName
+     *
+     * @return string|null
+     */
+    public function getDeviceModelName(): ?string
+    {
+        return $this->container['deviceModelName'];
+    }
+
+    /**
+     * Sets deviceModelName
+     *
+     * @param string|null $deviceModelName The model of the device, absent when the app did not send one
+     *
+     * @return $this
+     */
+    public function setDeviceModelName(?string $deviceModelName): static
+    {
+        if (is_null($deviceModelName)) {
+            throw new InvalidArgumentException('non-nullable deviceModelName cannot be null');
+        }
+        $this->container['deviceModelName'] = $deviceModelName;
+
+        return $this;
+    }
+
+    /**
+     * Gets platform
      *
      * @return string
      */
-    public function getName(): string
+    public function getPlatform(): string
     {
-        return $this->container['name'];
+        return $this->container['platform'];
     }
 
     /**
-     * Sets name
+     * Sets platform
      *
-     * @param string $name The name of this escalation path, for the user's reference.
+     * @param string $platform The device platform, such as ios or android
      *
      * @return $this
      */
-    public function setName(string $name): static
+    public function setPlatform(string $platform): static
     {
-        if (is_null($name)) {
-            throw new InvalidArgumentException('non-nullable name cannot be null');
+        if (is_null($platform)) {
+            throw new InvalidArgumentException('non-nullable platform cannot be null');
         }
-        $this->container['name'] = $name;
+        $this->container['platform'] = $platform;
 
         return $this;
     }
 
     /**
-     * Gets paramBindings
+     * Gets reason
      *
-     * @return array<string,\IncidentIo\Model\EngineParamBindingPayloadV2>|null
+     * @return string
      */
-    public function getParamBindings(): ?array
+    public function getReason(): string
     {
-        return $this->container['paramBindings'];
+        return $this->container['reason'];
     }
 
     /**
-     * Sets paramBindings
+     * Sets reason
      *
-     * @param array<string,\IncidentIo\Model\EngineParamBindingPayloadV2>|null $paramBindings For a templated path, the values to bind to the template's declared parameters, keyed by parameter name.
+     * @param string $reason Why the sign-in ended, such as logged_out, user_deleted, user_has_been_deactivated, sessions_revoked, admin_revoked, device_unregistered or duplicate_token
      *
      * @return $this
      */
-    public function setParamBindings(?array $paramBindings): static
+    public function setReason(string $reason): static
     {
-        if (is_null($paramBindings)) {
-            throw new InvalidArgumentException('non-nullable paramBindings cannot be null');
+        if (is_null($reason)) {
+            throw new InvalidArgumentException('non-nullable reason cannot be null');
         }
-        $this->container['paramBindings'] = $paramBindings;
-
-        return $this;
-    }
-
-    /**
-     * Gets path
-     *
-     * @return \IncidentIo\Model\EscalationPathNodePayloadV2[]
-     */
-    public function getPath(): array
-    {
-        return $this->container['path'];
-    }
-
-    /**
-     * Sets path
-     *
-     * @param \IncidentIo\Model\EscalationPathNodePayloadV2[] $path The nodes that form the levels and branches of this escalation path.
-     *
-     * @return $this
-     */
-    public function setPath(array $path): static
-    {
-        if (is_null($path)) {
-            throw new InvalidArgumentException('non-nullable path cannot be null');
-        }
-        $this->container['path'] = $path;
-
-        return $this;
-    }
-
-    /**
-     * Gets repeatConfig
-     *
-     * @return \IncidentIo\Model\EscalationPathRepeatConfigV2|null
-     */
-    public function getRepeatConfig(): ?\IncidentIo\Model\EscalationPathRepeatConfigV2
-    {
-        return $this->container['repeatConfig'];
-    }
-
-    /**
-     * Sets repeatConfig
-     *
-     * @param \IncidentIo\Model\EscalationPathRepeatConfigV2|null $repeatConfig repeatConfig
-     *
-     * @return $this
-     */
-    public function setRepeatConfig(?\IncidentIo\Model\EscalationPathRepeatConfigV2 $repeatConfig): static
-    {
-        if (is_null($repeatConfig)) {
-            throw new InvalidArgumentException('non-nullable repeatConfig cannot be null');
-        }
-        $this->container['repeatConfig'] = $repeatConfig;
-
-        return $this;
-    }
-
-    /**
-     * Gets teamIds
-     *
-     * @return string[]|null
-     */
-    public function getTeamIds(): ?array
-    {
-        return $this->container['teamIds'];
-    }
-
-    /**
-     * Sets teamIds
-     *
-     * @param string[]|null $teamIds IDs of the teams that own this escalation path. This will automatically sync escalation paths with the right teams in Catalog. If you have an escalation paths attribute on your Teams, this attribute is required.
-     *
-     * @return $this
-     */
-    public function setTeamIds(?array $teamIds): static
-    {
-        if (is_null($teamIds)) {
-            throw new InvalidArgumentException('non-nullable teamIds cannot be null');
-        }
-        $this->container['teamIds'] = $teamIds;
-
-        return $this;
-    }
-
-    /**
-     * Gets templateId
-     *
-     * @return string|null
-     */
-    public function getTemplateId(): ?string
-    {
-        return $this->container['templateId'];
-    }
-
-    /**
-     * Sets templateId
-     *
-     * @param string|null $templateId For a templated path, the template to build it from. Required when kind is templated.
-     *
-     * @return $this
-     */
-    public function setTemplateId(?string $templateId): static
-    {
-        if (is_null($templateId)) {
-            throw new InvalidArgumentException('non-nullable templateId cannot be null');
-        }
-        $this->container['templateId'] = $templateId;
-
-        return $this;
-    }
-
-    /**
-     * Gets workingHours
-     *
-     * @return \IncidentIo\Model\WeekdayIntervalConfigV2[]|null
-     */
-    public function getWorkingHours(): ?array
-    {
-        return $this->container['workingHours'];
-    }
-
-    /**
-     * Sets workingHours
-     *
-     * @param \IncidentIo\Model\WeekdayIntervalConfigV2[]|null $workingHours The working hours for this escalation path.
-     *
-     * @return $this
-     */
-    public function setWorkingHours(?array $workingHours): static
-    {
-        if (is_null($workingHours)) {
-            throw new InvalidArgumentException('non-nullable workingHours cannot be null');
-        }
-        $this->container['workingHours'] = $workingHours;
+        $this->container['reason'] = $reason;
 
         return $this;
     }

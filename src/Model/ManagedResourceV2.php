@@ -233,6 +233,9 @@ class ManagedResourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public const MANAGED_BY_DASHBOARD = 'dashboard';
     public const MANAGED_BY_TERRAFORM = 'terraform';
     public const MANAGED_BY_EXTERNAL = 'external';
+    public const RESOURCE_TYPE_ACCESS_GRANT = 'access_grant';
+    public const RESOURCE_TYPE_ACCESS_GROUP = 'access_group';
+    public const RESOURCE_TYPE_ALERT_GROUPING_PREFERENCE = 'alert_grouping_preference';
     public const RESOURCE_TYPE_ALERT_ROUTE = 'alert_route';
     public const RESOURCE_TYPE_ALERT_RULE = 'alert_rule';
     public const RESOURCE_TYPE_ALERT_SOURCE = 'alert_source';
@@ -247,6 +250,8 @@ class ManagedResourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public const RESOURCE_TYPE_SCHEDULE_SYNC_RULE = 'schedule_sync_rule';
     public const RESOURCE_TYPE_SECRET = 'secret';
     public const RESOURCE_TYPE_STATUS_PAGE_COMPONENT = 'status_page_component';
+    public const RESOURCE_TYPE_STATUS_PAGE_COMPONENT_PROPERTY = 'status_page_component_property';
+    public const RESOURCE_TYPE_STATUS_PAGE_COMPONENT_PROPERTY_OPTION = 'status_page_component_property_option';
     public const RESOURCE_TYPE_STATUS_PAGE_STRUCTURE = 'status_page_structure';
     public const RESOURCE_TYPE_TEAM_GROUPING_PREFERENCE = 'team_grouping_preference';
     public const RESOURCE_TYPE_WORKFLOW = 'workflow';
@@ -273,6 +278,9 @@ class ManagedResourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public static function getResourceTypeAllowableValues()
     {
         return [
+            self::RESOURCE_TYPE_ACCESS_GRANT,
+            self::RESOURCE_TYPE_ACCESS_GROUP,
+            self::RESOURCE_TYPE_ALERT_GROUPING_PREFERENCE,
             self::RESOURCE_TYPE_ALERT_ROUTE,
             self::RESOURCE_TYPE_ALERT_RULE,
             self::RESOURCE_TYPE_ALERT_SOURCE,
@@ -287,6 +295,8 @@ class ManagedResourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
             self::RESOURCE_TYPE_SCHEDULE_SYNC_RULE,
             self::RESOURCE_TYPE_SECRET,
             self::RESOURCE_TYPE_STATUS_PAGE_COMPONENT,
+            self::RESOURCE_TYPE_STATUS_PAGE_COMPONENT_PROPERTY,
+            self::RESOURCE_TYPE_STATUS_PAGE_COMPONENT_PROPERTY_OPTION,
             self::RESOURCE_TYPE_STATUS_PAGE_STRUCTURE,
             self::RESOURCE_TYPE_TEAM_GROUPING_PREFERENCE,
             self::RESOURCE_TYPE_WORKFLOW,

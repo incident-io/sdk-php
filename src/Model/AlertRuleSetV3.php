@@ -1,6 +1,6 @@
 <?php
 /**
- * RBACRoleV2
+ * AlertRuleSetV3
  *
  * PHP version 8.1
  *
@@ -32,14 +32,15 @@ use ReturnTypeWillChange;
 use IncidentIo\ObjectSerializer;
 
 /**
- * RBACRoleV2 Class Doc Comment
+ * AlertRuleSetV3 Class Doc Comment
  *
+ * @description One set of alert rules: the organisation&#39;s required rules, its default rules, or one team&#39;s rules
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements ArrayAccess<string, mixed>
  */
-class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
+class AlertRuleSetV3 implements ModelInterface, ArrayAccess, JsonSerializable
 {
     public const DISCRIMINATOR = null;
 
@@ -48,7 +49,7 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      *
      * @var string
      */
-    protected static string $openAPIModelName = 'RBACRoleV2';
+    protected static string $openAPIModelName = 'AlertRuleSetV3';
 
     /**
      * Array of property to type mappings. Used for (de)serialization
@@ -56,10 +57,15 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'description' => 'string',
+        'blocks' => '\IncidentIo\Model\AlertRuleBlockV3[]',
+        'createdAt' => '\DateTime',
+        'expressions' => '\IncidentIo\Model\ExpressionPayloadV3[]',
         'id' => 'string',
-        'name' => 'string',
-        'slug' => 'string'
+        'kind' => 'string',
+        'messageTemplate' => '\IncidentIo\Model\EngineParamBindingPayloadV3',
+        'teamId' => 'string',
+        'updatedAt' => '\DateTime',
+        'version' => 'int'
     ];
 
     /**
@@ -68,10 +74,15 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
-        'description' => null,
+        'blocks' => null,
+        'createdAt' => 'date-time',
+        'expressions' => null,
         'id' => null,
-        'name' => null,
-        'slug' => null
+        'kind' => null,
+        'messageTemplate' => null,
+        'teamId' => null,
+        'updatedAt' => 'date-time',
+        'version' => 'int64'
     ];
 
     /**
@@ -80,10 +91,15 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
-        'description' => false,
+        'blocks' => false,
+        'createdAt' => false,
+        'expressions' => false,
         'id' => false,
-        'name' => false,
-        'slug' => false
+        'kind' => false,
+        'messageTemplate' => false,
+        'teamId' => false,
+        'updatedAt' => false,
+        'version' => false
     ];
 
     /**
@@ -162,10 +178,15 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      * @var array<string, string>
      */
     protected static array $attributeMap = [
-        'description' => 'description',
+        'blocks' => 'blocks',
+        'createdAt' => 'created_at',
+        'expressions' => 'expressions',
         'id' => 'id',
-        'name' => 'name',
-        'slug' => 'slug'
+        'kind' => 'kind',
+        'messageTemplate' => 'message_template',
+        'teamId' => 'team_id',
+        'updatedAt' => 'updated_at',
+        'version' => 'version'
     ];
 
     /**
@@ -174,10 +195,15 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      * @var array<string, string>
      */
     protected static array $setters = [
-        'description' => 'setDescription',
+        'blocks' => 'setBlocks',
+        'createdAt' => 'setCreatedAt',
+        'expressions' => 'setExpressions',
         'id' => 'setId',
-        'name' => 'setName',
-        'slug' => 'setSlug'
+        'kind' => 'setKind',
+        'messageTemplate' => 'setMessageTemplate',
+        'teamId' => 'setTeamId',
+        'updatedAt' => 'setUpdatedAt',
+        'version' => 'setVersion'
     ];
 
     /**
@@ -186,10 +212,15 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      * @var array<string, string>
      */
     protected static array $getters = [
-        'description' => 'getDescription',
+        'blocks' => 'getBlocks',
+        'createdAt' => 'getCreatedAt',
+        'expressions' => 'getExpressions',
         'id' => 'getId',
-        'name' => 'getName',
-        'slug' => 'getSlug'
+        'kind' => 'getKind',
+        'messageTemplate' => 'getMessageTemplate',
+        'teamId' => 'getTeamId',
+        'updatedAt' => 'getUpdatedAt',
+        'version' => 'getVersion'
     ];
 
     /**
@@ -224,6 +255,23 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
         return self::$openAPIModelName;
     }
 
+    public const KIND_REQUIRED = 'required';
+    public const KIND_TEAM = 'team';
+    public const KIND__DEFAULT = 'default';
+
+    /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public static function getKindAllowableValues()
+    {
+        return [
+            self::KIND_REQUIRED,
+            self::KIND_TEAM,
+            self::KIND__DEFAULT,
+        ];
+    }
 
     /**
      * Associative array for storing property values
@@ -239,10 +287,15 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     public function __construct(?array $data = null)
     {
-        $this->setIfExists('description', $data ?? [], null);
+        $this->setIfExists('blocks', $data ?? [], null);
+        $this->setIfExists('createdAt', $data ?? [], null);
+        $this->setIfExists('expressions', $data ?? [], null);
         $this->setIfExists('id', $data ?? [], null);
-        $this->setIfExists('name', $data ?? [], null);
-        $this->setIfExists('slug', $data ?? [], null);
+        $this->setIfExists('kind', $data ?? [], null);
+        $this->setIfExists('messageTemplate', $data ?? [], null);
+        $this->setIfExists('teamId', $data ?? [], null);
+        $this->setIfExists('updatedAt', $data ?? [], null);
+        $this->setIfExists('version', $data ?? [], null);
     }
 
     /**
@@ -270,14 +323,26 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
     {
         $invalidProperties = [];
 
+        if ($this->container['blocks'] === null) {
+            $invalidProperties[] = "'blocks' can't be null";
+        }
+        if ($this->container['createdAt'] === null) {
+            $invalidProperties[] = "'createdAt' can't be null";
+        }
+        if ($this->container['expressions'] === null) {
+            $invalidProperties[] = "'expressions' can't be null";
+        }
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
         }
-        if ($this->container['name'] === null) {
-            $invalidProperties[] = "'name' can't be null";
+        if ($this->container['kind'] === null) {
+            $invalidProperties[] = "'kind' can't be null";
         }
-        if ($this->container['slug'] === null) {
-            $invalidProperties[] = "'slug' can't be null";
+        if ($this->container['updatedAt'] === null) {
+            $invalidProperties[] = "'updatedAt' can't be null";
+        }
+        if ($this->container['version'] === null) {
+            $invalidProperties[] = "'version' can't be null";
         }
         return $invalidProperties;
     }
@@ -292,28 +357,82 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
 
 
     /**
-     * Gets description
+     * Gets blocks
      *
-     * @return string|null
+     * @return \IncidentIo\Model\AlertRuleBlockV3[]
      */
-    public function getDescription(): ?string
+    public function getBlocks(): array
     {
-        return $this->container['description'];
+        return $this->container['blocks'];
     }
 
     /**
-     * Sets description
+     * Sets blocks
      *
-     * @param string|null $description Description of the purpose for the RBAC role
+     * @param \IncidentIo\Model\AlertRuleBlockV3[] $blocks The blocks of rules, in order. Every block runs for an alert.
      *
      * @return $this
      */
-    public function setDescription(?string $description): static
+    public function setBlocks(array $blocks): static
     {
-        if (is_null($description)) {
-            throw new InvalidArgumentException('non-nullable description cannot be null');
+        if (is_null($blocks)) {
+            throw new InvalidArgumentException('non-nullable blocks cannot be null');
         }
-        $this->container['description'] = $description;
+        $this->container['blocks'] = $blocks;
+
+        return $this;
+    }
+
+    /**
+     * Gets createdAt
+     *
+     * @return \DateTime
+     */
+    public function getCreatedAt(): \DateTime
+    {
+        return $this->container['createdAt'];
+    }
+
+    /**
+     * Sets createdAt
+     *
+     * @param \DateTime $createdAt When this set of rules was created
+     *
+     * @return $this
+     */
+    public function setCreatedAt(\DateTime $createdAt): static
+    {
+        if (is_null($createdAt)) {
+            throw new InvalidArgumentException('non-nullable createdAt cannot be null');
+        }
+        $this->container['createdAt'] = $createdAt;
+
+        return $this;
+    }
+
+    /**
+     * Gets expressions
+     *
+     * @return \IncidentIo\Model\ExpressionPayloadV3[]
+     */
+    public function getExpressions(): array
+    {
+        return $this->container['expressions'];
+    }
+
+    /**
+     * Sets expressions
+     *
+     * @param \IncidentIo\Model\ExpressionPayloadV3[] $expressions Expressions the blocks' conditions and actions reference, such as a walk from the alert's team to its escalation path
+     *
+     * @return $this
+     */
+    public function setExpressions(array $expressions): static
+    {
+        if (is_null($expressions)) {
+            throw new InvalidArgumentException('non-nullable expressions cannot be null');
+        }
+        $this->container['expressions'] = $expressions;
 
         return $this;
     }
@@ -331,7 +450,7 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
     /**
      * Sets id
      *
-     * @param string $id Unique identifier of the RBAC role
+     * @param string $id Unique identifier for this set of rules
      *
      * @return $this
      */
@@ -346,55 +465,136 @@ class RBACRoleV2 implements ModelInterface, ArrayAccess, JsonSerializable
     }
 
     /**
-     * Gets name
+     * Gets kind
      *
      * @return string
      */
-    public function getName(): string
+    public function getKind(): string
     {
-        return $this->container['name'];
+        return $this->container['kind'];
     }
 
     /**
-     * Sets name
+     * Sets kind
      *
-     * @param string $name Name of the RBAC role
+     * @param string $kind Which set this is. Required rules run for every alert. Team rules run for the alert's team. Default rules run when no team's rules ran.
      *
      * @return $this
      */
-    public function setName(string $name): static
+    public function setKind(string $kind): static
     {
-        if (is_null($name)) {
-            throw new InvalidArgumentException('non-nullable name cannot be null');
+        if (is_null($kind)) {
+            throw new InvalidArgumentException('non-nullable kind cannot be null');
         }
-        $this->container['name'] = $name;
+        $this->container['kind'] = $kind;
 
         return $this;
     }
 
     /**
-     * Gets slug
+     * Gets messageTemplate
      *
-     * @return string
+     * @return \IncidentIo\Model\EngineParamBindingPayloadV3|null
      */
-    public function getSlug(): string
+    public function getMessageTemplate(): ?\IncidentIo\Model\EngineParamBindingPayloadV3
     {
-        return $this->container['slug'];
+        return $this->container['messageTemplate'];
     }
 
     /**
-     * Sets slug
+     * Sets messageTemplate
      *
-     * @param string $slug Unique human-readable slug for the RBAC role
+     * @param \IncidentIo\Model\EngineParamBindingPayloadV3|null $messageTemplate messageTemplate
      *
      * @return $this
      */
-    public function setSlug(string $slug): static
+    public function setMessageTemplate(?\IncidentIo\Model\EngineParamBindingPayloadV3 $messageTemplate): static
     {
-        if (is_null($slug)) {
-            throw new InvalidArgumentException('non-nullable slug cannot be null');
+        if (is_null($messageTemplate)) {
+            throw new InvalidArgumentException('non-nullable messageTemplate cannot be null');
         }
-        $this->container['slug'] = $slug;
+        $this->container['messageTemplate'] = $messageTemplate;
+
+        return $this;
+    }
+
+    /**
+     * Gets teamId
+     *
+     * @return string|null
+     */
+    public function getTeamId(): ?string
+    {
+        return $this->container['teamId'];
+    }
+
+    /**
+     * Sets teamId
+     *
+     * @param string|null $teamId The catalog entry ID of the team, set only for team rules
+     *
+     * @return $this
+     */
+    public function setTeamId(?string $teamId): static
+    {
+        if (is_null($teamId)) {
+            throw new InvalidArgumentException('non-nullable teamId cannot be null');
+        }
+        $this->container['teamId'] = $teamId;
+
+        return $this;
+    }
+
+    /**
+     * Gets updatedAt
+     *
+     * @return \DateTime
+     */
+    public function getUpdatedAt(): \DateTime
+    {
+        return $this->container['updatedAt'];
+    }
+
+    /**
+     * Sets updatedAt
+     *
+     * @param \DateTime $updatedAt When the current version was written
+     *
+     * @return $this
+     */
+    public function setUpdatedAt(\DateTime $updatedAt): static
+    {
+        if (is_null($updatedAt)) {
+            throw new InvalidArgumentException('non-nullable updatedAt cannot be null');
+        }
+        $this->container['updatedAt'] = $updatedAt;
+
+        return $this;
+    }
+
+    /**
+     * Gets version
+     *
+     * @return int
+     */
+    public function getVersion(): int
+    {
+        return $this->container['version'];
+    }
+
+    /**
+     * Sets version
+     *
+     * @param int $version The current version number. Every update writes the next version.
+     *
+     * @return $this
+     */
+    public function setVersion(int $version): static
+    {
+        if (is_null($version)) {
+            throw new InvalidArgumentException('non-nullable version cannot be null');
+        }
+        $this->container['version'] = $version;
 
         return $this;
     }

@@ -1,6 +1,6 @@
 <?php
 /**
- * EscalationsListPathsResultV2
+ * AlertGroupingDefaultBranchV3
  *
  * PHP version 8.1
  *
@@ -32,14 +32,15 @@ use ReturnTypeWillChange;
 use IncidentIo\ObjectSerializer;
 
 /**
- * EscalationsListPathsResultV2 Class Doc Comment
+ * AlertGroupingDefaultBranchV3 Class Doc Comment
  *
+ * @description The fallback branch: how to group the alerts that no conditional branch matches
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements ArrayAccess<string, mixed>
  */
-class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonSerializable
+class AlertGroupingDefaultBranchV3 implements ModelInterface, ArrayAccess, JsonSerializable
 {
     public const DISCRIMINATOR = null;
 
@@ -48,7 +49,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      *
      * @var string
      */
-    protected static string $openAPIModelName = 'EscalationsListPathsResultV2';
+    protected static string $openAPIModelName = 'AlertGroupingDefaultBranchV3';
 
     /**
      * Array of property to type mappings. Used for (de)serialization
@@ -56,8 +57,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'escalationPaths' => '\IncidentIo\Model\EscalationPathV2[]',
-        'paginationMeta' => '\IncidentIo\Model\PaginationMetaResultV2'
+        'settings' => '\IncidentIo\Model\AlertGroupingSettingsV3'
     ];
 
     /**
@@ -66,8 +66,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
-        'escalationPaths' => null,
-        'paginationMeta' => null
+        'settings' => null
     ];
 
     /**
@@ -76,8 +75,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
-        'escalationPaths' => false,
-        'paginationMeta' => false
+        'settings' => false
     ];
 
     /**
@@ -156,8 +154,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      * @var array<string, string>
      */
     protected static array $attributeMap = [
-        'escalationPaths' => 'escalation_paths',
-        'paginationMeta' => 'pagination_meta'
+        'settings' => 'settings'
     ];
 
     /**
@@ -166,8 +163,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      * @var array<string, string>
      */
     protected static array $setters = [
-        'escalationPaths' => 'setEscalationPaths',
-        'paginationMeta' => 'setPaginationMeta'
+        'settings' => 'setSettings'
     ];
 
     /**
@@ -176,8 +172,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      * @var array<string, string>
      */
     protected static array $getters = [
-        'escalationPaths' => 'getEscalationPaths',
-        'paginationMeta' => 'getPaginationMeta'
+        'settings' => 'getSettings'
     ];
 
     /**
@@ -227,8 +222,7 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
      */
     public function __construct(?array $data = null)
     {
-        $this->setIfExists('escalationPaths', $data ?? [], null);
-        $this->setIfExists('paginationMeta', $data ?? [], null);
+        $this->setIfExists('settings', $data ?? [], null);
     }
 
     /**
@@ -256,11 +250,8 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
     {
         $invalidProperties = [];
 
-        if ($this->container['escalationPaths'] === null) {
-            $invalidProperties[] = "'escalationPaths' can't be null";
-        }
-        if ($this->container['paginationMeta'] === null) {
-            $invalidProperties[] = "'paginationMeta' can't be null";
+        if ($this->container['settings'] === null) {
+            $invalidProperties[] = "'settings' can't be null";
         }
         return $invalidProperties;
     }
@@ -275,55 +266,28 @@ class EscalationsListPathsResultV2 implements ModelInterface, ArrayAccess, JsonS
 
 
     /**
-     * Gets escalationPaths
+     * Gets settings
      *
-     * @return \IncidentIo\Model\EscalationPathV2[]
+     * @return \IncidentIo\Model\AlertGroupingSettingsV3
      */
-    public function getEscalationPaths(): array
+    public function getSettings(): \IncidentIo\Model\AlertGroupingSettingsV3
     {
-        return $this->container['escalationPaths'];
+        return $this->container['settings'];
     }
 
     /**
-     * Sets escalationPaths
+     * Sets settings
      *
-     * @param \IncidentIo\Model\EscalationPathV2[] $escalationPaths escalationPaths
+     * @param \IncidentIo\Model\AlertGroupingSettingsV3 $settings settings
      *
      * @return $this
      */
-    public function setEscalationPaths(array $escalationPaths): static
+    public function setSettings(\IncidentIo\Model\AlertGroupingSettingsV3 $settings): static
     {
-        if (is_null($escalationPaths)) {
-            throw new InvalidArgumentException('non-nullable escalationPaths cannot be null');
+        if (is_null($settings)) {
+            throw new InvalidArgumentException('non-nullable settings cannot be null');
         }
-        $this->container['escalationPaths'] = $escalationPaths;
-
-        return $this;
-    }
-
-    /**
-     * Gets paginationMeta
-     *
-     * @return \IncidentIo\Model\PaginationMetaResultV2
-     */
-    public function getPaginationMeta(): \IncidentIo\Model\PaginationMetaResultV2
-    {
-        return $this->container['paginationMeta'];
-    }
-
-    /**
-     * Sets paginationMeta
-     *
-     * @param \IncidentIo\Model\PaginationMetaResultV2 $paginationMeta paginationMeta
-     *
-     * @return $this
-     */
-    public function setPaginationMeta(\IncidentIo\Model\PaginationMetaResultV2 $paginationMeta): static
-    {
-        if (is_null($paginationMeta)) {
-            throw new InvalidArgumentException('non-nullable paginationMeta cannot be null');
-        }
-        $this->container['paginationMeta'] = $paginationMeta;
+        $this->container['settings'] = $settings;
 
         return $this;
     }

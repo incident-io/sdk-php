@@ -56,8 +56,8 @@ class UserWithRolesV2 implements ModelInterface, ArrayAccess, JsonSerializable
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'baseRole' => '\IncidentIo\Model\RBACRoleV2',
-        'customRoles' => '\IncidentIo\Model\RBACRoleV2[]',
+        'baseRole' => '\IncidentIo\Model\AccessGroupV2',
+        'customRoles' => '\IncidentIo\Model\AccessGroupV2[]',
         'email' => 'string',
         'id' => 'string',
         'isActive' => 'bool',
@@ -362,9 +362,9 @@ class UserWithRolesV2 implements ModelInterface, ArrayAccess, JsonSerializable
     /**
      * Gets baseRole
      *
-     * @return \IncidentIo\Model\RBACRoleV2
+     * @return \IncidentIo\Model\AccessGroupV2
      */
-    public function getBaseRole(): \IncidentIo\Model\RBACRoleV2
+    public function getBaseRole(): \IncidentIo\Model\AccessGroupV2
     {
         return $this->container['baseRole'];
     }
@@ -372,11 +372,11 @@ class UserWithRolesV2 implements ModelInterface, ArrayAccess, JsonSerializable
     /**
      * Sets baseRole
      *
-     * @param \IncidentIo\Model\RBACRoleV2 $baseRole baseRole
+     * @param \IncidentIo\Model\AccessGroupV2 $baseRole baseRole
      *
      * @return $this
      */
-    public function setBaseRole(\IncidentIo\Model\RBACRoleV2 $baseRole): static
+    public function setBaseRole(\IncidentIo\Model\AccessGroupV2 $baseRole): static
     {
         if (is_null($baseRole)) {
             throw new InvalidArgumentException('non-nullable baseRole cannot be null');
@@ -389,7 +389,7 @@ class UserWithRolesV2 implements ModelInterface, ArrayAccess, JsonSerializable
     /**
      * Gets customRoles
      *
-     * @return \IncidentIo\Model\RBACRoleV2[]
+     * @return \IncidentIo\Model\AccessGroupV2[]
      */
     public function getCustomRoles(): array
     {
@@ -399,7 +399,7 @@ class UserWithRolesV2 implements ModelInterface, ArrayAccess, JsonSerializable
     /**
      * Sets customRoles
      *
-     * @param \IncidentIo\Model\RBACRoleV2[] $customRoles customRoles
+     * @param \IncidentIo\Model\AccessGroupV2[] $customRoles The custom access groups the user is in
      *
      * @return $this
      */

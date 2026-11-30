@@ -475,7 +475,7 @@ class CallRouteTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
     /**
      * Sets urgency
      *
-     * @param string $urgency The urgency of this escalation path target
+     * @param string $urgency The interruption level we notify this target at: high or low
      *
      * @return $this
      */

@@ -1,6 +1,6 @@
 <?php
 /**
- * EscalationsCreatePathResultV2
+ * IncidentParticipantWorkloadsListHoursResultV2
  *
  * PHP version 8.1
  *
@@ -32,14 +32,14 @@ use ReturnTypeWillChange;
 use IncidentIo\ObjectSerializer;
 
 /**
- * EscalationsCreatePathResultV2 Class Doc Comment
+ * IncidentParticipantWorkloadsListHoursResultV2 Class Doc Comment
  *
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements ArrayAccess<string, mixed>
  */
-class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, JsonSerializable
+class IncidentParticipantWorkloadsListHoursResultV2 implements ModelInterface, ArrayAccess, JsonSerializable
 {
     public const DISCRIMINATOR = null;
 
@@ -48,7 +48,7 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      *
      * @var string
      */
-    protected static string $openAPIModelName = 'EscalationsCreatePathResultV2';
+    protected static string $openAPIModelName = 'IncidentParticipantWorkloadsListHoursResultV2';
 
     /**
      * Array of property to type mappings. Used for (de)serialization
@@ -56,7 +56,9 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'escalationPath' => '\IncidentIo\Model\EscalationPathV2'
+        'incidentParticipantWorkloadHours' => '\IncidentIo\Model\IncidentParticipantWorkloadHourV2[]',
+        'metadata' => '\IncidentIo\Model\WorkloadMetadataV2',
+        'paginationMeta' => '\IncidentIo\Model\PaginationMetaResultV2'
     ];
 
     /**
@@ -65,7 +67,9 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
-        'escalationPath' => null
+        'incidentParticipantWorkloadHours' => null,
+        'metadata' => null,
+        'paginationMeta' => null
     ];
 
     /**
@@ -74,7 +78,9 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
-        'escalationPath' => false
+        'incidentParticipantWorkloadHours' => false,
+        'metadata' => false,
+        'paginationMeta' => false
     ];
 
     /**
@@ -153,7 +159,9 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $attributeMap = [
-        'escalationPath' => 'escalation_path'
+        'incidentParticipantWorkloadHours' => 'incident_participant_workload_hours',
+        'metadata' => 'metadata',
+        'paginationMeta' => 'pagination_meta'
     ];
 
     /**
@@ -162,7 +170,9 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $setters = [
-        'escalationPath' => 'setEscalationPath'
+        'incidentParticipantWorkloadHours' => 'setIncidentParticipantWorkloadHours',
+        'metadata' => 'setMetadata',
+        'paginationMeta' => 'setPaginationMeta'
     ];
 
     /**
@@ -171,7 +181,9 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $getters = [
-        'escalationPath' => 'getEscalationPath'
+        'incidentParticipantWorkloadHours' => 'getIncidentParticipantWorkloadHours',
+        'metadata' => 'getMetadata',
+        'paginationMeta' => 'getPaginationMeta'
     ];
 
     /**
@@ -221,7 +233,9 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
      */
     public function __construct(?array $data = null)
     {
-        $this->setIfExists('escalationPath', $data ?? [], null);
+        $this->setIfExists('incidentParticipantWorkloadHours', $data ?? [], null);
+        $this->setIfExists('metadata', $data ?? [], null);
+        $this->setIfExists('paginationMeta', $data ?? [], null);
     }
 
     /**
@@ -249,8 +263,14 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
     {
         $invalidProperties = [];
 
-        if ($this->container['escalationPath'] === null) {
-            $invalidProperties[] = "'escalationPath' can't be null";
+        if ($this->container['incidentParticipantWorkloadHours'] === null) {
+            $invalidProperties[] = "'incidentParticipantWorkloadHours' can't be null";
+        }
+        if ($this->container['metadata'] === null) {
+            $invalidProperties[] = "'metadata' can't be null";
+        }
+        if ($this->container['paginationMeta'] === null) {
+            $invalidProperties[] = "'paginationMeta' can't be null";
         }
         return $invalidProperties;
     }
@@ -265,28 +285,82 @@ class EscalationsCreatePathResultV2 implements ModelInterface, ArrayAccess, Json
 
 
     /**
-     * Gets escalationPath
+     * Gets incidentParticipantWorkloadHours
      *
-     * @return \IncidentIo\Model\EscalationPathV2
+     * @return \IncidentIo\Model\IncidentParticipantWorkloadHourV2[]
      */
-    public function getEscalationPath(): \IncidentIo\Model\EscalationPathV2
+    public function getIncidentParticipantWorkloadHours(): array
     {
-        return $this->container['escalationPath'];
+        return $this->container['incidentParticipantWorkloadHours'];
     }
 
     /**
-     * Sets escalationPath
+     * Sets incidentParticipantWorkloadHours
      *
-     * @param \IncidentIo\Model\EscalationPathV2 $escalationPath escalationPath
+     * @param \IncidentIo\Model\IncidentParticipantWorkloadHourV2[] $incidentParticipantWorkloadHours incidentParticipantWorkloadHours
      *
      * @return $this
      */
-    public function setEscalationPath(\IncidentIo\Model\EscalationPathV2 $escalationPath): static
+    public function setIncidentParticipantWorkloadHours(array $incidentParticipantWorkloadHours): static
     {
-        if (is_null($escalationPath)) {
-            throw new InvalidArgumentException('non-nullable escalationPath cannot be null');
+        if (is_null($incidentParticipantWorkloadHours)) {
+            throw new InvalidArgumentException('non-nullable incidentParticipantWorkloadHours cannot be null');
         }
-        $this->container['escalationPath'] = $escalationPath;
+        $this->container['incidentParticipantWorkloadHours'] = $incidentParticipantWorkloadHours;
+
+        return $this;
+    }
+
+    /**
+     * Gets metadata
+     *
+     * @return \IncidentIo\Model\WorkloadMetadataV2
+     */
+    public function getMetadata(): \IncidentIo\Model\WorkloadMetadataV2
+    {
+        return $this->container['metadata'];
+    }
+
+    /**
+     * Sets metadata
+     *
+     * @param \IncidentIo\Model\WorkloadMetadataV2 $metadata metadata
+     *
+     * @return $this
+     */
+    public function setMetadata(\IncidentIo\Model\WorkloadMetadataV2 $metadata): static
+    {
+        if (is_null($metadata)) {
+            throw new InvalidArgumentException('non-nullable metadata cannot be null');
+        }
+        $this->container['metadata'] = $metadata;
+
+        return $this;
+    }
+
+    /**
+     * Gets paginationMeta
+     *
+     * @return \IncidentIo\Model\PaginationMetaResultV2
+     */
+    public function getPaginationMeta(): \IncidentIo\Model\PaginationMetaResultV2
+    {
+        return $this->container['paginationMeta'];
+    }
+
+    /**
+     * Sets paginationMeta
+     *
+     * @param \IncidentIo\Model\PaginationMetaResultV2 $paginationMeta paginationMeta
+     *
+     * @return $this
+     */
+    public function setPaginationMeta(\IncidentIo\Model\PaginationMetaResultV2 $paginationMeta): static
+    {
+        if (is_null($paginationMeta)) {
+            throw new InvalidArgumentException('non-nullable paginationMeta cannot be null');
+        }
+        $this->container['paginationMeta'] = $paginationMeta;
 
         return $this;
     }

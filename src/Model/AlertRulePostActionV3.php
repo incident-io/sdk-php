@@ -1,6 +1,6 @@
 <?php
 /**
- * EscalationsUpdatePathResultV2
+ * AlertRulePostActionV3
  *
  * PHP version 8.1
  *
@@ -32,14 +32,15 @@ use ReturnTypeWillChange;
 use IncidentIo\ObjectSerializer;
 
 /**
- * EscalationsUpdatePathResultV2 Class Doc Comment
+ * AlertRulePostActionV3 Class Doc Comment
  *
+ * @description Post the alert to chat channels
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
  * @implements ArrayAccess<string, mixed>
  */
-class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, JsonSerializable
+class AlertRulePostActionV3 implements ModelInterface, ArrayAccess, JsonSerializable
 {
     public const DISCRIMINATOR = null;
 
@@ -48,7 +49,7 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      *
      * @var string
      */
-    protected static string $openAPIModelName = 'EscalationsUpdatePathResultV2';
+    protected static string $openAPIModelName = 'AlertRulePostActionV3';
 
     /**
      * Array of property to type mappings. Used for (de)serialization
@@ -56,7 +57,9 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'escalationPath' => '\IncidentIo\Model\EscalationPathV2'
+        'channelVisibility' => 'string',
+        'channels' => '\IncidentIo\Model\EngineParamBindingPayloadV3',
+        'mode' => 'string'
     ];
 
     /**
@@ -65,7 +68,9 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
-        'escalationPath' => null
+        'channelVisibility' => null,
+        'channels' => null,
+        'mode' => null
     ];
 
     /**
@@ -74,7 +79,9 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
-        'escalationPath' => false
+        'channelVisibility' => false,
+        'channels' => false,
+        'mode' => false
     ];
 
     /**
@@ -153,7 +160,9 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $attributeMap = [
-        'escalationPath' => 'escalation_path'
+        'channelVisibility' => 'channel_visibility',
+        'channels' => 'channels',
+        'mode' => 'mode'
     ];
 
     /**
@@ -162,7 +171,9 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $setters = [
-        'escalationPath' => 'setEscalationPath'
+        'channelVisibility' => 'setChannelVisibility',
+        'channels' => 'setChannels',
+        'mode' => 'setMode'
     ];
 
     /**
@@ -171,7 +182,9 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      * @var array<string, string>
      */
     protected static array $getters = [
-        'escalationPath' => 'getEscalationPath'
+        'channelVisibility' => 'getChannelVisibility',
+        'channels' => 'getChannels',
+        'mode' => 'getMode'
     ];
 
     /**
@@ -206,6 +219,36 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
         return self::$openAPIModelName;
     }
 
+    public const CHANNEL_VISIBILITY__PUBLIC = 'public';
+    public const CHANNEL_VISIBILITY__PRIVATE = 'private';
+    public const MODE_PER_ALERT = 'per_alert';
+    public const MODE_GROUP_SUMMARY = 'group_summary';
+
+    /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public static function getChannelVisibilityAllowableValues()
+    {
+        return [
+            self::CHANNEL_VISIBILITY__PUBLIC,
+            self::CHANNEL_VISIBILITY__PRIVATE,
+        ];
+    }
+
+    /**
+     * Gets allowable values of the enum
+     *
+     * @return string[]
+     */
+    public static function getModeAllowableValues()
+    {
+        return [
+            self::MODE_PER_ALERT,
+            self::MODE_GROUP_SUMMARY,
+        ];
+    }
 
     /**
      * Associative array for storing property values
@@ -221,7 +264,9 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
      */
     public function __construct(?array $data = null)
     {
-        $this->setIfExists('escalationPath', $data ?? [], null);
+        $this->setIfExists('channelVisibility', $data ?? [], null);
+        $this->setIfExists('channels', $data ?? [], null);
+        $this->setIfExists('mode', $data ?? [], null);
     }
 
     /**
@@ -249,8 +294,11 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
     {
         $invalidProperties = [];
 
-        if ($this->container['escalationPath'] === null) {
-            $invalidProperties[] = "'escalationPath' can't be null";
+        if ($this->container['channels'] === null) {
+            $invalidProperties[] = "'channels' can't be null";
+        }
+        if ($this->container['mode'] === null) {
+            $invalidProperties[] = "'mode' can't be null";
         }
         return $invalidProperties;
     }
@@ -265,28 +313,82 @@ class EscalationsUpdatePathResultV2 implements ModelInterface, ArrayAccess, Json
 
 
     /**
-     * Gets escalationPath
+     * Gets channelVisibility
      *
-     * @return \IncidentIo\Model\EscalationPathV2
+     * @return string|null
      */
-    public function getEscalationPath(): \IncidentIo\Model\EscalationPathV2
+    public function getChannelVisibility(): ?string
     {
-        return $this->container['escalationPath'];
+        return $this->container['channelVisibility'];
     }
 
     /**
-     * Sets escalationPath
+     * Sets channelVisibility
      *
-     * @param \IncidentIo\Model\EscalationPathV2 $escalationPath escalationPath
+     * @param string|null $channelVisibility Whether the channels are public, or one private Slack channel entered by its ID. private needs channels to be exactly one literal Slack channel ID, and only post_slack supports it. Defaults to public.
      *
      * @return $this
      */
-    public function setEscalationPath(\IncidentIo\Model\EscalationPathV2 $escalationPath): static
+    public function setChannelVisibility(?string $channelVisibility): static
     {
-        if (is_null($escalationPath)) {
-            throw new InvalidArgumentException('non-nullable escalationPath cannot be null');
+        if (is_null($channelVisibility)) {
+            throw new InvalidArgumentException('non-nullable channelVisibility cannot be null');
         }
-        $this->container['escalationPath'] = $escalationPath;
+        $this->container['channelVisibility'] = $channelVisibility;
+
+        return $this;
+    }
+
+    /**
+     * Gets channels
+     *
+     * @return \IncidentIo\Model\EngineParamBindingPayloadV3
+     */
+    public function getChannels(): \IncidentIo\Model\EngineParamBindingPayloadV3
+    {
+        return $this->container['channels'];
+    }
+
+    /**
+     * Sets channels
+     *
+     * @param \IncidentIo\Model\EngineParamBindingPayloadV3 $channels channels
+     *
+     * @return $this
+     */
+    public function setChannels(\IncidentIo\Model\EngineParamBindingPayloadV3 $channels): static
+    {
+        if (is_null($channels)) {
+            throw new InvalidArgumentException('non-nullable channels cannot be null');
+        }
+        $this->container['channels'] = $channels;
+
+        return $this;
+    }
+
+    /**
+     * Gets mode
+     *
+     * @return string
+     */
+    public function getMode(): string
+    {
+        return $this->container['mode'];
+    }
+
+    /**
+     * Sets mode
+     *
+     * @param string $mode per_alert posts one message per alert. group_summary posts one message for the alert's group, and one per alert that is not grouped.
+     *
+     * @return $this
+     */
+    public function setMode(string $mode): static
+    {
+        if (is_null($mode)) {
+            throw new InvalidArgumentException('non-nullable mode cannot be null');
+        }
+        $this->container['mode'] = $mode;
 
         return $this;
     }

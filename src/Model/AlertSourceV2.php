@@ -57,6 +57,7 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $openAPITypes = [
         'alertEventsUrl' => 'string',
+        'alertmanagerOptions' => '\IncidentIo\Model\AlertSourceAlertmanagerOptionsV2',
         'autoResolveIncidentAlerts' => 'bool',
         'autoResolveTimeoutMinutes' => 'int',
         'azureDevopsOptions' => '\IncidentIo\Model\AlertSourceAzureDevopsOptionsV2',
@@ -82,6 +83,7 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $openAPIFormats = [
         'alertEventsUrl' => null,
+        'alertmanagerOptions' => null,
         'autoResolveIncidentAlerts' => null,
         'autoResolveTimeoutMinutes' => 'int64',
         'azureDevopsOptions' => null,
@@ -107,6 +109,7 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $openAPINullables = [
         'alertEventsUrl' => false,
+        'alertmanagerOptions' => false,
         'autoResolveIncidentAlerts' => false,
         'autoResolveTimeoutMinutes' => false,
         'azureDevopsOptions' => false,
@@ -202,6 +205,7 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $attributeMap = [
         'alertEventsUrl' => 'alert_events_url',
+        'alertmanagerOptions' => 'alertmanager_options',
         'autoResolveIncidentAlerts' => 'auto_resolve_incident_alerts',
         'autoResolveTimeoutMinutes' => 'auto_resolve_timeout_minutes',
         'azureDevopsOptions' => 'azure_devops_options',
@@ -227,6 +231,7 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $setters = [
         'alertEventsUrl' => 'setAlertEventsUrl',
+        'alertmanagerOptions' => 'setAlertmanagerOptions',
         'autoResolveIncidentAlerts' => 'setAutoResolveIncidentAlerts',
         'autoResolveTimeoutMinutes' => 'setAutoResolveTimeoutMinutes',
         'azureDevopsOptions' => 'setAzureDevopsOptions',
@@ -252,6 +257,7 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $getters = [
         'alertEventsUrl' => 'getAlertEventsUrl',
+        'alertmanagerOptions' => 'getAlertmanagerOptions',
         'autoResolveIncidentAlerts' => 'getAutoResolveIncidentAlerts',
         'autoResolveTimeoutMinutes' => 'getAutoResolveTimeoutMinutes',
         'azureDevopsOptions' => 'getAzureDevopsOptions',
@@ -443,6 +449,7 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public function __construct(?array $data = null)
     {
         $this->setIfExists('alertEventsUrl', $data ?? [], null);
+        $this->setIfExists('alertmanagerOptions', $data ?? [], null);
         $this->setIfExists('autoResolveIncidentAlerts', $data ?? [], null);
         $this->setIfExists('autoResolveTimeoutMinutes', $data ?? [], null);
         $this->setIfExists('azureDevopsOptions', $data ?? [], null);
@@ -533,6 +540,33 @@ class AlertSourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
             throw new InvalidArgumentException('non-nullable alertEventsUrl cannot be null');
         }
         $this->container['alertEventsUrl'] = $alertEventsUrl;
+
+        return $this;
+    }
+
+    /**
+     * Gets alertmanagerOptions
+     *
+     * @return \IncidentIo\Model\AlertSourceAlertmanagerOptionsV2|null
+     */
+    public function getAlertmanagerOptions(): ?\IncidentIo\Model\AlertSourceAlertmanagerOptionsV2
+    {
+        return $this->container['alertmanagerOptions'];
+    }
+
+    /**
+     * Sets alertmanagerOptions
+     *
+     * @param \IncidentIo\Model\AlertSourceAlertmanagerOptionsV2|null $alertmanagerOptions alertmanagerOptions
+     *
+     * @return $this
+     */
+    public function setAlertmanagerOptions(?\IncidentIo\Model\AlertSourceAlertmanagerOptionsV2 $alertmanagerOptions): static
+    {
+        if (is_null($alertmanagerOptions)) {
+            throw new InvalidArgumentException('non-nullable alertmanagerOptions cannot be null');
+        }
+        $this->container['alertmanagerOptions'] = $alertmanagerOptions;
 
         return $this;
     }

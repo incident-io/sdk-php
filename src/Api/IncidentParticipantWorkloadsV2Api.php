@@ -73,6 +73,9 @@ class IncidentParticipantWorkloadsV2Api
         'incidentParticipantWorkloadsV2List' => [
             'application/json',
         ],
+        'incidentParticipantWorkloadsV2ListHours' => [
+            'application/json',
+        ],
     ];
 
     /**
@@ -522,6 +525,521 @@ class IncidentParticipantWorkloadsV2Api
             'form', // style
             true, // explode
             true // required
+        ) ?? []);
+
+
+
+
+        $headers = $this->headerSelector->selectHeaders(
+            ['application/json', ],
+            $contentType,
+            $multipart
+        );
+
+
+        // this endpoint requires Bearer authentication (access token)
+        if (!empty($this->config->getAccessToken())) {
+            $headers['Authorization'] = 'Bearer ' . $this->config->getAccessToken();
+        }
+
+        $defaultHeaders = [];
+        if ($this->config->getUserAgent()) {
+            $defaultHeaders['User-Agent'] = $this->config->getUserAgent();
+        }
+
+        $headers = array_merge(
+            $defaultHeaders,
+            $headerParams,
+            $headers
+        );
+
+        $operationHost = $this->config->getHost();
+        $query = ObjectSerializer::buildQuery($queryParams);
+        return new Request(
+            'GET',
+            $operationHost . $resourcePath . ($query ? "?{$query}" : ''),
+            $headers,
+            $httpBody
+        );
+    }
+
+    /**
+     * Operation incidentParticipantWorkloadsV2ListHours
+     *
+     * ListHours IncidentParticipantWorkloads V2
+     *
+     * @param  int|null $pageSize Integer number of records to return (optional, default to 25)
+     * @param  string|null $after The cursor from a previous response&#39;s &#x60;pagination_meta.after&#x60;. Returns the rows older than that page. (optional)
+     * @param  \DateTime|null $before Only return hours that start before this time (optional)
+     * @param  string|null $incidentId Only return workload on this incident (optional)
+     * @param  string|null $userId Only return workload for this user (optional)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['incidentParticipantWorkloadsV2ListHours'] to see the possible values for this operation
+     *
+     * @throws ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws InvalidArgumentException
+     * @return \IncidentIo\Model\IncidentParticipantWorkloadsListHoursResultV2|\IncidentIo\Model\ErrorResponse
+     */
+    public function incidentParticipantWorkloadsV2ListHours(
+        ?int $pageSize = 25,
+        ?string $after = null,
+        ?\DateTime $before = null,
+        ?string $incidentId = null,
+        ?string $userId = null,
+        string $contentType = self::contentTypes['incidentParticipantWorkloadsV2ListHours'][0]
+    ): \IncidentIo\Model\IncidentParticipantWorkloadsListHoursResultV2|\IncidentIo\Model\ErrorResponse
+    {
+        list($response) = $this->incidentParticipantWorkloadsV2ListHoursWithHttpInfo($pageSize, $after, $before, $incidentId, $userId, $contentType);
+        return $response;
+    }
+
+    /**
+     * Operation incidentParticipantWorkloadsV2ListHoursWithHttpInfo
+     *
+     * ListHours IncidentParticipantWorkloads V2
+     *
+     * @param  int|null $pageSize Integer number of records to return (optional, default to 25)
+     * @param  string|null $after The cursor from a previous response&#39;s &#x60;pagination_meta.after&#x60;. Returns the rows older than that page. (optional)
+     * @param  \DateTime|null $before Only return hours that start before this time (optional)
+     * @param  string|null $incidentId Only return workload on this incident (optional)
+     * @param  string|null $userId Only return workload for this user (optional)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['incidentParticipantWorkloadsV2ListHours'] to see the possible values for this operation
+     *
+     * @throws ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws InvalidArgumentException
+     * @return array{0: \IncidentIo\Model\IncidentParticipantWorkloadsListHoursResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     */
+    public function incidentParticipantWorkloadsV2ListHoursWithHttpInfo(
+        ?int $pageSize = 25,
+        ?string $after = null,
+        ?\DateTime $before = null,
+        ?string $incidentId = null,
+        ?string $userId = null,
+        string $contentType = self::contentTypes['incidentParticipantWorkloadsV2ListHours'][0]
+    ): array
+    {
+        $request = $this->incidentParticipantWorkloadsV2ListHoursRequest($pageSize, $after, $before, $incidentId, $userId, $contentType);
+
+        try {
+            $options = $this->createHttpClientOption();
+            try {
+                $response = $this->client->send($request, $options);
+            } catch (RequestException $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    $e->getResponse() ? $e->getResponse()->getHeaders() : null,
+                    $e->getResponse() ? (string) $e->getResponse()->getBody() : null
+                );
+            } catch (ConnectException $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    null,
+                    null
+                );
+            }
+
+            $statusCode = $response->getStatusCode();
+
+            switch($statusCode) {
+                case 200:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\IncidentParticipantWorkloadsListHoursResultV2',
+                        $request,
+                        $response,
+                    );
+                case 400:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 401:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 403:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 404:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 405:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 406:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 408:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 409:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 412:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 413:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 422:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 429:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+                case 500:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
+            }
+
+            if ($statusCode < 200 || $statusCode > 299) {
+                throw new ApiException(
+                    sprintf(
+                        '[%d] Error connecting to the API (%s)',
+                        $statusCode,
+                        (string) $request->getUri()
+                    ),
+                    $statusCode,
+                    $response->getHeaders(),
+                    (string) $response->getBody()
+                );
+            }
+
+            return $this->handleResponseWithDataType(
+                '\IncidentIo\Model\IncidentParticipantWorkloadsListHoursResultV2',
+                $request,
+                $response,
+            );
+        } catch (ApiException $e) {
+            switch ($e->getCode()) {
+                case 200:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\IncidentParticipantWorkloadsListHoursResultV2',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 400:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 403:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 404:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 405:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 406:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 408:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 409:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 412:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 413:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 422:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 429:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 500:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+            }
+        
+            throw $e;
+        }
+    }
+
+    /**
+     * Operation incidentParticipantWorkloadsV2ListHoursAsync
+     *
+     * ListHours IncidentParticipantWorkloads V2
+     *
+     * @param  int|null $pageSize Integer number of records to return (optional, default to 25)
+     * @param  string|null $after The cursor from a previous response&#39;s &#x60;pagination_meta.after&#x60;. Returns the rows older than that page. (optional)
+     * @param  \DateTime|null $before Only return hours that start before this time (optional)
+     * @param  string|null $incidentId Only return workload on this incident (optional)
+     * @param  string|null $userId Only return workload for this user (optional)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['incidentParticipantWorkloadsV2ListHours'] to see the possible values for this operation
+     *
+     * @throws InvalidArgumentException
+     * @return PromiseInterface
+     */
+    public function incidentParticipantWorkloadsV2ListHoursAsync(
+        ?int $pageSize = 25,
+        ?string $after = null,
+        ?\DateTime $before = null,
+        ?string $incidentId = null,
+        ?string $userId = null,
+        string $contentType = self::contentTypes['incidentParticipantWorkloadsV2ListHours'][0]
+    ): PromiseInterface
+    {
+        return $this->incidentParticipantWorkloadsV2ListHoursAsyncWithHttpInfo($pageSize, $after, $before, $incidentId, $userId, $contentType)
+            ->then(
+                function ($response) {
+                    return $response[0];
+                }
+            );
+    }
+
+    /**
+     * Operation incidentParticipantWorkloadsV2ListHoursAsyncWithHttpInfo
+     *
+     * ListHours IncidentParticipantWorkloads V2
+     *
+     * @param  int|null $pageSize Integer number of records to return (optional, default to 25)
+     * @param  string|null $after The cursor from a previous response&#39;s &#x60;pagination_meta.after&#x60;. Returns the rows older than that page. (optional)
+     * @param  \DateTime|null $before Only return hours that start before this time (optional)
+     * @param  string|null $incidentId Only return workload on this incident (optional)
+     * @param  string|null $userId Only return workload for this user (optional)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['incidentParticipantWorkloadsV2ListHours'] to see the possible values for this operation
+     *
+     * @throws InvalidArgumentException
+     * @return PromiseInterface
+     */
+    public function incidentParticipantWorkloadsV2ListHoursAsyncWithHttpInfo(
+        ?int $pageSize = 25,
+        ?string $after = null,
+        ?\DateTime $before = null,
+        ?string $incidentId = null,
+        ?string $userId = null,
+        string $contentType = self::contentTypes['incidentParticipantWorkloadsV2ListHours'][0]
+    ): PromiseInterface
+    {
+        $returnType = '\IncidentIo\Model\IncidentParticipantWorkloadsListHoursResultV2';
+        $request = $this->incidentParticipantWorkloadsV2ListHoursRequest($pageSize, $after, $before, $incidentId, $userId, $contentType);
+
+        return $this->client
+            ->sendAsync($request, $this->createHttpClientOption())
+            ->then(
+                function ($response) use ($returnType) {
+                    if (in_array($returnType, ['\SplFileObject', '\Psr\Http\Message\StreamInterface'])) {
+                        $content = $response->getBody(); //stream goes to serializer
+                    } else {
+                        $content = (string) $response->getBody();
+                        if ($returnType !== 'string') {
+                            $content = json_decode($content);
+                        }
+                    }
+
+                    return [
+                        ObjectSerializer::deserialize($content, $returnType, []),
+                        $response->getStatusCode(),
+                        $response->getHeaders()
+                    ];
+                },
+                function ($exception) {
+                    $response = $exception->getResponse();
+                    $statusCode = $response->getStatusCode();
+                    throw new ApiException(
+                        sprintf(
+                            '[%d] Error connecting to the API (%s)',
+                            $statusCode,
+                            $exception->getRequest()->getUri()
+                        ),
+                        $statusCode,
+                        $response->getHeaders(),
+                        (string) $response->getBody()
+                    );
+                }
+            );
+    }
+
+    /**
+     * Create request for operation 'incidentParticipantWorkloadsV2ListHours'
+     *
+     * @param  int|null $pageSize Integer number of records to return (optional, default to 25)
+     * @param  string|null $after The cursor from a previous response&#39;s &#x60;pagination_meta.after&#x60;. Returns the rows older than that page. (optional)
+     * @param  \DateTime|null $before Only return hours that start before this time (optional)
+     * @param  string|null $incidentId Only return workload on this incident (optional)
+     * @param  string|null $userId Only return workload for this user (optional)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['incidentParticipantWorkloadsV2ListHours'] to see the possible values for this operation
+     *
+     * @throws InvalidArgumentException
+     * @return \GuzzleHttp\Psr7\Request
+     */
+    public function incidentParticipantWorkloadsV2ListHoursRequest(
+        ?int $pageSize = 25,
+        ?string $after = null,
+        ?\DateTime $before = null,
+        ?string $incidentId = null,
+        ?string $userId = null,
+        string $contentType = self::contentTypes['incidentParticipantWorkloadsV2ListHours'][0]
+    ): Request
+    {
+        if ($pageSize !== null && $pageSize > 250) {
+            throw new InvalidArgumentException('invalid value for "$pageSize" when calling IncidentParticipantWorkloadsV2Api.incidentParticipantWorkloadsV2ListHours, must be smaller than or equal to 250.');
+        }
+        if ($pageSize !== null && $pageSize < 1) {
+            throw new InvalidArgumentException('invalid value for "$pageSize" when calling IncidentParticipantWorkloadsV2Api.incidentParticipantWorkloadsV2ListHours, must be bigger than or equal to 1.');
+        }
+
+        $resourcePath = '/v2/incident_participant_workload_hours';
+        $queryParams = [];
+        $headerParams = [];
+        $httpBody = '';
+        $multipart = false;
+
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $pageSize,
+            'page_size', // param base name
+            'integer', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $after,
+            'after', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $before,
+            'before', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $incidentId,
+            'incident_id', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $userId,
+            'user_id', // param base name
+            'string', // openApiType
+            'form', // style
+            true, // explode
+            false // required
         ) ?? []);
 
 

@@ -57,7 +57,9 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
+        'highInterruptionLevel' => '\IncidentIo\Model\PolicyFindingReadinessRuleV2[]',
         'highUrgency' => '\IncidentIo\Model\PolicyFindingReadinessRuleV2[]',
+        'lowInterruptionLevel' => '\IncidentIo\Model\PolicyFindingReadinessRuleV2[]',
         'lowUrgency' => '\IncidentIo\Model\PolicyFindingReadinessRuleV2[]',
         'userId' => 'string'
     ];
@@ -68,7 +70,9 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
+        'highInterruptionLevel' => null,
         'highUrgency' => null,
+        'lowInterruptionLevel' => null,
         'lowUrgency' => null,
         'userId' => null
     ];
@@ -79,7 +83,9 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
+        'highInterruptionLevel' => false,
         'highUrgency' => false,
+        'lowInterruptionLevel' => false,
         'lowUrgency' => false,
         'userId' => false
     ];
@@ -160,7 +166,9 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $attributeMap = [
+        'highInterruptionLevel' => 'high_interruption_level',
         'highUrgency' => 'high_urgency',
+        'lowInterruptionLevel' => 'low_interruption_level',
         'lowUrgency' => 'low_urgency',
         'userId' => 'user_id'
     ];
@@ -171,7 +179,9 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $setters = [
+        'highInterruptionLevel' => 'setHighInterruptionLevel',
         'highUrgency' => 'setHighUrgency',
+        'lowInterruptionLevel' => 'setLowInterruptionLevel',
         'lowUrgency' => 'setLowUrgency',
         'userId' => 'setUserId'
     ];
@@ -182,7 +192,9 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
      * @var array<string, string>
      */
     protected static array $getters = [
+        'highInterruptionLevel' => 'getHighInterruptionLevel',
         'highUrgency' => 'getHighUrgency',
+        'lowInterruptionLevel' => 'getLowInterruptionLevel',
         'lowUrgency' => 'getLowUrgency',
         'userId' => 'getUserId'
     ];
@@ -234,7 +246,9 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
      */
     public function __construct(?array $data = null)
     {
+        $this->setIfExists('highInterruptionLevel', $data ?? [], null);
         $this->setIfExists('highUrgency', $data ?? [], null);
+        $this->setIfExists('lowInterruptionLevel', $data ?? [], null);
         $this->setIfExists('lowUrgency', $data ?? [], null);
         $this->setIfExists('userId', $data ?? [], null);
     }
@@ -264,8 +278,14 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
     {
         $invalidProperties = [];
 
+        if ($this->container['highInterruptionLevel'] === null) {
+            $invalidProperties[] = "'highInterruptionLevel' can't be null";
+        }
         if ($this->container['highUrgency'] === null) {
             $invalidProperties[] = "'highUrgency' can't be null";
+        }
+        if ($this->container['lowInterruptionLevel'] === null) {
+            $invalidProperties[] = "'lowInterruptionLevel' can't be null";
         }
         if ($this->container['lowUrgency'] === null) {
             $invalidProperties[] = "'lowUrgency' can't be null";
@@ -286,6 +306,33 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
 
 
     /**
+     * Gets highInterruptionLevel
+     *
+     * @return \IncidentIo\Model\PolicyFindingReadinessRuleV2[]
+     */
+    public function getHighInterruptionLevel(): array
+    {
+        return $this->container['highInterruptionLevel'];
+    }
+
+    /**
+     * Sets highInterruptionLevel
+     *
+     * @param \IncidentIo\Model\PolicyFindingReadinessRuleV2[] $highInterruptionLevel The high interruption level rules the policy requires, and whether each was met.
+     *
+     * @return $this
+     */
+    public function setHighInterruptionLevel(array $highInterruptionLevel): static
+    {
+        if (is_null($highInterruptionLevel)) {
+            throw new InvalidArgumentException('non-nullable highInterruptionLevel cannot be null');
+        }
+        $this->container['highInterruptionLevel'] = $highInterruptionLevel;
+
+        return $this;
+    }
+
+    /**
      * Gets highUrgency
      *
      * @return \IncidentIo\Model\PolicyFindingReadinessRuleV2[]
@@ -298,7 +345,7 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
     /**
      * Sets highUrgency
      *
-     * @param \IncidentIo\Model\PolicyFindingReadinessRuleV2[] $highUrgency The high urgency rules the policy requires, and whether each was met
+     * @param \IncidentIo\Model\PolicyFindingReadinessRuleV2[] $highUrgency Deprecated: use high_interruption_level, which always has the same value.
      *
      * @return $this
      */
@@ -308,6 +355,33 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
             throw new InvalidArgumentException('non-nullable highUrgency cannot be null');
         }
         $this->container['highUrgency'] = $highUrgency;
+
+        return $this;
+    }
+
+    /**
+     * Gets lowInterruptionLevel
+     *
+     * @return \IncidentIo\Model\PolicyFindingReadinessRuleV2[]
+     */
+    public function getLowInterruptionLevel(): array
+    {
+        return $this->container['lowInterruptionLevel'];
+    }
+
+    /**
+     * Sets lowInterruptionLevel
+     *
+     * @param \IncidentIo\Model\PolicyFindingReadinessRuleV2[] $lowInterruptionLevel The low interruption level rules the policy requires, and whether each was met.
+     *
+     * @return $this
+     */
+    public function setLowInterruptionLevel(array $lowInterruptionLevel): static
+    {
+        if (is_null($lowInterruptionLevel)) {
+            throw new InvalidArgumentException('non-nullable lowInterruptionLevel cannot be null');
+        }
+        $this->container['lowInterruptionLevel'] = $lowInterruptionLevel;
 
         return $this;
     }
@@ -325,7 +399,7 @@ class PolicyFindingOnCallReadinessV2 implements ModelInterface, ArrayAccess, Jso
     /**
      * Sets lowUrgency
      *
-     * @param \IncidentIo\Model\PolicyFindingReadinessRuleV2[] $lowUrgency The low urgency rules the policy requires, and whether each was met
+     * @param \IncidentIo\Model\PolicyFindingReadinessRuleV2[] $lowUrgency Deprecated: use low_interruption_level, which always has the same value.
      *
      * @return $this
      */

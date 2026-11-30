@@ -258,6 +258,7 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public const TYPE_INCIDENT_SUMMARY_CONFIG = 'incident_summary_config';
     public const TYPE_INCIDENT_UPDATE_CONFIG = 'incident_update_config';
     public const TYPE_MAINTENANCE_WINDOW = 'maintenance_window';
+    public const TYPE_MOBILE_KEY = 'mobile_key';
     public const TYPE_INCIDENT_ROLE = 'incident_role';
     public const TYPE_INCIDENT_STATUS = 'incident_status';
     public const TYPE_INCIDENT_TIMESTAMP = 'incident_timestamp';
@@ -348,6 +349,7 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
             self::TYPE_INCIDENT_SUMMARY_CONFIG,
             self::TYPE_INCIDENT_UPDATE_CONFIG,
             self::TYPE_MAINTENANCE_WINDOW,
+            self::TYPE_MOBILE_KEY,
             self::TYPE_INCIDENT_ROLE,
             self::TYPE_INCIDENT_STATUS,
             self::TYPE_INCIDENT_TIMESTAMP,

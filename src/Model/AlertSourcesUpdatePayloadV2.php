@@ -56,6 +56,7 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
+        'alertmanagerOptions' => '\IncidentIo\Model\AlertSourceAlertmanagerOptionsV2',
         'autoResolveIncidentAlerts' => 'bool',
         'autoResolveTimeoutMinutes' => 'int',
         'azureDevopsOptions' => '\IncidentIo\Model\AlertSourceAzureDevopsOptionsV2',
@@ -78,6 +79,7 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
+        'alertmanagerOptions' => null,
         'autoResolveIncidentAlerts' => null,
         'autoResolveTimeoutMinutes' => 'int64',
         'azureDevopsOptions' => null,
@@ -100,6 +102,7 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
+        'alertmanagerOptions' => false,
         'autoResolveIncidentAlerts' => false,
         'autoResolveTimeoutMinutes' => false,
         'azureDevopsOptions' => false,
@@ -192,6 +195,7 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $attributeMap = [
+        'alertmanagerOptions' => 'alertmanager_options',
         'autoResolveIncidentAlerts' => 'auto_resolve_incident_alerts',
         'autoResolveTimeoutMinutes' => 'auto_resolve_timeout_minutes',
         'azureDevopsOptions' => 'azure_devops_options',
@@ -214,6 +218,7 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $setters = [
+        'alertmanagerOptions' => 'setAlertmanagerOptions',
         'autoResolveIncidentAlerts' => 'setAutoResolveIncidentAlerts',
         'autoResolveTimeoutMinutes' => 'setAutoResolveTimeoutMinutes',
         'azureDevopsOptions' => 'setAzureDevopsOptions',
@@ -236,6 +241,7 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
      * @var array<string, string>
      */
     protected static array $getters = [
+        'alertmanagerOptions' => 'getAlertmanagerOptions',
         'autoResolveIncidentAlerts' => 'getAutoResolveIncidentAlerts',
         'autoResolveTimeoutMinutes' => 'getAutoResolveTimeoutMinutes',
         'azureDevopsOptions' => 'getAzureDevopsOptions',
@@ -299,6 +305,7 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
      */
     public function __construct(?array $data = null)
     {
+        $this->setIfExists('alertmanagerOptions', $data ?? [], null);
         $this->setIfExists('autoResolveIncidentAlerts', $data ?? [], null);
         $this->setIfExists('autoResolveTimeoutMinutes', $data ?? [], null);
         $this->setIfExists('azureDevopsOptions', $data ?? [], null);
@@ -357,6 +364,33 @@ class AlertSourcesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSe
         return count($this->listInvalidProperties()) === 0;
     }
 
+
+    /**
+     * Gets alertmanagerOptions
+     *
+     * @return \IncidentIo\Model\AlertSourceAlertmanagerOptionsV2|null
+     */
+    public function getAlertmanagerOptions(): ?\IncidentIo\Model\AlertSourceAlertmanagerOptionsV2
+    {
+        return $this->container['alertmanagerOptions'];
+    }
+
+    /**
+     * Sets alertmanagerOptions
+     *
+     * @param \IncidentIo\Model\AlertSourceAlertmanagerOptionsV2|null $alertmanagerOptions alertmanagerOptions
+     *
+     * @return $this
+     */
+    public function setAlertmanagerOptions(?\IncidentIo\Model\AlertSourceAlertmanagerOptionsV2 $alertmanagerOptions): static
+    {
+        if (is_null($alertmanagerOptions)) {
+            throw new InvalidArgumentException('non-nullable alertmanagerOptions cannot be null');
+        }
+        $this->container['alertmanagerOptions'] = $alertmanagerOptions;
+
+        return $this;
+    }
 
     /**
      * Gets autoResolveIncidentAlerts

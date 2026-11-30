@@ -59,6 +59,7 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
         'comments' => 'string',
         'createdAt' => '\DateTime',
         'creator' => '\IncidentIo\Model\ActorV1',
+        'expiresAt' => '\DateTime',
         'id' => 'string',
         'lastUsedAt' => '\DateTime',
         'name' => 'string',
@@ -77,6 +78,7 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
         'comments' => null,
         'createdAt' => 'date-time',
         'creator' => null,
+        'expiresAt' => 'date-time',
         'id' => null,
         'lastUsedAt' => 'date-time',
         'name' => null,
@@ -95,6 +97,7 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
         'comments' => false,
         'createdAt' => false,
         'creator' => false,
+        'expiresAt' => false,
         'id' => false,
         'lastUsedAt' => false,
         'name' => false,
@@ -183,6 +186,7 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
         'comments' => 'comments',
         'createdAt' => 'created_at',
         'creator' => 'creator',
+        'expiresAt' => 'expires_at',
         'id' => 'id',
         'lastUsedAt' => 'last_used_at',
         'name' => 'name',
@@ -201,6 +205,7 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
         'comments' => 'setComments',
         'createdAt' => 'setCreatedAt',
         'creator' => 'setCreator',
+        'expiresAt' => 'setExpiresAt',
         'id' => 'setId',
         'lastUsedAt' => 'setLastUsedAt',
         'name' => 'setName',
@@ -219,6 +224,7 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
         'comments' => 'getComments',
         'createdAt' => 'getCreatedAt',
         'creator' => 'getCreator',
+        'expiresAt' => 'getExpiresAt',
         'id' => 'getId',
         'lastUsedAt' => 'getLastUsedAt',
         'name' => 'getName',
@@ -278,6 +284,7 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
         $this->setIfExists('comments', $data ?? [], null);
         $this->setIfExists('createdAt', $data ?? [], null);
         $this->setIfExists('creator', $data ?? [], null);
+        $this->setIfExists('expiresAt', $data ?? [], null);
         $this->setIfExists('id', $data ?? [], null);
         $this->setIfExists('lastUsedAt', $data ?? [], null);
         $this->setIfExists('name', $data ?? [], null);
@@ -440,6 +447,33 @@ class APIKeyV1 implements ModelInterface, ArrayAccess, JsonSerializable
             throw new InvalidArgumentException('non-nullable creator cannot be null');
         }
         $this->container['creator'] = $creator;
+
+        return $this;
+    }
+
+    /**
+     * Gets expiresAt
+     *
+     * @return \DateTime|null
+     */
+    public function getExpiresAt(): ?\DateTime
+    {
+        return $this->container['expiresAt'];
+    }
+
+    /**
+     * Sets expiresAt
+     *
+     * @param \DateTime|null $expiresAt When this API key stops working. If it's not set, the key never expires.
+     *
+     * @return $this
+     */
+    public function setExpiresAt(?\DateTime $expiresAt): static
+    {
+        if (is_null($expiresAt)) {
+            throw new InvalidArgumentException('non-nullable expiresAt cannot be null');
+        }
+        $this->container['expiresAt'] = $expiresAt;
 
         return $this;
     }

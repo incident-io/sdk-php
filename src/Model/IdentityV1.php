@@ -279,6 +279,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
     public const ROLES_DOCUMENTS_VIEWER = 'documents_viewer';
     public const ROLES_USER_SESSIONS_REVOKE = 'user_sessions_revoke';
     public const ROLES_USERS_VIEWER = 'users_viewer';
+    public const ROLES_ACCESS_CONTROL_MANAGE = 'access_control_manage';
     public const TEAM_ROLES_CATALOG_EDITOR = 'catalog_editor';
     public const TEAM_ROLES_SCHEDULES_EDITOR = 'schedules_editor';
     public const TEAM_ROLES_SCHEDULES_READER = 'schedules_reader';
@@ -351,6 +352,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
             self::ROLES_DOCUMENTS_VIEWER,
             self::ROLES_USER_SESSIONS_REVOKE,
             self::ROLES_USERS_VIEWER,
+            self::ROLES_ACCESS_CONTROL_MANAGE,
         ];
     }
 

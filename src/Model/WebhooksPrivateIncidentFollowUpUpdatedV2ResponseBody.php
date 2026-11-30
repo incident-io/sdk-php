@@ -237,6 +237,10 @@ class WebhooksPrivateIncidentFollowUpUpdatedV2ResponseBody implements ModelInter
     public const EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V1 = 'private_escalation.escalation_created_v1';
     public const EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V1 = 'public_escalation.escalation_status_updated_v1';
     public const EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V1 = 'private_escalation.escalation_status_updated_v1';
+    public const EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V2 = 'public_escalation.escalation_created_v2';
+    public const EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V2 = 'private_escalation.escalation_created_v2';
+    public const EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V2 = 'public_escalation.escalation_status_updated_v2';
+    public const EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V2 = 'private_escalation.escalation_status_updated_v2';
     public const EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_GRANTED_V1 = 'private_incident.membership_granted_v1';
     public const EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_REVOKED_V1 = 'private_incident.membership_revoked_v1';
     public const EVENT_TYPE_PUBLIC_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1 = 'public_incident.postmortem_document_status_updated_v1';
@@ -280,6 +284,10 @@ class WebhooksPrivateIncidentFollowUpUpdatedV2ResponseBody implements ModelInter
             self::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V1,
             self::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V1,
             self::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V1,
+            self::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V2,
+            self::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V2,
+            self::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V2,
+            self::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V2,
             self::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_GRANTED_V1,
             self::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_REVOKED_V1,
             self::EVENT_TYPE_PUBLIC_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1,

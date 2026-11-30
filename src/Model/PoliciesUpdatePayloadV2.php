@@ -63,7 +63,7 @@ class PoliciesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSerial
         'expressions' => '\IncidentIo\Model\ExpressionPayloadV2[]',
         'followUp' => '\IncidentIo\Model\PolicyFollowUpPayloadV2',
         'name' => 'string',
-        'onCallReadiness' => '\IncidentIo\Model\PolicyOnCallReadinessV2',
+        'onCallReadiness' => '\IncidentIo\Model\PolicyOnCallReadinessPayloadV2',
         'policyType' => 'string',
         'postMortem' => '\IncidentIo\Model\PolicyPostMortemPayloadV2',
         'schedule' => '\IncidentIo\Model\PolicyScheduleV2',
@@ -582,9 +582,9 @@ class PoliciesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSerial
     /**
      * Gets onCallReadiness
      *
-     * @return \IncidentIo\Model\PolicyOnCallReadinessV2|null
+     * @return \IncidentIo\Model\PolicyOnCallReadinessPayloadV2|null
      */
-    public function getOnCallReadiness(): ?\IncidentIo\Model\PolicyOnCallReadinessV2
+    public function getOnCallReadiness(): ?\IncidentIo\Model\PolicyOnCallReadinessPayloadV2
     {
         return $this->container['onCallReadiness'];
     }
@@ -592,11 +592,11 @@ class PoliciesUpdatePayloadV2 implements ModelInterface, ArrayAccess, JsonSerial
     /**
      * Sets onCallReadiness
      *
-     * @param \IncidentIo\Model\PolicyOnCallReadinessV2|null $onCallReadiness onCallReadiness
+     * @param \IncidentIo\Model\PolicyOnCallReadinessPayloadV2|null $onCallReadiness onCallReadiness
      *
      * @return $this
      */
-    public function setOnCallReadiness(?\IncidentIo\Model\PolicyOnCallReadinessV2 $onCallReadiness): static
+    public function setOnCallReadiness(?\IncidentIo\Model\PolicyOnCallReadinessPayloadV2 $onCallReadiness): static
     {
         if (is_null($onCallReadiness)) {
             throw new InvalidArgumentException('non-nullable onCallReadiness cannot be null');

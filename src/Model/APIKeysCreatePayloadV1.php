@@ -57,6 +57,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      */
     protected static array $openAPITypes = [
         'comments' => 'string',
+        'expiresAt' => '\DateTime',
         'name' => 'string',
         'roleNames' => 'string[]',
         'teamIds' => 'string[]',
@@ -70,6 +71,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      */
     protected static array $openAPIFormats = [
         'comments' => null,
+        'expiresAt' => 'date-time',
         'name' => null,
         'roleNames' => null,
         'teamIds' => null,
@@ -83,6 +85,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      */
     protected static array $openAPINullables = [
         'comments' => false,
+        'expiresAt' => false,
         'name' => false,
         'roleNames' => false,
         'teamIds' => false,
@@ -166,6 +169,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      */
     protected static array $attributeMap = [
         'comments' => 'comments',
+        'expiresAt' => 'expires_at',
         'name' => 'name',
         'roleNames' => 'role_names',
         'teamIds' => 'team_ids',
@@ -179,6 +183,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      */
     protected static array $setters = [
         'comments' => 'setComments',
+        'expiresAt' => 'setExpiresAt',
         'name' => 'setName',
         'roleNames' => 'setRoleNames',
         'teamIds' => 'setTeamIds',
@@ -192,6 +197,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
      */
     protected static array $getters = [
         'comments' => 'getComments',
+        'expiresAt' => 'getExpiresAt',
         'name' => 'getName',
         'roleNames' => 'getRoleNames',
         'teamIds' => 'getTeamIds',
@@ -279,6 +285,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
     public const ROLE_NAMES_DOCUMENTS_VIEWER = 'documents_viewer';
     public const ROLE_NAMES_USER_SESSIONS_REVOKE = 'user_sessions_revoke';
     public const ROLE_NAMES_USERS_VIEWER = 'users_viewer';
+    public const ROLE_NAMES_ACCESS_CONTROL_MANAGE = 'access_control_manage';
     public const TEAM_ROLE_NAMES_CATALOG_EDITOR = 'catalog_editor';
     public const TEAM_ROLE_NAMES_SCHEDULES_EDITOR = 'schedules_editor';
     public const TEAM_ROLE_NAMES_SCHEDULES_READER = 'schedules_reader';
@@ -351,6 +358,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
             self::ROLE_NAMES_DOCUMENTS_VIEWER,
             self::ROLE_NAMES_USER_SESSIONS_REVOKE,
             self::ROLE_NAMES_USERS_VIEWER,
+            self::ROLE_NAMES_ACCESS_CONTROL_MANAGE,
         ];
     }
 
@@ -394,6 +402,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
     public function __construct(?array $data = null)
     {
         $this->setIfExists('comments', $data ?? [], null);
+        $this->setIfExists('expiresAt', $data ?? [], null);
         $this->setIfExists('name', $data ?? [], null);
         $this->setIfExists('roleNames', $data ?? [], null);
         $this->setIfExists('teamIds', $data ?? [], null);
@@ -495,6 +504,33 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
         }
 
         $this->container['comments'] = $comments;
+
+        return $this;
+    }
+
+    /**
+     * Gets expiresAt
+     *
+     * @return \DateTime|null
+     */
+    public function getExpiresAt(): ?\DateTime
+    {
+        return $this->container['expiresAt'];
+    }
+
+    /**
+     * Sets expiresAt
+     *
+     * @param \DateTime|null $expiresAt When the API key stops working. Leave it out for a key that never expires. It must be in the future and within your organization's maximum lifetime for API keys.
+     *
+     * @return $this
+     */
+    public function setExpiresAt(?\DateTime $expiresAt): static
+    {
+        if (is_null($expiresAt)) {
+            throw new InvalidArgumentException('non-nullable expiresAt cannot be null');
+        }
+        $this->container['expiresAt'] = $expiresAt;
 
         return $this;
     }

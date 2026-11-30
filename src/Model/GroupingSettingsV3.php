@@ -57,6 +57,7 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
      */
     protected static array $openAPITypes = [
         'aiEnabled' => 'bool',
+        'aiInstructions' => 'string',
         'enabled' => 'bool',
         'groupingKeys' => '\IncidentIo\Model\GroupingKeyV3[]',
         'windowSeconds' => 'int',
@@ -70,6 +71,7 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
      */
     protected static array $openAPIFormats = [
         'aiEnabled' => null,
+        'aiInstructions' => null,
         'enabled' => null,
         'groupingKeys' => null,
         'windowSeconds' => 'int32',
@@ -83,6 +85,7 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
      */
     protected static array $openAPINullables = [
         'aiEnabled' => false,
+        'aiInstructions' => false,
         'enabled' => false,
         'groupingKeys' => false,
         'windowSeconds' => false,
@@ -166,6 +169,7 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
      */
     protected static array $attributeMap = [
         'aiEnabled' => 'ai_enabled',
+        'aiInstructions' => 'ai_instructions',
         'enabled' => 'enabled',
         'groupingKeys' => 'grouping_keys',
         'windowSeconds' => 'window_seconds',
@@ -179,6 +183,7 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
      */
     protected static array $setters = [
         'aiEnabled' => 'setAiEnabled',
+        'aiInstructions' => 'setAiInstructions',
         'enabled' => 'setEnabled',
         'groupingKeys' => 'setGroupingKeys',
         'windowSeconds' => 'setWindowSeconds',
@@ -192,6 +197,7 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
      */
     protected static array $getters = [
         'aiEnabled' => 'getAiEnabled',
+        'aiInstructions' => 'getAiInstructions',
         'enabled' => 'getEnabled',
         'groupingKeys' => 'getGroupingKeys',
         'windowSeconds' => 'getWindowSeconds',
@@ -261,6 +267,7 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
     public function __construct(?array $data = null)
     {
         $this->setIfExists('aiEnabled', $data ?? [], null);
+        $this->setIfExists('aiInstructions', $data ?? [], null);
         $this->setIfExists('enabled', $data ?? [], null);
         $this->setIfExists('groupingKeys', $data ?? [], null);
         $this->setIfExists('windowSeconds', $data ?? [], null);
@@ -338,6 +345,33 @@ class GroupingSettingsV3 implements ModelInterface, ArrayAccess, JsonSerializabl
             throw new InvalidArgumentException('non-nullable aiEnabled cannot be null');
         }
         $this->container['aiEnabled'] = $aiEnabled;
+
+        return $this;
+    }
+
+    /**
+     * Gets aiInstructions
+     *
+     * @return string|null
+     */
+    public function getAiInstructions(): ?string
+    {
+        return $this->container['aiInstructions'];
+    }
+
+    /**
+     * Sets aiInstructions
+     *
+     * @param string|null $aiInstructions Optional instructions the model follows when AI groups alerts on this route, such as how the systems you run relate to each other. Up to 2000 characters.
+     *
+     * @return $this
+     */
+    public function setAiInstructions(?string $aiInstructions): static
+    {
+        if (is_null($aiInstructions)) {
+            throw new InvalidArgumentException('non-nullable aiInstructions cannot be null');
+        }
+        $this->container['aiInstructions'] = $aiInstructions;
 
         return $this;
     }
