@@ -56,6 +56,13 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
+        'afterAutomaticReviews' => 'string',
+        'afterDraftReviews' => 'string',
+        'afterNoIssueReviews' => 'string',
+        'beforeAutomaticReviews' => 'string',
+        'beforeDraftReviews' => 'string',
+        'beforeNoIssueReviews' => 'string',
+        'changed' => 'string',
         'reviews' => 'string'
     ];
 
@@ -65,6 +72,13 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
      * @var array<string, string|null>
      */
     protected static array $openAPIFormats = [
+        'afterAutomaticReviews' => null,
+        'afterDraftReviews' => null,
+        'afterNoIssueReviews' => null,
+        'beforeAutomaticReviews' => null,
+        'beforeDraftReviews' => null,
+        'beforeNoIssueReviews' => null,
+        'changed' => null,
         'reviews' => null
     ];
 
@@ -74,6 +88,13 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
      * @var array<string, bool>
      */
     protected static array $openAPINullables = [
+        'afterAutomaticReviews' => false,
+        'afterDraftReviews' => false,
+        'afterNoIssueReviews' => false,
+        'beforeAutomaticReviews' => false,
+        'beforeDraftReviews' => false,
+        'beforeNoIssueReviews' => false,
+        'changed' => false,
         'reviews' => false
     ];
 
@@ -153,6 +174,13 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
      * @var array<string, string>
      */
     protected static array $attributeMap = [
+        'afterAutomaticReviews' => 'after_automatic_reviews',
+        'afterDraftReviews' => 'after_draft_reviews',
+        'afterNoIssueReviews' => 'after_no_issue_reviews',
+        'beforeAutomaticReviews' => 'before_automatic_reviews',
+        'beforeDraftReviews' => 'before_draft_reviews',
+        'beforeNoIssueReviews' => 'before_no_issue_reviews',
+        'changed' => 'changed',
         'reviews' => 'reviews'
     ];
 
@@ -162,6 +190,13 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
      * @var array<string, string>
      */
     protected static array $setters = [
+        'afterAutomaticReviews' => 'setAfterAutomaticReviews',
+        'afterDraftReviews' => 'setAfterDraftReviews',
+        'afterNoIssueReviews' => 'setAfterNoIssueReviews',
+        'beforeAutomaticReviews' => 'setBeforeAutomaticReviews',
+        'beforeDraftReviews' => 'setBeforeDraftReviews',
+        'beforeNoIssueReviews' => 'setBeforeNoIssueReviews',
+        'changed' => 'setChanged',
         'reviews' => 'setReviews'
     ];
 
@@ -171,6 +206,13 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
      * @var array<string, string>
      */
     protected static array $getters = [
+        'afterAutomaticReviews' => 'getAfterAutomaticReviews',
+        'afterDraftReviews' => 'getAfterDraftReviews',
+        'afterNoIssueReviews' => 'getAfterNoIssueReviews',
+        'beforeAutomaticReviews' => 'getBeforeAutomaticReviews',
+        'beforeDraftReviews' => 'getBeforeDraftReviews',
+        'beforeNoIssueReviews' => 'getBeforeNoIssueReviews',
+        'changed' => 'getChanged',
         'reviews' => 'getReviews'
     ];
 
@@ -221,6 +263,13 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
      */
     public function __construct(?array $data = null)
     {
+        $this->setIfExists('afterAutomaticReviews', $data ?? [], null);
+        $this->setIfExists('afterDraftReviews', $data ?? [], null);
+        $this->setIfExists('afterNoIssueReviews', $data ?? [], null);
+        $this->setIfExists('beforeAutomaticReviews', $data ?? [], null);
+        $this->setIfExists('beforeDraftReviews', $data ?? [], null);
+        $this->setIfExists('beforeNoIssueReviews', $data ?? [], null);
+        $this->setIfExists('changed', $data ?? [], null);
         $this->setIfExists('reviews', $data ?? [], null);
     }
 
@@ -263,6 +312,195 @@ class AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 implements ModelInter
         return count($this->listInvalidProperties()) === 0;
     }
 
+
+    /**
+     * Gets afterAutomaticReviews
+     *
+     * @return string|null
+     */
+    public function getAfterAutomaticReviews(): ?string
+    {
+        return $this->container['afterAutomaticReviews'];
+    }
+
+    /**
+     * Sets afterAutomaticReviews
+     *
+     * @param string|null $afterAutomaticReviews Which pushes to the repository's pull requests are reviewed after the change (organisation_default, every_push, once_per_pull_request)
+     *
+     * @return $this
+     */
+    public function setAfterAutomaticReviews(?string $afterAutomaticReviews): static
+    {
+        if (is_null($afterAutomaticReviews)) {
+            throw new InvalidArgumentException('non-nullable afterAutomaticReviews cannot be null');
+        }
+        $this->container['afterAutomaticReviews'] = $afterAutomaticReviews;
+
+        return $this;
+    }
+
+    /**
+     * Gets afterDraftReviews
+     *
+     * @return string|null
+     */
+    public function getAfterDraftReviews(): ?string
+    {
+        return $this->container['afterDraftReviews'];
+    }
+
+    /**
+     * Sets afterDraftReviews
+     *
+     * @param string|null $afterDraftReviews Whether the repository's draft pull requests are reviewed after the change (organisation_default, review, skip)
+     *
+     * @return $this
+     */
+    public function setAfterDraftReviews(?string $afterDraftReviews): static
+    {
+        if (is_null($afterDraftReviews)) {
+            throw new InvalidArgumentException('non-nullable afterDraftReviews cannot be null');
+        }
+        $this->container['afterDraftReviews'] = $afterDraftReviews;
+
+        return $this;
+    }
+
+    /**
+     * Gets afterNoIssueReviews
+     *
+     * @return string|null
+     */
+    public function getAfterNoIssueReviews(): ?string
+    {
+        return $this->container['afterNoIssueReviews'];
+    }
+
+    /**
+     * Sets afterNoIssueReviews
+     *
+     * @param string|null $afterNoIssueReviews Whether a review of the repository's pull request that finds no issues posts a comment after the change (organisation_default, post, skip)
+     *
+     * @return $this
+     */
+    public function setAfterNoIssueReviews(?string $afterNoIssueReviews): static
+    {
+        if (is_null($afterNoIssueReviews)) {
+            throw new InvalidArgumentException('non-nullable afterNoIssueReviews cannot be null');
+        }
+        $this->container['afterNoIssueReviews'] = $afterNoIssueReviews;
+
+        return $this;
+    }
+
+    /**
+     * Gets beforeAutomaticReviews
+     *
+     * @return string|null
+     */
+    public function getBeforeAutomaticReviews(): ?string
+    {
+        return $this->container['beforeAutomaticReviews'];
+    }
+
+    /**
+     * Sets beforeAutomaticReviews
+     *
+     * @param string|null $beforeAutomaticReviews Which pushes to the repository's pull requests were reviewed before the change (organisation_default, every_push, once_per_pull_request)
+     *
+     * @return $this
+     */
+    public function setBeforeAutomaticReviews(?string $beforeAutomaticReviews): static
+    {
+        if (is_null($beforeAutomaticReviews)) {
+            throw new InvalidArgumentException('non-nullable beforeAutomaticReviews cannot be null');
+        }
+        $this->container['beforeAutomaticReviews'] = $beforeAutomaticReviews;
+
+        return $this;
+    }
+
+    /**
+     * Gets beforeDraftReviews
+     *
+     * @return string|null
+     */
+    public function getBeforeDraftReviews(): ?string
+    {
+        return $this->container['beforeDraftReviews'];
+    }
+
+    /**
+     * Sets beforeDraftReviews
+     *
+     * @param string|null $beforeDraftReviews Whether the repository's draft pull requests were reviewed before the change (organisation_default, review, skip)
+     *
+     * @return $this
+     */
+    public function setBeforeDraftReviews(?string $beforeDraftReviews): static
+    {
+        if (is_null($beforeDraftReviews)) {
+            throw new InvalidArgumentException('non-nullable beforeDraftReviews cannot be null');
+        }
+        $this->container['beforeDraftReviews'] = $beforeDraftReviews;
+
+        return $this;
+    }
+
+    /**
+     * Gets beforeNoIssueReviews
+     *
+     * @return string|null
+     */
+    public function getBeforeNoIssueReviews(): ?string
+    {
+        return $this->container['beforeNoIssueReviews'];
+    }
+
+    /**
+     * Sets beforeNoIssueReviews
+     *
+     * @param string|null $beforeNoIssueReviews Whether a review of the repository's pull request that found no issues posted a comment before the change (organisation_default, post, skip)
+     *
+     * @return $this
+     */
+    public function setBeforeNoIssueReviews(?string $beforeNoIssueReviews): static
+    {
+        if (is_null($beforeNoIssueReviews)) {
+            throw new InvalidArgumentException('non-nullable beforeNoIssueReviews cannot be null');
+        }
+        $this->container['beforeNoIssueReviews'] = $beforeNoIssueReviews;
+
+        return $this;
+    }
+
+    /**
+     * Gets changed
+     *
+     * @return string|null
+     */
+    public function getChanged(): ?string
+    {
+        return $this->container['changed'];
+    }
+
+    /**
+     * Sets changed
+     *
+     * @param string|null $changed Which of the repository's review settings the update changed, comma separated (automatic_reviews, draft_reviews, no_issue_reviews). Absent when reviews were turned on or off
+     *
+     * @return $this
+     */
+    public function setChanged(?string $changed): static
+    {
+        if (is_null($changed)) {
+            throw new InvalidArgumentException('non-nullable changed cannot be null');
+        }
+        $this->container['changed'] = $changed;
+
+        return $this;
+    }
 
     /**
      * Gets reviews

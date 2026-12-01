@@ -707,6 +707,7 @@ src/Model/AuditLogsRbacRoleUpdatedV1.php
 src/Model/AuditLogsRbacRoleUpdatedV2.php
 src/Model/AuditLogsReliabilityReviewRepositoryUpdatedV1.php
 src/Model/AuditLogsReliabilityReviewRepositoryUpdatedV2.php
+src/Model/AuditLogsReliabilityReviewRepositoryUpdatedV3.php
 src/Model/AuditLogsReliabilityReviewRuleCreatedV1.php
 src/Model/AuditLogsReliabilityReviewRuleDeletedV1.php
 src/Model/AuditLogsReliabilityReviewRuleUpdatedV1.php
