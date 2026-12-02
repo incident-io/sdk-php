@@ -252,6 +252,7 @@ class APIKeyRoleV1 implements ModelInterface, ArrayAccess, JsonSerializable
     public const NAME_TELEMETRY_DATA_SOURCE_UPDATE = 'telemetry_data_source_update';
     public const NAME_POLICIES_VIEWER = 'policies_viewer';
     public const NAME_POLICY_FINDINGS_MANAGE = 'policy_findings_manage';
+    public const NAME_PRIVATE_POLICIES_EDITOR = 'private_policies_editor';
     public const NAME_PAY_REPORTS_VIEWER = 'pay_reports_viewer';
     public const NAME_PAY_REPORTS_EDITOR = 'pay_reports_editor';
     public const NAME_PAY_CONFIGS_VIEWER = 'pay_configs_viewer';
@@ -311,6 +312,7 @@ class APIKeyRoleV1 implements ModelInterface, ArrayAccess, JsonSerializable
             self::NAME_TELEMETRY_DATA_SOURCE_UPDATE,
             self::NAME_POLICIES_VIEWER,
             self::NAME_POLICY_FINDINGS_MANAGE,
+            self::NAME_PRIVATE_POLICIES_EDITOR,
             self::NAME_PAY_REPORTS_VIEWER,
             self::NAME_PAY_REPORTS_EDITOR,
             self::NAME_PAY_CONFIGS_VIEWER,

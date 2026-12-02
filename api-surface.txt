@@ -1726,6 +1726,7 @@ const IncidentIo\Model\APIKeyRoleV1::NAME_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_POSTMORTEMS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_POST_INCIDENT_FLOW_OPT_OUT
 const IncidentIo\Model\APIKeyRoleV1::NAME_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
+const IncidentIo\Model\APIKeyRoleV1::NAME_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_PRIVATE_WORKFLOWS_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_SCHEDULES_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_SCHEDULES_READER
@@ -1793,6 +1794,7 @@ const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POSTMORTEMS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POST_INCIDENT_FLOW_OPT_OUT
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
+const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_PRIVATE_WORKFLOWS_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_SCHEDULES_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_SCHEDULES_READER
@@ -1863,6 +1865,7 @@ const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POSTMORTEMS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POST_INCIDENT_FLOW_OPT_OUT
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
+const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_PRIVATE_WORKFLOWS_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_SCHEDULES_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_SCHEDULES_READER
@@ -4160,6 +4163,7 @@ const IncidentIo\Model\IdentityV1::ROLES_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_POSTMORTEMS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_POST_INCIDENT_FLOW_OPT_OUT
 const IncidentIo\Model\IdentityV1::ROLES_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
+const IncidentIo\Model\IdentityV1::ROLES_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_PRIVATE_WORKFLOWS_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_SCHEDULES_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_SCHEDULES_READER

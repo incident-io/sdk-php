@@ -34,7 +34,7 @@ use IncidentIo\ObjectSerializer;
 /**
  * EscalationPriorityV2 Class Doc Comment
  *
- * @description The priority associated with this escalation.
+ * @description The escalation urgency this escalation pages with. This used to be the alert priority.
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
@@ -278,7 +278,7 @@ class EscalationPriorityV2 implements ModelInterface, ArrayAccess, JsonSerializa
     /**
      * Sets name
      *
-     * @param string $name The human readable label for this priority
+     * @param string $name The name of the escalation urgency this escalation pages with
      *
      * @return $this
      */

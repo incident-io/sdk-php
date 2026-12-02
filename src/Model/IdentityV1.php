@@ -270,6 +270,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
     public const ROLES_TELEMETRY_DATA_SOURCE_UPDATE = 'telemetry_data_source_update';
     public const ROLES_POLICIES_VIEWER = 'policies_viewer';
     public const ROLES_POLICY_FINDINGS_MANAGE = 'policy_findings_manage';
+    public const ROLES_PRIVATE_POLICIES_EDITOR = 'private_policies_editor';
     public const ROLES_PAY_REPORTS_VIEWER = 'pay_reports_viewer';
     public const ROLES_PAY_REPORTS_EDITOR = 'pay_reports_editor';
     public const ROLES_PAY_CONFIGS_VIEWER = 'pay_configs_viewer';
@@ -343,6 +344,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
             self::ROLES_TELEMETRY_DATA_SOURCE_UPDATE,
             self::ROLES_POLICIES_VIEWER,
             self::ROLES_POLICY_FINDINGS_MANAGE,
+            self::ROLES_PRIVATE_POLICIES_EDITOR,
             self::ROLES_PAY_REPORTS_VIEWER,
             self::ROLES_PAY_REPORTS_EDITOR,
             self::ROLES_PAY_CONFIGS_VIEWER,

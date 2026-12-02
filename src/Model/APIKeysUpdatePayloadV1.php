@@ -270,6 +270,7 @@ class APIKeysUpdatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
     public const ROLE_NAMES_TELEMETRY_DATA_SOURCE_UPDATE = 'telemetry_data_source_update';
     public const ROLE_NAMES_POLICIES_VIEWER = 'policies_viewer';
     public const ROLE_NAMES_POLICY_FINDINGS_MANAGE = 'policy_findings_manage';
+    public const ROLE_NAMES_PRIVATE_POLICIES_EDITOR = 'private_policies_editor';
     public const ROLE_NAMES_PAY_REPORTS_VIEWER = 'pay_reports_viewer';
     public const ROLE_NAMES_PAY_REPORTS_EDITOR = 'pay_reports_editor';
     public const ROLE_NAMES_PAY_CONFIGS_VIEWER = 'pay_configs_viewer';
@@ -343,6 +344,7 @@ class APIKeysUpdatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
             self::ROLE_NAMES_TELEMETRY_DATA_SOURCE_UPDATE,
             self::ROLE_NAMES_POLICIES_VIEWER,
             self::ROLE_NAMES_POLICY_FINDINGS_MANAGE,
+            self::ROLE_NAMES_PRIVATE_POLICIES_EDITOR,
             self::ROLE_NAMES_PAY_REPORTS_VIEWER,
             self::ROLE_NAMES_PAY_REPORTS_EDITOR,
             self::ROLE_NAMES_PAY_CONFIGS_VIEWER,
