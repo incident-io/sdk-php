@@ -287,6 +287,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
     public const ROLE_NAMES_USER_SESSIONS_REVOKE = 'user_sessions_revoke';
     public const ROLE_NAMES_USERS_VIEWER = 'users_viewer';
     public const ROLE_NAMES_ACCESS_CONTROL_MANAGE = 'access_control_manage';
+    public const ROLE_NAMES_AUDIT_LOGS_VIEWER = 'audit_logs_viewer';
     public const TEAM_ROLE_NAMES_CATALOG_EDITOR = 'catalog_editor';
     public const TEAM_ROLE_NAMES_SCHEDULES_EDITOR = 'schedules_editor';
     public const TEAM_ROLE_NAMES_SCHEDULES_READER = 'schedules_reader';
@@ -361,6 +362,7 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
             self::ROLE_NAMES_USER_SESSIONS_REVOKE,
             self::ROLE_NAMES_USERS_VIEWER,
             self::ROLE_NAMES_ACCESS_CONTROL_MANAGE,
+            self::ROLE_NAMES_AUDIT_LOGS_VIEWER,
         ];
     }
 
