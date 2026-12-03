@@ -291,6 +291,9 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public const TYPE_STATUS_PAGE = 'status_page';
     public const TYPE_STATUS_PAGE_SUB_PAGE = 'status_page_sub_page';
     public const TYPE_STATUS_PAGE_TEMPLATE = 'status_page_template';
+    public const TYPE_STATUS_PAGE_APPROVAL_RULE = 'status_page_approval_rule';
+    public const TYPE_STATUS_PAGE_INCIDENT = 'status_page_incident';
+    public const TYPE_STATUS_PAGE_INCIDENT_UPDATE = 'status_page_incident_update';
     public const TYPE_TEAM_SETTINGS = 'team_settings';
     public const TYPE_TELEMETRY_DATA_SOURCE = 'telemetry_data_source';
     public const TYPE_TWILIO_CONNECTION = 'twilio_connection';
@@ -382,6 +385,9 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
             self::TYPE_STATUS_PAGE,
             self::TYPE_STATUS_PAGE_SUB_PAGE,
             self::TYPE_STATUS_PAGE_TEMPLATE,
+            self::TYPE_STATUS_PAGE_APPROVAL_RULE,
+            self::TYPE_STATUS_PAGE_INCIDENT,
+            self::TYPE_STATUS_PAGE_INCIDENT_UPDATE,
             self::TYPE_TEAM_SETTINGS,
             self::TYPE_TELEMETRY_DATA_SOURCE,
             self::TYPE_TWILIO_CONNECTION,

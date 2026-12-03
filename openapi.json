@@ -33777,6 +33777,92 @@
         ],
         "type": "object"
       },
+      "AuditLogStatusPageApprovalRuleUpdatedMetadataV2": {
+        "example": {
+          "approvers": "Priya Shah, Comms, Primary on-call",
+          "bypass_enabled": "true",
+          "bypassers": "Incident Lead, Primary on-call",
+          "dismiss_approvals_on_edit": "true",
+          "enabled": "true",
+          "exclude_authors": "true",
+          "required_approvals": "2"
+        },
+        "properties": {
+          "approvers": {
+            "description": "Who can approve an update: the users, teams, schedules and incident roles chosen, separated by commas, with the names they had then",
+            "example": "Priya Shah, Comms, Primary on-call",
+            "type": "string"
+          },
+          "bypass_enabled": {
+            "description": "Whether some people can publish an update without enough approvals",
+            "example": "true",
+            "type": "string"
+          },
+          "bypassers": {
+            "description": "Who can publish an update without enough approvals: the users, teams, schedules and incident roles chosen, separated by commas, with the names they had then. They're kept while bypass_enabled is false, for when it's turned back on",
+            "example": "Incident Lead, Primary on-call",
+            "type": "string"
+          },
+          "dismiss_approvals_on_edit": {
+            "description": "Whether editing an update removes the approvals it already has",
+            "example": "true",
+            "type": "string"
+          },
+          "enabled": {
+            "description": "Whether updates to the status page need approval after the change",
+            "example": "true",
+            "type": "string"
+          },
+          "exclude_authors": {
+            "description": "Whether the people who wrote an update are stopped from approving it",
+            "example": "true",
+            "type": "string"
+          },
+          "required_approvals": {
+            "description": "How many approvals an update needs before it can be published",
+            "example": "2",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2": {
+        "example": {
+          "allowed_as_kind": "schedule",
+          "allowed_as_name": "Primary on-call",
+          "approvals": "1",
+          "reason": "Customers need to know now. Errors are up in every region.",
+          "required_approvals": "2"
+        },
+        "properties": {
+          "allowed_as_kind": {
+            "description": "What let the person publish without approval: user, team, role or schedule",
+            "example": "schedule",
+            "type": "string"
+          },
+          "allowed_as_name": {
+            "description": "The name of the user, team, role or schedule that let the person publish without approval, as it was then",
+            "example": "Primary on-call",
+            "type": "string"
+          },
+          "approvals": {
+            "description": "How many approvals the update had when it was published",
+            "example": "1",
+            "type": "string"
+          },
+          "reason": {
+            "description": "Why the person published the update without waiting for approval",
+            "example": "Customers need to know now. Errors are up in every region.",
+            "type": "string"
+          },
+          "required_approvals": {
+            "description": "How many approvals the status page requires",
+            "example": "2",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
       "AuditLogTargetV2": {
         "example": {
           "id": "01FCNDV6P870EA6S7TK1DSYDG0",
@@ -33870,6 +33956,9 @@
               "status_page",
               "status_page_sub_page",
               "status_page_template",
+              "status_page_approval_rule",
+              "status_page_incident",
+              "status_page_incident_update",
               "team_settings",
               "telemetry_data_source",
               "twilio_connection",
@@ -65783,6 +65872,104 @@
         ],
         "type": "object"
       },
+      "AuditLogsStatusPageApprovalRuleUpdatedV1": {
+        "example": {
+          "action": "status_page_approval_rule.updated",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "approvers": "Priya Shah, Comms, Primary on-call",
+            "bypass_enabled": "true",
+            "bypassers": "Incident Lead, Primary on-call",
+            "dismiss_approvals_on_edit": "true",
+            "enabled": "true",
+            "exclude_authors": "true",
+            "required_approvals": "2"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Approvals for Public Page",
+              "type": "status_page_approval_rule"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Public Page",
+              "type": "status_page"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "status_page_approval_rule.updated",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogStatusPageApprovalRuleUpdatedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Approvals for Public Page",
+                "type": "status_page_approval_rule"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Public Page",
+                "type": "status_page"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
+        ],
+        "type": "object"
+      },
       "AuditLogsStatusPageCreatedV1": {
         "example": {
           "action": "status_page.created",
@@ -66069,6 +66256,397 @@
           "version": {
             "description": "Which version the event is",
             "example": 2,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context"
+        ],
+        "type": "object"
+      },
+      "AuditLogsStatusPageIncidentUpdateApprovalBypassedV1": {
+        "example": {
+          "action": "status_page_incident_update.approval_bypassed",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "allowed_as_kind": "schedule",
+            "allowed_as_name": "Primary on-call",
+            "approvals": "1",
+            "reason": "Customers need to know now. Errors are up in every region.",
+            "required_approvals": "2"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Update to Checkout errors",
+              "type": "status_page_incident_update"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Checkout errors",
+              "type": "status_page_incident"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Public Page",
+              "type": "status_page"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "status_page_incident_update.approval_bypassed",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Update to Checkout errors",
+                "type": "status_page_incident_update"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Checkout errors",
+                "type": "status_page_incident"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Public Page",
+                "type": "status_page"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
+        ],
+        "type": "object"
+      },
+      "AuditLogsStatusPageIncidentUpdateApprovalRequestedV1": {
+        "example": {
+          "action": "status_page_incident_update.approval_requested",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Update to Checkout errors",
+              "type": "status_page_incident_update"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Checkout errors",
+              "type": "status_page_incident"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Public Page",
+              "type": "status_page"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "status_page_incident_update.approval_requested",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Update to Checkout errors",
+                "type": "status_page_incident_update"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Checkout errors",
+                "type": "status_page_incident"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Public Page",
+                "type": "status_page"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context"
+        ],
+        "type": "object"
+      },
+      "AuditLogsStatusPageIncidentUpdateApprovalRevokedV1": {
+        "example": {
+          "action": "status_page_incident_update.approval_revoked",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Update to Checkout errors",
+              "type": "status_page_incident_update"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Checkout errors",
+              "type": "status_page_incident"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Public Page",
+              "type": "status_page"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "status_page_incident_update.approval_revoked",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Update to Checkout errors",
+                "type": "status_page_incident_update"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Checkout errors",
+                "type": "status_page_incident"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Public Page",
+                "type": "status_page"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context"
+        ],
+        "type": "object"
+      },
+      "AuditLogsStatusPageIncidentUpdateApprovedV1": {
+        "example": {
+          "action": "status_page_incident_update.approved",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Update to Checkout errors",
+              "type": "status_page_incident_update"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Checkout errors",
+              "type": "status_page_incident"
+            },
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Public Page",
+              "type": "status_page"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "status_page_incident_update.approved",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Update to Checkout errors",
+                "type": "status_page_incident_update"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Checkout errors",
+                "type": "status_page_incident"
+              },
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Public Page",
+                "type": "status_page"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
             "format": "int64",
             "type": "integer"
           }
@@ -260924,6 +261502,297 @@
                 },
                 "schema": {
                   "$ref": "#/components/schemas/AuditLogsStatusPageUpdatedV2"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/status_page_approval_rule.updated.1": {
+      "get": {
+        "description": "This entry is created whenever someone saves the approval settings of a status page",
+        "operationId": "StatusPageApprovalRuleUpdatedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "status_page_approval_rule.updated",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "approvers": "Priya Shah, Comms, Primary on-call",
+                    "bypass_enabled": "true",
+                    "bypassers": "Incident Lead, Primary on-call",
+                    "dismiss_approvals_on_edit": "true",
+                    "enabled": "true",
+                    "exclude_authors": "true",
+                    "required_approvals": "2"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Approvals for Public Page",
+                      "type": "status_page_approval_rule"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Public Page",
+                      "type": "status_page"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsStatusPageApprovalRuleUpdatedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/status_page_incident_update.approval_bypassed.1": {
+      "get": {
+        "description": "This entry is created whenever someone publishes a status page update without the approvals its status page requires",
+        "operationId": "StatusPageIncidentUpdateApprovalBypassedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "status_page_incident_update.approval_bypassed",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "allowed_as_kind": "schedule",
+                    "allowed_as_name": "Primary on-call",
+                    "approvals": "1",
+                    "reason": "Customers need to know now. Errors are up in every region.",
+                    "required_approvals": "2"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Update to Checkout errors",
+                      "type": "status_page_incident_update"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Checkout errors",
+                      "type": "status_page_incident"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Public Page",
+                      "type": "status_page"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsStatusPageIncidentUpdateApprovalBypassedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/status_page_incident_update.approval_requested.1": {
+      "get": {
+        "description": "This entry is created whenever someone asks for a draft status page update to be approved",
+        "operationId": "StatusPageIncidentUpdateApprovalRequestedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "status_page_incident_update.approval_requested",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Update to Checkout errors",
+                      "type": "status_page_incident_update"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Checkout errors",
+                      "type": "status_page_incident"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Public Page",
+                      "type": "status_page"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsStatusPageIncidentUpdateApprovalRequestedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/status_page_incident_update.approval_revoked.1": {
+      "get": {
+        "description": "This entry is created whenever someone takes back their approval of a draft status page update",
+        "operationId": "StatusPageIncidentUpdateApprovalRevokedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "status_page_incident_update.approval_revoked",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Update to Checkout errors",
+                      "type": "status_page_incident_update"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Checkout errors",
+                      "type": "status_page_incident"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Public Page",
+                      "type": "status_page"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsStatusPageIncidentUpdateApprovalRevokedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/status_page_incident_update.approved.1": {
+      "get": {
+        "description": "This entry is created whenever someone approves a draft status page update",
+        "operationId": "StatusPageIncidentUpdateApprovedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "status_page_incident_update.approved",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Update to Checkout errors",
+                      "type": "status_page_incident_update"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Checkout errors",
+                      "type": "status_page_incident"
+                    },
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Public Page",
+                      "type": "status_page"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsStatusPageIncidentUpdateApprovedV1"
                 }
               }
             },
