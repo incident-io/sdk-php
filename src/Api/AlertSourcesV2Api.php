@@ -217,6 +217,12 @@ class AlertSourcesV2Api
                         $request,
                         $response,
                     );
+                case 402:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
                 case 403:
                     return $this->handleResponseWithDataType(
                         '\IncidentIo\Model\ErrorResponse',
@@ -322,6 +328,14 @@ class AlertSourcesV2Api
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\IncidentIo\Model\ErrorResponse',
@@ -688,6 +702,14 @@ class AlertSourcesV2Api
                     );
                     $e->setResponseObject($data);
                     throw $e;
+                case 402:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
                 case 403:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
@@ -997,6 +1019,12 @@ class AlertSourcesV2Api
                         $request,
                         $response,
                     );
+                case 402:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
                 case 403:
                     return $this->handleResponseWithDataType(
                         '\IncidentIo\Model\ErrorResponse',
@@ -1102,6 +1130,14 @@ class AlertSourcesV2Api
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\IncidentIo\Model\ErrorResponse',
@@ -1415,6 +1451,12 @@ class AlertSourcesV2Api
                         $request,
                         $response,
                     );
+                case 402:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
                 case 403:
                     return $this->handleResponseWithDataType(
                         '\IncidentIo\Model\ErrorResponse',
@@ -1520,6 +1562,14 @@ class AlertSourcesV2Api
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\IncidentIo\Model\ErrorResponse',
@@ -1857,6 +1907,12 @@ class AlertSourcesV2Api
                         $request,
                         $response,
                     );
+                case 402:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
                 case 403:
                     return $this->handleResponseWithDataType(
                         '\IncidentIo\Model\ErrorResponse',
@@ -1962,6 +2018,14 @@ class AlertSourcesV2Api
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\IncidentIo\Model\ErrorResponse',
@@ -2341,6 +2405,14 @@ class AlertSourcesV2Api
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\IncidentIo\Model\ErrorResponse',

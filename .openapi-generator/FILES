@@ -395,6 +395,9 @@ src/Model/AuditLogsAlertChatMessageTemplateDeletedV1.php
 src/Model/AuditLogsAlertChatMessageTemplateDeletedV2.php
 src/Model/AuditLogsAlertChatMessageTemplateUpdatedV1.php
 src/Model/AuditLogsAlertChatMessageTemplateUpdatedV2.php
+src/Model/AuditLogsAlertGroupingPreferenceCreatedV1.php
+src/Model/AuditLogsAlertGroupingPreferenceDeletedV1.php
+src/Model/AuditLogsAlertGroupingPreferenceUpdatedV1.php
 src/Model/AuditLogsAlertPriorityCreatedV1.php
 src/Model/AuditLogsAlertPriorityCreatedV2.php
 src/Model/AuditLogsAlertPriorityDeletedV1.php
@@ -409,6 +412,9 @@ src/Model/AuditLogsAlertRouteDeletedV1.php
 src/Model/AuditLogsAlertRouteDeletedV2.php
 src/Model/AuditLogsAlertRouteUpdatedV1.php
 src/Model/AuditLogsAlertRouteUpdatedV2.php
+src/Model/AuditLogsAlertRuleCreatedV1.php
+src/Model/AuditLogsAlertRuleDeletedV1.php
+src/Model/AuditLogsAlertRuleUpdatedV1.php
 src/Model/AuditLogsAlertSchemaUpdatedV1.php
 src/Model/AuditLogsAlertSchemaUpdatedV2.php
 src/Model/AuditLogsAlertScrubbedV1.php

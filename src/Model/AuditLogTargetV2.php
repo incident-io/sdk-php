@@ -224,6 +224,8 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public const TYPE_ALERT = 'alert';
     public const TYPE_ALERT_CHAT_MESSAGE_TEMPLATE = 'alert_chat_message_template';
     public const TYPE_ALERT_ROUTE = 'alert_route';
+    public const TYPE_ALERT_RULE = 'alert_rule';
+    public const TYPE_ALERT_GROUPING_PREFERENCE = 'alert_grouping_preference';
     public const TYPE_ALERT_SCHEMA = 'alert_schema';
     public const TYPE_ALERT_SOURCE = 'alert_source';
     public const TYPE_ALERT_PRIORITY = 'alert_priority';
@@ -320,6 +322,8 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
             self::TYPE_ALERT,
             self::TYPE_ALERT_CHAT_MESSAGE_TEMPLATE,
             self::TYPE_ALERT_ROUTE,
+            self::TYPE_ALERT_RULE,
+            self::TYPE_ALERT_GROUPING_PREFERENCE,
             self::TYPE_ALERT_SCHEMA,
             self::TYPE_ALERT_SOURCE,
             self::TYPE_ALERT_PRIORITY,

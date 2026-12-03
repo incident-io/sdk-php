@@ -239,6 +239,7 @@ class ErrorResponse implements ModelInterface, ArrayAccess, JsonSerializable
     public const TYPE_INVALID_REQUEST_ERROR = 'invalid_request_error';
     public const TYPE_AUTHENTICATION_ERROR = 'authentication_error';
     public const TYPE_RESOURCE_FORBIDDEN = 'resource_forbidden';
+    public const TYPE_PAYMENT_REQUIRED = 'payment_required';
     public const TYPE_NOT_FOUND = 'not_found';
     public const TYPE_NOT_ACCEPTABLE = 'not_acceptable';
     public const TYPE_METHOD_NOT_ALLOWED = 'method_not_allowed';
@@ -263,6 +264,7 @@ class ErrorResponse implements ModelInterface, ArrayAccess, JsonSerializable
             self::TYPE_INVALID_REQUEST_ERROR,
             self::TYPE_AUTHENTICATION_ERROR,
             self::TYPE_RESOURCE_FORBIDDEN,
+            self::TYPE_PAYMENT_REQUIRED,
             self::TYPE_NOT_FOUND,
             self::TYPE_NOT_ACCEPTABLE,
             self::TYPE_METHOD_NOT_ALLOWED,

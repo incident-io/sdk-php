@@ -206,6 +206,12 @@ class StatusPagesV1Api
                         $request,
                         $response,
                     );
+                case 402:
+                    return $this->handleResponseWithDataType(
+                        '\IncidentIo\Model\ErrorResponse',
+                        $request,
+                        $response,
+                    );
                 case 403:
                     return $this->handleResponseWithDataType(
                         '\IncidentIo\Model\ErrorResponse',
@@ -311,6 +317,14 @@ class StatusPagesV1Api
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\IncidentIo\Model\ErrorResponse',

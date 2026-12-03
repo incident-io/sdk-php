@@ -395,6 +395,9 @@ class IncidentIo\Model\AuditLogsAlertChatMessageTemplateDeletedV1
 class IncidentIo\Model\AuditLogsAlertChatMessageTemplateDeletedV2
 class IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV1
 class IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV2
+class IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1
+class IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1
+class IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1
 class IncidentIo\Model\AuditLogsAlertPriorityCreatedV1
 class IncidentIo\Model\AuditLogsAlertPriorityCreatedV2
 class IncidentIo\Model\AuditLogsAlertPriorityDeletedV1
@@ -409,6 +412,9 @@ class IncidentIo\Model\AuditLogsAlertRouteDeletedV1
 class IncidentIo\Model\AuditLogsAlertRouteDeletedV2
 class IncidentIo\Model\AuditLogsAlertRouteUpdatedV1
 class IncidentIo\Model\AuditLogsAlertRouteUpdatedV2
+class IncidentIo\Model\AuditLogsAlertRuleCreatedV1
+class IncidentIo\Model\AuditLogsAlertRuleDeletedV1
+class IncidentIo\Model\AuditLogsAlertRuleUpdatedV1
 class IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1
 class IncidentIo\Model\AuditLogsAlertSchemaUpdatedV2
 class IncidentIo\Model\AuditLogsAlertScrubbedV1
@@ -2587,8 +2593,10 @@ const IncidentIo\Model\AuditLogTargetV2::TYPE_ACCESS_GRANT_SETTING
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ACTIVITY_LOG
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT_CHAT_MESSAGE_TEMPLATE
+const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT_GROUPING_PREFERENCE
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT_PRIORITY
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT_ROUTE
+const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT_RULE
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT_SCHEMA
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ALERT_SOURCE
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ANNOUNCEMENT_POST_TEMPLATE
@@ -2708,6 +2716,9 @@ const IncidentIo\Model\AuditLogsAlertChatMessageTemplateDeletedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertChatMessageTemplateDeletedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertPriorityCreatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertPriorityCreatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertPriorityDeletedV1::DISCRIMINATOR
@@ -2722,6 +2733,9 @@ const IncidentIo\Model\AuditLogsAlertRouteDeletedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRouteDeletedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRouteUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRouteUpdatedV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertRuleCreatedV1::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertRuleDeletedV1::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertRuleUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertSchemaUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertScrubbedV1::DISCRIMINATOR
@@ -3746,6 +3760,7 @@ const IncidentIo\Model\ErrorResponse::TYPE_METHOD_NOT_ALLOWED
 const IncidentIo\Model\ErrorResponse::TYPE_NOT_ACCEPTABLE
 const IncidentIo\Model\ErrorResponse::TYPE_NOT_FOUND
 const IncidentIo\Model\ErrorResponse::TYPE_PAYLOAD_TOO_LARGE
+const IncidentIo\Model\ErrorResponse::TYPE_PAYMENT_REQUIRED
 const IncidentIo\Model\ErrorResponse::TYPE_PRECONDITION_FAILED
 const IncidentIo\Model\ErrorResponse::TYPE_RATE_LIMIT_REACHED
 const IncidentIo\Model\ErrorResponse::TYPE_REQUEST_TIMEOUT
@@ -15345,6 +15360,24 @@ property IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV2 context
 property IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV2 occurredAt
 property IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV2 targets
 property IncidentIo\Model\AuditLogsAlertChatMessageTemplateUpdatedV2 version
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1 action
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1 actor
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1 context
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1 occurredAt
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1 targets
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceCreatedV1 version
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1 action
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1 actor
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1 context
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1 occurredAt
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1 targets
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceDeletedV1 version
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1 action
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1 actor
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1 context
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1 occurredAt
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1 targets
+property IncidentIo\Model\AuditLogsAlertGroupingPreferenceUpdatedV1 version
 property IncidentIo\Model\AuditLogsAlertPriorityCreatedV1 action
 property IncidentIo\Model\AuditLogsAlertPriorityCreatedV1 actor
 property IncidentIo\Model\AuditLogsAlertPriorityCreatedV1 context
@@ -15429,6 +15462,24 @@ property IncidentIo\Model\AuditLogsAlertRouteUpdatedV2 context
 property IncidentIo\Model\AuditLogsAlertRouteUpdatedV2 occurredAt
 property IncidentIo\Model\AuditLogsAlertRouteUpdatedV2 targets
 property IncidentIo\Model\AuditLogsAlertRouteUpdatedV2 version
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 action
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 actor
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 context
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 occurredAt
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 targets
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 version
+property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 action
+property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 actor
+property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 context
+property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 occurredAt
+property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 targets
+property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 version
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 action
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 actor
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 context
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 occurredAt
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 targets
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 version
 property IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1 action
 property IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1 actor
 property IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1 context
