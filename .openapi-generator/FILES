@@ -302,6 +302,8 @@ src/Model/AnnouncementTemplatesUpdateResultV2.php
 src/Model/AnyOfInterface.php
 src/Model/AuditLogAPIKeyExpiryMetadataV2.php
 src/Model/AuditLogAPIKeyExpiryPolicyUpdatedMetadataV2.php
+src/Model/AuditLogAccessGrantChangedMetadataV2.php
+src/Model/AuditLogAccessGrantSettingChangedMetadataV2.php
 src/Model/AuditLogActorMetadataV2.php
 src/Model/AuditLogActorV2.php
 src/Model/AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2.php
@@ -381,6 +383,10 @@ src/Model/AuditLogsAPIKeyRotatedV2.php
 src/Model/AuditLogsAPIKeyRotatedV3.php
 src/Model/AuditLogsAPIKeyUpdatedV1.php
 src/Model/AuditLogsAPIKeyUpdatedV2.php
+src/Model/AuditLogsAccessGrantArchivedV1.php
+src/Model/AuditLogsAccessGrantCreatedV1.php
+src/Model/AuditLogsAccessGrantSettingUpdatedV1.php
+src/Model/AuditLogsAccessGrantUpdatedV1.php
 src/Model/AuditLogsActivityLogScrubbedV1.php
 src/Model/AuditLogsActivityLogScrubbedV2.php
 src/Model/AuditLogsAlertChatMessageTemplateCreatedV1.php

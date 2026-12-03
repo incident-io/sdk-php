@@ -31863,6 +31863,94 @@
         ],
         "type": "object"
       },
+      "AuditLogAccessGrantChangedMetadataV2": {
+        "example": {
+          "after_privileges": "integrations.configure,integrations.manage",
+          "before_privileges": "integrations.configure",
+          "principal_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+          "principal_type": "access_group",
+          "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+          "resource_type": "telemetry_data_source"
+        },
+        "properties": {
+          "after_privileges": {
+            "description": "The privileges after the change, comma-separated. Empty when the grant is archived.",
+            "example": "integrations.configure,integrations.manage",
+            "type": "string"
+          },
+          "before_privileges": {
+            "description": "The privileges before the change, comma-separated. Empty when the grant is created.",
+            "example": "integrations.configure",
+            "type": "string"
+          },
+          "principal_id": {
+            "description": "The ID of the principal that holds the grant",
+            "example": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "type": "string"
+          },
+          "principal_type": {
+            "description": "The type of principal that holds the grant",
+            "example": "access_group",
+            "type": "string"
+          },
+          "resource_id": {
+            "description": "The ID of the resource the grant is on",
+            "example": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "type": "string"
+          },
+          "resource_type": {
+            "description": "The type of resource the grant is on",
+            "example": "telemetry_data_source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "principal_type",
+          "principal_id",
+          "resource_type",
+          "resource_id",
+          "before_privileges",
+          "after_privileges"
+        ],
+        "type": "object"
+      },
+      "AuditLogAccessGrantSettingChangedMetadataV2": {
+        "example": {
+          "after_mode": "exclude_ancestors",
+          "before_mode": "all",
+          "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+          "resource_type": "telemetry_data_source"
+        },
+        "properties": {
+          "after_mode": {
+            "description": "Which grants the resource inherits after the change",
+            "example": "exclude_ancestors",
+            "type": "string"
+          },
+          "before_mode": {
+            "description": "Which grants the resource inherited before the change",
+            "example": "all",
+            "type": "string"
+          },
+          "resource_id": {
+            "description": "The ID of the resource the setting is on",
+            "example": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "type": "string"
+          },
+          "resource_type": {
+            "description": "The type of resource the setting is on",
+            "example": "telemetry_data_source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "resource_type",
+          "resource_id",
+          "before_mode",
+          "after_mode"
+        ],
+        "type": "object"
+      },
       "AuditLogActorMetadataV2": {
         "example": {
           "alert_source_id": "01FCNDV6P870EA6S7TK1DSYDG0",
@@ -33883,6 +33971,8 @@
           "type": {
             "description": "The type of target",
             "enum": [
+              "access_grant",
+              "access_grant_setting",
               "api_key",
               "alert",
               "alert_chat_message_template",
@@ -35315,6 +35405,352 @@
           "actor",
           "targets",
           "context"
+        ],
+        "type": "object"
+      },
+      "AuditLogsAccessGrantArchivedV1": {
+        "example": {
+          "action": "access_grant.archived",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "after_privileges": "integrations.configure,integrations.manage",
+            "before_privileges": "integrations.configure",
+            "principal_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "principal_type": "access_group",
+            "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "resource_type": "telemetry_data_source"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+              "type": "access_grant"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "access_grant.archived",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogAccessGrantChangedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+                "type": "access_grant"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
+        ],
+        "type": "object"
+      },
+      "AuditLogsAccessGrantCreatedV1": {
+        "example": {
+          "action": "access_grant.created",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "after_privileges": "integrations.configure,integrations.manage",
+            "before_privileges": "integrations.configure",
+            "principal_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "principal_type": "access_group",
+            "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "resource_type": "telemetry_data_source"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+              "type": "access_grant"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "access_grant.created",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogAccessGrantChangedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+                "type": "access_grant"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
+        ],
+        "type": "object"
+      },
+      "AuditLogsAccessGrantSettingUpdatedV1": {
+        "example": {
+          "action": "access_grant_setting.updated",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "after_mode": "exclude_ancestors",
+            "before_mode": "all",
+            "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "resource_type": "telemetry_data_source"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Access grant setting (01FCNDV6P870EA6S7TK1DSYDG0)",
+              "type": "access_grant_setting"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "access_grant_setting.updated",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogAccessGrantSettingChangedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Access grant setting (01FCNDV6P870EA6S7TK1DSYDG0)",
+                "type": "access_grant_setting"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
+        ],
+        "type": "object"
+      },
+      "AuditLogsAccessGrantUpdatedV1": {
+        "example": {
+          "action": "access_grant.updated",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "after_privileges": "integrations.configure,integrations.manage",
+            "before_privileges": "integrations.configure",
+            "principal_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "principal_type": "access_group",
+            "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "resource_type": "telemetry_data_source"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+              "type": "access_grant"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "access_grant.updated",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogAccessGrantChangedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+                "type": "access_grant"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
         ],
         "type": "object"
       },
@@ -242021,6 +242457,220 @@
     }
   ],
   "x-webhooks": {
+    "/x-audit-logs/access_grant.archived.1": {
+      "get": {
+        "description": "This entry is created whenever a role loses all its privileges on a resource",
+        "operationId": "AccessGrantArchivedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "access_grant.archived",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "after_privileges": "integrations.configure,integrations.manage",
+                    "before_privileges": "integrations.configure",
+                    "principal_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "principal_type": "access_group",
+                    "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "resource_type": "telemetry_data_source"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+                      "type": "access_grant"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsAccessGrantArchivedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/access_grant.created.1": {
+      "get": {
+        "description": "This entry is created whenever a role gets privileges on a resource it had none on",
+        "operationId": "AccessGrantCreatedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "access_grant.created",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "after_privileges": "integrations.configure,integrations.manage",
+                    "before_privileges": "integrations.configure",
+                    "principal_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "principal_type": "access_group",
+                    "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "resource_type": "telemetry_data_source"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+                      "type": "access_grant"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsAccessGrantCreatedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/access_grant.updated.1": {
+      "get": {
+        "description": "This entry is created whenever a role's privileges on a resource change",
+        "operationId": "AccessGrantUpdatedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "access_grant.updated",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "after_privileges": "integrations.configure,integrations.manage",
+                    "before_privileges": "integrations.configure",
+                    "principal_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "principal_type": "access_group",
+                    "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "resource_type": "telemetry_data_source"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Access grant (01FCNDV6P870EA6S7TK1DSYDG0)",
+                      "type": "access_grant"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsAccessGrantUpdatedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/access_grant_setting.updated.1": {
+      "get": {
+        "description": "This entry is created whenever a resource's inheritance mode changes",
+        "operationId": "AccessGrantSettingUpdatedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "access_grant_setting.updated",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "after_mode": "exclude_ancestors",
+                    "before_mode": "all",
+                    "resource_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "resource_type": "telemetry_data_source"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Access grant setting (01FCNDV6P870EA6S7TK1DSYDG0)",
+                      "type": "access_grant_setting"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsAccessGrantSettingUpdatedV1"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
     "/x-audit-logs/activity_log.scrubbed.1": {
       "get": {
         "description": "This entry is created whenever an activity log entry is permanently erased",

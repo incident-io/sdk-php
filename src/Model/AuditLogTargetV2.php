@@ -218,6 +218,8 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
         return self::$openAPIModelName;
     }
 
+    public const TYPE_ACCESS_GRANT = 'access_grant';
+    public const TYPE_ACCESS_GRANT_SETTING = 'access_grant_setting';
     public const TYPE_API_KEY = 'api_key';
     public const TYPE_ALERT = 'alert';
     public const TYPE_ALERT_CHAT_MESSAGE_TEMPLATE = 'alert_chat_message_template';
@@ -312,6 +314,8 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public static function getTypeAllowableValues()
     {
         return [
+            self::TYPE_ACCESS_GRANT,
+            self::TYPE_ACCESS_GRANT_SETTING,
             self::TYPE_API_KEY,
             self::TYPE_ALERT,
             self::TYPE_ALERT_CHAT_MESSAGE_TEMPLATE,
