@@ -150,6 +150,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\ErrorResponse|null
+     * @deprecated
      */
     public function escalationsV2CancelEscalation(
         string $id,
@@ -171,6 +172,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: null, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationsV2CancelEscalationWithHttpInfo(
         string $id,
@@ -333,6 +335,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2CancelEscalationAsync(
         string $id,
@@ -357,6 +360,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2CancelEscalationAsyncWithHttpInfo(
         string $id,
@@ -397,6 +401,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationsV2CancelEscalationRequest(
         string $id,
@@ -473,6 +478,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationsV2CheckEscalationPermissions(
         string $escalationId,
@@ -496,6 +502,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationsV2CheckEscalationPermissionsWithHttpInfo(
         string $escalationId,
@@ -777,6 +784,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2CheckEscalationPermissionsAsync(
         string $escalationId,
@@ -803,6 +811,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2CheckEscalationPermissionsAsyncWithHttpInfo(
         string $escalationId,
@@ -858,6 +867,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationsV2CheckEscalationPermissionsRequest(
         string $escalationId,
@@ -980,6 +990,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationsCreateResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationsV2Create(
         \IncidentIo\Model\EscalationsCreatePayloadV2 $escalationsCreatePayloadV2,
@@ -1001,6 +1012,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationsCreateResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationsV2CreateWithHttpInfo(
         \IncidentIo\Model\EscalationsCreatePayloadV2 $escalationsCreatePayloadV2,
@@ -1280,6 +1292,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2CreateAsync(
         \IncidentIo\Model\EscalationsCreatePayloadV2 $escalationsCreatePayloadV2,
@@ -1304,6 +1317,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2CreateAsyncWithHttpInfo(
         \IncidentIo\Model\EscalationsCreatePayloadV2 $escalationsCreatePayloadV2,
@@ -1357,6 +1371,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationsV2CreateRequest(
         \IncidentIo\Model\EscalationsCreatePayloadV2 $escalationsCreatePayloadV2,
@@ -1472,6 +1487,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationsListResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationsV2List(
         ?int $pageSize = 25,
@@ -1509,6 +1525,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationsListResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationsV2ListWithHttpInfo(
         ?int $pageSize = 25,
@@ -1804,6 +1821,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2ListAsync(
         ?int $pageSize = 25,
@@ -1844,6 +1862,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2ListAsyncWithHttpInfo(
         ?int $pageSize = 25,
@@ -1913,6 +1932,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationsV2ListRequest(
         ?int $pageSize = 25,
@@ -2070,6 +2090,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationsReassignEscalationResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationsV2ReassignEscalation(
         string $escalationId,
@@ -2093,6 +2114,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationsReassignEscalationResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationsV2ReassignEscalationWithHttpInfo(
         string $escalationId,
@@ -2374,6 +2396,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2ReassignEscalationAsync(
         string $escalationId,
@@ -2400,6 +2423,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2ReassignEscalationAsyncWithHttpInfo(
         string $escalationId,
@@ -2455,6 +2479,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationsV2ReassignEscalationRequest(
         string $escalationId,
@@ -2578,6 +2603,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\ErrorResponse|null
+     * @deprecated
      */
     public function escalationsV2RespondEscalation(
         string $escalationId,
@@ -2601,6 +2627,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: null, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationsV2RespondEscalationWithHttpInfo(
         string $escalationId,
@@ -2765,6 +2792,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2RespondEscalationAsync(
         string $escalationId,
@@ -2791,6 +2819,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2RespondEscalationAsyncWithHttpInfo(
         string $escalationId,
@@ -2833,6 +2862,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationsV2RespondEscalationRequest(
         string $escalationId,
@@ -2955,6 +2985,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationsShowResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationsV2Show(
         string $id,
@@ -2976,6 +3007,7 @@ class EscalationsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationsShowResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationsV2ShowWithHttpInfo(
         string $id,
@@ -3255,6 +3287,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2ShowAsync(
         string $id,
@@ -3279,6 +3312,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationsV2ShowAsyncWithHttpInfo(
         string $id,
@@ -3332,6 +3366,7 @@ class EscalationsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationsV2ShowRequest(
         string $id,

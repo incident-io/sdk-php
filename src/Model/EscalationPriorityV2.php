@@ -34,7 +34,7 @@ use IncidentIo\ObjectSerializer;
 /**
  * EscalationPriorityV2 Class Doc Comment
  *
- * @description The escalation urgency this escalation pages with. This used to be the alert priority.
+ * @description Deprecated: use urgency in Escalations V3 or the _v2 escalation webhooks. The escalation urgency this escalation pages with. This used to be the alert priority.
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech

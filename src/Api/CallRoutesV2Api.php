@@ -169,6 +169,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesCreateAllowedCallerResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2CreateAllowedCaller(
         string $callRouteId,
@@ -192,6 +193,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesCreateAllowedCallerResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2CreateAllowedCallerWithHttpInfo(
         string $callRouteId,
@@ -473,6 +475,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2CreateAllowedCallerAsync(
         string $callRouteId,
@@ -499,6 +502,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2CreateAllowedCallerAsyncWithHttpInfo(
         string $callRouteId,
@@ -554,6 +558,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2CreateAllowedCallerRequest(
         string $callRouteId,
@@ -677,6 +682,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesCreateOptionResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2CreateOption(
         string $callRouteId,
@@ -700,6 +706,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesCreateOptionResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2CreateOptionWithHttpInfo(
         string $callRouteId,
@@ -981,6 +988,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2CreateOptionAsync(
         string $callRouteId,
@@ -1007,6 +1015,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2CreateOptionAsyncWithHttpInfo(
         string $callRouteId,
@@ -1062,6 +1071,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2CreateOptionRequest(
         string $callRouteId,
@@ -1185,6 +1195,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\ErrorResponse|null
+     * @deprecated
      */
     public function callRoutesV2DestroyAllowedCaller(
         string $callRouteId,
@@ -1208,6 +1219,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: null, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2DestroyAllowedCallerWithHttpInfo(
         string $callRouteId,
@@ -1372,6 +1384,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2DestroyAllowedCallerAsync(
         string $callRouteId,
@@ -1398,6 +1411,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2DestroyAllowedCallerAsyncWithHttpInfo(
         string $callRouteId,
@@ -1440,6 +1454,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2DestroyAllowedCallerRequest(
         string $callRouteId,
@@ -1531,6 +1546,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\ErrorResponse|null
+     * @deprecated
      */
     public function callRoutesV2DestroyOption(
         string $callRouteId,
@@ -1554,6 +1570,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: null, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2DestroyOptionWithHttpInfo(
         string $callRouteId,
@@ -1718,6 +1735,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2DestroyOptionAsync(
         string $callRouteId,
@@ -1744,6 +1762,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2DestroyOptionAsyncWithHttpInfo(
         string $callRouteId,
@@ -1786,6 +1805,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2DestroyOptionRequest(
         string $callRouteId,
@@ -1877,6 +1897,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesListResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2List(
         ?int $pageSize = 25,
@@ -1900,6 +1921,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesListResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2ListWithHttpInfo(
         ?int $pageSize = 25,
@@ -2181,6 +2203,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ListAsync(
         ?int $pageSize = 25,
@@ -2207,6 +2230,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ListAsyncWithHttpInfo(
         ?int $pageSize = 25,
@@ -2262,6 +2286,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2ListRequest(
         ?int $pageSize = 25,
@@ -2348,6 +2373,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesListAllowedCallersResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2ListAllowedCallers(
         string $callRouteId,
@@ -2369,6 +2395,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesListAllowedCallersResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2ListAllowedCallersWithHttpInfo(
         string $callRouteId,
@@ -2648,6 +2675,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ListAllowedCallersAsync(
         string $callRouteId,
@@ -2672,6 +2700,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ListAllowedCallersAsyncWithHttpInfo(
         string $callRouteId,
@@ -2725,6 +2754,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2ListAllowedCallersRequest(
         string $callRouteId,
@@ -2800,6 +2830,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesListOptionsResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2ListOptions(
         string $callRouteId,
@@ -2821,6 +2852,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesListOptionsResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2ListOptionsWithHttpInfo(
         string $callRouteId,
@@ -3100,6 +3132,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ListOptionsAsync(
         string $callRouteId,
@@ -3124,6 +3157,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ListOptionsAsyncWithHttpInfo(
         string $callRouteId,
@@ -3177,6 +3211,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2ListOptionsRequest(
         string $callRouteId,
@@ -3252,6 +3287,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesShowResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2Show(
         string $id,
@@ -3273,6 +3309,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesShowResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2ShowWithHttpInfo(
         string $id,
@@ -3552,6 +3589,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ShowAsync(
         string $id,
@@ -3576,6 +3614,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ShowAsyncWithHttpInfo(
         string $id,
@@ -3629,6 +3668,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2ShowRequest(
         string $id,
@@ -3705,6 +3745,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesShowAllowedCallerResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2ShowAllowedCaller(
         string $callRouteId,
@@ -3728,6 +3769,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesShowAllowedCallerResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2ShowAllowedCallerWithHttpInfo(
         string $callRouteId,
@@ -4009,6 +4051,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ShowAllowedCallerAsync(
         string $callRouteId,
@@ -4035,6 +4078,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ShowAllowedCallerAsyncWithHttpInfo(
         string $callRouteId,
@@ -4090,6 +4134,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2ShowAllowedCallerRequest(
         string $callRouteId,
@@ -4181,6 +4226,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesShowOptionResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2ShowOption(
         string $callRouteId,
@@ -4204,6 +4250,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesShowOptionResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2ShowOptionWithHttpInfo(
         string $callRouteId,
@@ -4485,6 +4532,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ShowOptionAsync(
         string $callRouteId,
@@ -4511,6 +4559,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2ShowOptionAsyncWithHttpInfo(
         string $callRouteId,
@@ -4566,6 +4615,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2ShowOptionRequest(
         string $callRouteId,
@@ -4657,6 +4707,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesUpdateResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2Update(
         string $id,
@@ -4680,6 +4731,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesUpdateResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2UpdateWithHttpInfo(
         string $id,
@@ -4961,6 +5013,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2UpdateAsync(
         string $id,
@@ -4987,6 +5040,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2UpdateAsyncWithHttpInfo(
         string $id,
@@ -5042,6 +5096,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2UpdateRequest(
         string $id,
@@ -5166,6 +5221,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2UpdateAllowedCaller(
         string $callRouteId,
@@ -5191,6 +5247,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2UpdateAllowedCallerWithHttpInfo(
         string $callRouteId,
@@ -5474,6 +5531,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2UpdateAllowedCallerAsync(
         string $callRouteId,
@@ -5502,6 +5560,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2UpdateAllowedCallerAsyncWithHttpInfo(
         string $callRouteId,
@@ -5559,6 +5618,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2UpdateAllowedCallerRequest(
         string $callRouteId,
@@ -5698,6 +5758,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\CallRoutesUpdateOptionResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function callRoutesV2UpdateOption(
         string $callRouteId,
@@ -5723,6 +5784,7 @@ class CallRoutesV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\CallRoutesUpdateOptionResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function callRoutesV2UpdateOptionWithHttpInfo(
         string $callRouteId,
@@ -6006,6 +6068,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2UpdateOptionAsync(
         string $callRouteId,
@@ -6034,6 +6097,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function callRoutesV2UpdateOptionAsyncWithHttpInfo(
         string $callRouteId,
@@ -6091,6 +6155,7 @@ class CallRoutesV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function callRoutesV2UpdateOptionRequest(
         string $callRouteId,

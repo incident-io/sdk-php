@@ -144,6 +144,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationPathsCreateResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationPathsV2Create(
         \IncidentIo\Model\EscalationPathsCreatePayloadV2 $escalationPathsCreatePayloadV2,
@@ -165,6 +166,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationPathsCreateResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationPathsV2CreateWithHttpInfo(
         \IncidentIo\Model\EscalationPathsCreatePayloadV2 $escalationPathsCreatePayloadV2,
@@ -444,6 +446,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2CreateAsync(
         \IncidentIo\Model\EscalationPathsCreatePayloadV2 $escalationPathsCreatePayloadV2,
@@ -468,6 +471,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2CreateAsyncWithHttpInfo(
         \IncidentIo\Model\EscalationPathsCreatePayloadV2 $escalationPathsCreatePayloadV2,
@@ -521,6 +525,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationPathsV2CreateRequest(
         \IncidentIo\Model\EscalationPathsCreatePayloadV2 $escalationPathsCreatePayloadV2,
@@ -628,6 +633,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\ErrorResponse|null
+     * @deprecated
      */
     public function escalationPathsV2Destroy(
         string $id,
@@ -649,6 +655,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: null, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationPathsV2DestroyWithHttpInfo(
         string $id,
@@ -811,6 +818,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2DestroyAsync(
         string $id,
@@ -835,6 +843,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2DestroyAsyncWithHttpInfo(
         string $id,
@@ -875,6 +884,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationPathsV2DestroyRequest(
         string $id,
@@ -951,6 +961,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationPathsListResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationPathsV2List(
         ?int $pageSize = 25,
@@ -974,6 +985,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationPathsListResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationPathsV2ListWithHttpInfo(
         ?int $pageSize = 25,
@@ -1255,6 +1267,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2ListAsync(
         ?int $pageSize = 25,
@@ -1281,6 +1294,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2ListAsyncWithHttpInfo(
         ?int $pageSize = 25,
@@ -1336,6 +1350,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationPathsV2ListRequest(
         ?int $pageSize = 25,
@@ -1422,6 +1437,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationPathsShowResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationPathsV2Show(
         string $id,
@@ -1443,6 +1459,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationPathsShowResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationPathsV2ShowWithHttpInfo(
         string $id,
@@ -1722,6 +1739,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2ShowAsync(
         string $id,
@@ -1746,6 +1764,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2ShowAsyncWithHttpInfo(
         string $id,
@@ -1799,6 +1818,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationPathsV2ShowRequest(
         string $id,
@@ -1875,6 +1895,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return \IncidentIo\Model\EscalationPathsUpdateResultV2|\IncidentIo\Model\ErrorResponse
+     * @deprecated
      */
     public function escalationPathsV2Update(
         string $id,
@@ -1898,6 +1919,7 @@ class EscalationPathsV2Api
      * @throws ApiException on non-2xx response or if the response body is not in the expected format
      * @throws InvalidArgumentException
      * @return array{0: \IncidentIo\Model\EscalationPathsUpdateResultV2|\IncidentIo\Model\ErrorResponse, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     * @deprecated
      */
     public function escalationPathsV2UpdateWithHttpInfo(
         string $id,
@@ -2179,6 +2201,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2UpdateAsync(
         string $id,
@@ -2205,6 +2228,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return PromiseInterface
+     * @deprecated
      */
     public function escalationPathsV2UpdateAsyncWithHttpInfo(
         string $id,
@@ -2260,6 +2284,7 @@ class EscalationPathsV2Api
      *
      * @throws InvalidArgumentException
      * @return \GuzzleHttp\Psr7\Request
+     * @deprecated
      */
     public function escalationPathsV2UpdateRequest(
         string $id,

@@ -16,6 +16,7 @@ class IncidentIo\Api\AlertsV2Api
 class IncidentIo\Api\AnnouncementRulesV2Api
 class IncidentIo\Api\AnnouncementTemplatesV2Api
 class IncidentIo\Api\CallRoutesV2Api
+class IncidentIo\Api\CallRoutesV3Api
 class IncidentIo\Api\CallSessionsV2Api
 class IncidentIo\Api\CallTranscriptEntriesV2Api
 class IncidentIo\Api\CatalogV2Api
@@ -24,8 +25,11 @@ class IncidentIo\Api\CustomFieldOptionsV1Api
 class IncidentIo\Api\CustomFieldsV1Api
 class IncidentIo\Api\CustomFieldsV2Api
 class IncidentIo\Api\EscalationPathTemplatesV2Api
+class IncidentIo\Api\EscalationPathTemplatesV3Api
 class IncidentIo\Api\EscalationPathsV2Api
+class IncidentIo\Api\EscalationPathsV3Api
 class IncidentIo\Api\EscalationsV2Api
+class IncidentIo\Api\EscalationsV3Api
 class IncidentIo\Api\FollowUpsV2Api
 class IncidentIo\Api\FollowUpsV3Api
 class IncidentIo\Api\GlossaryEntriesV2Api
@@ -871,28 +875,50 @@ class IncidentIo\Model\AuditLogsWorkflowUpdatedV1
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV2
 class IncidentIo\Model\CallRouteAllowedCallerV2
 class IncidentIo\Model\CallRouteOptionV2
+class IncidentIo\Model\CallRouteOptionV3
 class IncidentIo\Model\CallRoutePathNodeLevelV2
+class IncidentIo\Model\CallRoutePathNodeLevelV3
 class IncidentIo\Model\CallRoutePathNodePayloadV2
+class IncidentIo\Model\CallRoutePathNodePayloadV3
 class IncidentIo\Model\CallRoutePathNodeV2
+class IncidentIo\Model\CallRoutePathNodeV3
 class IncidentIo\Model\CallRoutePathNodeVoicemailV2
 class IncidentIo\Model\CallRouteTargetV2
+class IncidentIo\Model\CallRouteTargetV3
 class IncidentIo\Model\CallRouteV2
+class IncidentIo\Model\CallRouteV3
 class IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV2
+class IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV3
 class IncidentIo\Model\CallRoutesCreateAllowedCallerResultV2
+class IncidentIo\Model\CallRoutesCreateAllowedCallerResultV3
 class IncidentIo\Model\CallRoutesCreateOptionPayloadV2
+class IncidentIo\Model\CallRoutesCreateOptionPayloadV3
 class IncidentIo\Model\CallRoutesCreateOptionResultV2
+class IncidentIo\Model\CallRoutesCreateOptionResultV3
 class IncidentIo\Model\CallRoutesListAllowedCallersResultV2
+class IncidentIo\Model\CallRoutesListAllowedCallersResultV3
 class IncidentIo\Model\CallRoutesListOptionsResultV2
+class IncidentIo\Model\CallRoutesListOptionsResultV3
 class IncidentIo\Model\CallRoutesListResultV2
+class IncidentIo\Model\CallRoutesListResultV3
 class IncidentIo\Model\CallRoutesShowAllowedCallerResultV2
+class IncidentIo\Model\CallRoutesShowAllowedCallerResultV3
 class IncidentIo\Model\CallRoutesShowOptionResultV2
+class IncidentIo\Model\CallRoutesShowOptionResultV3
 class IncidentIo\Model\CallRoutesShowResultV2
+class IncidentIo\Model\CallRoutesShowResultV3
 class IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV2
+class IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV3
 class IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV2
+class IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV3
 class IncidentIo\Model\CallRoutesUpdateOptionPayloadV2
+class IncidentIo\Model\CallRoutesUpdateOptionPayloadV3
 class IncidentIo\Model\CallRoutesUpdateOptionResultV2
+class IncidentIo\Model\CallRoutesUpdateOptionResultV3
 class IncidentIo\Model\CallRoutesUpdatePayloadV2
+class IncidentIo\Model\CallRoutesUpdatePayloadV3
 class IncidentIo\Model\CallRoutesUpdateResultV2
+class IncidentIo\Model\CallRoutesUpdateResultV3
 class IncidentIo\Model\CallSessionV2
 class IncidentIo\Model\CallSessionsListResultV2
 class IncidentIo\Model\CallTranscriptEntriesListResultV2
@@ -1012,6 +1038,7 @@ class IncidentIo\Model\EngineParamBindingValuePayloadV3
 class IncidentIo\Model\EngineParamBindingValueV2
 class IncidentIo\Model\EngineParamBindingValueV3
 class IncidentIo\Model\EngineParamV2
+class IncidentIo\Model\EngineParamV3
 class IncidentIo\Model\EngineReferenceV2
 class IncidentIo\Model\ErrorDebug
 class IncidentIo\Model\ErrorRateLimit
@@ -1020,57 +1047,107 @@ class IncidentIo\Model\ErrorSingle
 class IncidentIo\Model\ErrorSource
 class IncidentIo\Model\EscalationCreatorV2
 class IncidentIo\Model\EscalationEventV2
+class IncidentIo\Model\EscalationEventV3
 class IncidentIo\Model\EscalationPathNodeDelayV2
+class IncidentIo\Model\EscalationPathNodeDelayV3
 class IncidentIo\Model\EscalationPathNodeEscalationPathV2
+class IncidentIo\Model\EscalationPathNodeEscalationPathV3
 class IncidentIo\Model\EscalationPathNodeIfElsePayloadV2
+class IncidentIo\Model\EscalationPathNodeIfElsePayloadV3
 class IncidentIo\Model\EscalationPathNodeIfElseV2
+class IncidentIo\Model\EscalationPathNodeIfElseV3
 class IncidentIo\Model\EscalationPathNodeLevelV2
+class IncidentIo\Model\EscalationPathNodeLevelV3
 class IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2
+class IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3
 class IncidentIo\Model\EscalationPathNodeLevelWithBindingV2
+class IncidentIo\Model\EscalationPathNodeLevelWithBindingV3
 class IncidentIo\Model\EscalationPathNodeNotifyChannelV2
+class IncidentIo\Model\EscalationPathNodeNotifyChannelV3
 class IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2
+class IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3
 class IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2
+class IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3
 class IncidentIo\Model\EscalationPathNodePayloadV2
+class IncidentIo\Model\EscalationPathNodePayloadV3
 class IncidentIo\Model\EscalationPathNodeRepeatV2
+class IncidentIo\Model\EscalationPathNodeRepeatV3
 class IncidentIo\Model\EscalationPathNodeV2
+class IncidentIo\Model\EscalationPathNodeV3
 class IncidentIo\Model\EscalationPathRepeatConfigV2
+class IncidentIo\Model\EscalationPathRepeatConfigV3
 class IncidentIo\Model\EscalationPathRetryConfigV2
+class IncidentIo\Model\EscalationPathRetryConfigV3
 class IncidentIo\Model\EscalationPathRoundRobinConfigV2
+class IncidentIo\Model\EscalationPathRoundRobinConfigV3
 class IncidentIo\Model\EscalationPathTargetV2
+class IncidentIo\Model\EscalationPathTargetV3
 class IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2
+class IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3
 class IncidentIo\Model\EscalationPathTargetWithBindingV2
+class IncidentIo\Model\EscalationPathTargetWithBindingV3
 class IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV2
+class IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV3
 class IncidentIo\Model\EscalationPathTemplateNodeIfElseV2
+class IncidentIo\Model\EscalationPathTemplateNodeIfElseV3
 class IncidentIo\Model\EscalationPathTemplateNodePayloadV2
+class IncidentIo\Model\EscalationPathTemplateNodePayloadV3
 class IncidentIo\Model\EscalationPathTemplateNodeV2
+class IncidentIo\Model\EscalationPathTemplateNodeV3
 class IncidentIo\Model\EscalationPathTemplateV2
+class IncidentIo\Model\EscalationPathTemplateV3
 class IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2
+class IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3
 class IncidentIo\Model\EscalationPathTemplatesCreateResultV2
+class IncidentIo\Model\EscalationPathTemplatesCreateResultV3
 class IncidentIo\Model\EscalationPathTemplatesListResultV2
+class IncidentIo\Model\EscalationPathTemplatesListResultV3
 class IncidentIo\Model\EscalationPathTemplatesShowResultV2
+class IncidentIo\Model\EscalationPathTemplatesShowResultV3
 class IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2
+class IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3
 class IncidentIo\Model\EscalationPathTemplatesUpdateResultV2
+class IncidentIo\Model\EscalationPathTemplatesUpdateResultV3
 class IncidentIo\Model\EscalationPathV2
+class IncidentIo\Model\EscalationPathV3
 class IncidentIo\Model\EscalationPathsCreatePayloadV2
+class IncidentIo\Model\EscalationPathsCreatePayloadV3
 class IncidentIo\Model\EscalationPathsCreateResultV2
+class IncidentIo\Model\EscalationPathsCreateResultV3
 class IncidentIo\Model\EscalationPathsListResultV2
+class IncidentIo\Model\EscalationPathsListResultV3
 class IncidentIo\Model\EscalationPathsShowResultV2
+class IncidentIo\Model\EscalationPathsShowResultV3
 class IncidentIo\Model\EscalationPathsUpdatePayloadV2
+class IncidentIo\Model\EscalationPathsUpdatePayloadV3
 class IncidentIo\Model\EscalationPathsUpdateResultV2
+class IncidentIo\Model\EscalationPathsUpdateResultV3
 class IncidentIo\Model\EscalationPriorityV2
 class IncidentIo\Model\EscalationRespondSnoozeDetailsPayloadV2
+class IncidentIo\Model\EscalationUrgencySlimV3
 class IncidentIo\Model\EscalationUserResponseOptionsV2
 class IncidentIo\Model\EscalationV2
+class IncidentIo\Model\EscalationV3
 class IncidentIo\Model\EscalationWithStatusChangeV2
+class IncidentIo\Model\EscalationWithStatusChangeV3
 class IncidentIo\Model\EscalationsCheckEscalationPermissionsPayloadV2
+class IncidentIo\Model\EscalationsCheckEscalationPermissionsPayloadV3
 class IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV2
+class IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV3
 class IncidentIo\Model\EscalationsCreatePayloadV2
+class IncidentIo\Model\EscalationsCreatePayloadV3
 class IncidentIo\Model\EscalationsCreateResultV2
+class IncidentIo\Model\EscalationsCreateResultV3
 class IncidentIo\Model\EscalationsListResultV2
+class IncidentIo\Model\EscalationsListResultV3
 class IncidentIo\Model\EscalationsReassignEscalationPayloadV2
+class IncidentIo\Model\EscalationsReassignEscalationPayloadV3
 class IncidentIo\Model\EscalationsReassignEscalationResultV2
+class IncidentIo\Model\EscalationsReassignEscalationResultV3
 class IncidentIo\Model\EscalationsRespondEscalationPayloadV2
+class IncidentIo\Model\EscalationsRespondEscalationPayloadV3
 class IncidentIo\Model\EscalationsShowResultV2
+class IncidentIo\Model\EscalationsShowResultV3
 class IncidentIo\Model\ExpressionBranchPayloadV2
 class IncidentIo\Model\ExpressionBranchPayloadV3
 class IncidentIo\Model\ExpressionBranchV2
@@ -1584,7 +1661,9 @@ class IncidentIo\Model\WebhookPrivateResourceV2
 class IncidentIo\Model\WebhooksPrivateAlertCreatedV1ResponseBody
 class IncidentIo\Model\WebhooksPrivateAlertResolvedV1ResponseBody
 class IncidentIo\Model\WebhooksPrivateEscalationCreatedV1ResponseBody
+class IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody
 class IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody
+class IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody
 class IncidentIo\Model\WebhooksPrivateIncidentActionCreatedV1ResponseBody
 class IncidentIo\Model\WebhooksPrivateIncidentActionUpdatedV1ResponseBody
 class IncidentIo\Model\WebhooksPrivateIncidentFollowUpCreatedV1ResponseBody
@@ -1599,7 +1678,9 @@ class IncidentIo\Model\WebhooksPrivateIncidentPostmortemDocumentStatusUpdatedV1R
 class IncidentIo\Model\WebhooksPublicAlertCreatedV1ResponseBody
 class IncidentIo\Model\WebhooksPublicAlertResolvedV1ResponseBody
 class IncidentIo\Model\WebhooksPublicEscalationCreatedV1ResponseBody
+class IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody
 class IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody
+class IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody
 class IncidentIo\Model\WebhooksPublicIncidentActionCreatedV1ResponseBody
 class IncidentIo\Model\WebhooksPublicIncidentActionUpdatedV1ResponseBody
 class IncidentIo\Model\WebhooksPublicIncidentFollowUpCreatedV1ResponseBody
@@ -1616,7 +1697,9 @@ class IncidentIo\Model\WebhooksScheduleShiftChangeV1ResponseBody
 class IncidentIo\Model\WebhooksScheduleUpdatedV1ResponseBody
 class IncidentIo\Model\WebhooksStatusPageIncidentUpdateSharedV1ResponseBody
 class IncidentIo\Model\WeekdayIntervalConfigV2
+class IncidentIo\Model\WeekdayIntervalConfigV3
 class IncidentIo\Model\WeekdayIntervalV2
+class IncidentIo\Model\WeekdayIntervalV3
 class IncidentIo\Model\WorkflowActorV2
 class IncidentIo\Model\WorkflowDelayV2
 class IncidentIo\Model\WorkflowFormFieldPayloadV2
@@ -1653,6 +1736,7 @@ const IncidentIo\Api\AlertsV2Api::contentTypes
 const IncidentIo\Api\AnnouncementRulesV2Api::contentTypes
 const IncidentIo\Api\AnnouncementTemplatesV2Api::contentTypes
 const IncidentIo\Api\CallRoutesV2Api::contentTypes
+const IncidentIo\Api\CallRoutesV3Api::contentTypes
 const IncidentIo\Api\CallSessionsV2Api::contentTypes
 const IncidentIo\Api\CallTranscriptEntriesV2Api::contentTypes
 const IncidentIo\Api\CatalogV2Api::contentTypes
@@ -1661,8 +1745,11 @@ const IncidentIo\Api\CustomFieldOptionsV1Api::contentTypes
 const IncidentIo\Api\CustomFieldsV1Api::contentTypes
 const IncidentIo\Api\CustomFieldsV2Api::contentTypes
 const IncidentIo\Api\EscalationPathTemplatesV2Api::contentTypes
+const IncidentIo\Api\EscalationPathTemplatesV3Api::contentTypes
 const IncidentIo\Api\EscalationPathsV2Api::contentTypes
+const IncidentIo\Api\EscalationPathsV3Api::contentTypes
 const IncidentIo\Api\EscalationsV2Api::contentTypes
+const IncidentIo\Api\EscalationsV3Api::contentTypes
 const IncidentIo\Api\FollowUpsV2Api::contentTypes
 const IncidentIo\Api\FollowUpsV3Api::contentTypes
 const IncidentIo\Api\GlossaryEntriesV2Api::contentTypes
@@ -3201,13 +3288,30 @@ const IncidentIo\Model\CallRouteOptionV2::DIGIT__7
 const IncidentIo\Model\CallRouteOptionV2::DIGIT__8
 const IncidentIo\Model\CallRouteOptionV2::DIGIT__9
 const IncidentIo\Model\CallRouteOptionV2::DISCRIMINATOR
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__1
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__2
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__3
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__4
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__5
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__6
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__7
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__8
+const IncidentIo\Model\CallRouteOptionV3::DIGIT__9
+const IncidentIo\Model\CallRouteOptionV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutePathNodeLevelV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutePathNodeLevelV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutePathNodePayloadV2::DISCRIMINATOR
 const IncidentIo\Model\CallRoutePathNodePayloadV2::TYPE_LEVEL
 const IncidentIo\Model\CallRoutePathNodePayloadV2::TYPE_VOICEMAIL
+const IncidentIo\Model\CallRoutePathNodePayloadV3::DISCRIMINATOR
+const IncidentIo\Model\CallRoutePathNodePayloadV3::TYPE_LEVEL
+const IncidentIo\Model\CallRoutePathNodePayloadV3::TYPE_VOICEMAIL
 const IncidentIo\Model\CallRoutePathNodeV2::DISCRIMINATOR
 const IncidentIo\Model\CallRoutePathNodeV2::TYPE_LEVEL
 const IncidentIo\Model\CallRoutePathNodeV2::TYPE_VOICEMAIL
+const IncidentIo\Model\CallRoutePathNodeV3::DISCRIMINATOR
+const IncidentIo\Model\CallRoutePathNodeV3::TYPE_LEVEL
+const IncidentIo\Model\CallRoutePathNodeV3::TYPE_VOICEMAIL
 const IncidentIo\Model\CallRoutePathNodeVoicemailV2::DISCRIMINATOR
 const IncidentIo\Model\CallRouteTargetV2::DISCRIMINATOR
 const IncidentIo\Model\CallRouteTargetV2::SCHEDULE_MODE_ALL_USERS
@@ -3221,6 +3325,18 @@ const IncidentIo\Model\CallRouteTargetV2::TYPE_SCHEDULE
 const IncidentIo\Model\CallRouteTargetV2::TYPE_USER
 const IncidentIo\Model\CallRouteTargetV2::URGENCY_HIGH
 const IncidentIo\Model\CallRouteTargetV2::URGENCY_LOW
+const IncidentIo\Model\CallRouteTargetV3::DISCRIMINATOR
+const IncidentIo\Model\CallRouteTargetV3::INTERRUPTION_LEVEL_HIGH
+const IncidentIo\Model\CallRouteTargetV3::INTERRUPTION_LEVEL_LOW
+const IncidentIo\Model\CallRouteTargetV3::SCHEDULE_MODE_ALL_USERS
+const IncidentIo\Model\CallRouteTargetV3::SCHEDULE_MODE_ALL_USERS_FOR_ROTA
+const IncidentIo\Model\CallRouteTargetV3::SCHEDULE_MODE_CURRENTLY_ON_CALL
+const IncidentIo\Model\CallRouteTargetV3::SCHEDULE_MODE_CURRENTLY_ON_CALL_FOR_ROTA
+const IncidentIo\Model\CallRouteTargetV3::SCHEDULE_MODE_EMPTY
+const IncidentIo\Model\CallRouteTargetV3::SCHEDULE_MODE_NEXT_ON_CALL
+const IncidentIo\Model\CallRouteTargetV3::SCHEDULE_MODE_NEXT_ON_CALL_FOR_ROTA
+const IncidentIo\Model\CallRouteTargetV3::TYPE_SCHEDULE
+const IncidentIo\Model\CallRouteTargetV3::TYPE_USER
 const IncidentIo\Model\CallRouteV2::CURRENT_STATE_ACTIVE
 const IncidentIo\Model\CallRouteV2::CURRENT_STATE_PENDING
 const IncidentIo\Model\CallRouteV2::CURRENT_STATE_PENDING_NUMBER
@@ -3240,8 +3356,29 @@ const IncidentIo\Model\CallRouteV2::PHONE_NUMBER_TYPE_NATIONAL
 const IncidentIo\Model\CallRouteV2::PHONE_NUMBER_TYPE_TOLL_FREE
 const IncidentIo\Model\CallRouteV2::RESPONDER_CALLER_ID_ONCALL_NUMBER
 const IncidentIo\Model\CallRouteV2::RESPONDER_CALLER_ID_ROUTE_NUMBER
+const IncidentIo\Model\CallRouteV3::CURRENT_STATE_ACTIVE
+const IncidentIo\Model\CallRouteV3::CURRENT_STATE_PENDING
+const IncidentIo\Model\CallRouteV3::CURRENT_STATE_PENDING_NUMBER
+const IncidentIo\Model\CallRouteV3::CURRENT_STATE_PENDING_REGULATORY_INFORMATION
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_DE_DE
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_EN_GB
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_EN_US
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_ES_ES
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_FR_FR
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_NL_NL
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_PT_BR
+const IncidentIo\Model\CallRouteV3::CUSTOM_LANGUAGE_PT_PT
+const IncidentIo\Model\CallRouteV3::DISCRIMINATOR
+const IncidentIo\Model\CallRouteV3::PHONE_NUMBER_TYPE_LOCAL
+const IncidentIo\Model\CallRouteV3::PHONE_NUMBER_TYPE_MOBILE
+const IncidentIo\Model\CallRouteV3::PHONE_NUMBER_TYPE_NATIONAL
+const IncidentIo\Model\CallRouteV3::PHONE_NUMBER_TYPE_TOLL_FREE
+const IncidentIo\Model\CallRouteV3::RESPONDER_CALLER_ID_ONCALL_NUMBER
+const IncidentIo\Model\CallRouteV3::RESPONDER_CALLER_ID_ROUTE_NUMBER
 const IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesCreateAllowedCallerResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesCreateAllowedCallerResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesCreateOptionPayloadV2::DIGIT__1
 const IncidentIo\Model\CallRoutesCreateOptionPayloadV2::DIGIT__2
 const IncidentIo\Model\CallRoutesCreateOptionPayloadV2::DIGIT__3
@@ -3252,15 +3389,34 @@ const IncidentIo\Model\CallRoutesCreateOptionPayloadV2::DIGIT__7
 const IncidentIo\Model\CallRoutesCreateOptionPayloadV2::DIGIT__8
 const IncidentIo\Model\CallRoutesCreateOptionPayloadV2::DIGIT__9
 const IncidentIo\Model\CallRoutesCreateOptionPayloadV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__1
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__2
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__3
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__4
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__5
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__6
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__7
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__8
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DIGIT__9
+const IncidentIo\Model\CallRoutesCreateOptionPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesCreateOptionResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesCreateOptionResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesListAllowedCallersResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesListAllowedCallersResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesListOptionsResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesListOptionsResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesListResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesListResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesShowAllowedCallerResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesShowAllowedCallerResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesShowOptionResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesShowOptionResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesShowResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesShowResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesUpdateOptionPayloadV2::DIGIT__1
 const IncidentIo\Model\CallRoutesUpdateOptionPayloadV2::DIGIT__2
 const IncidentIo\Model\CallRoutesUpdateOptionPayloadV2::DIGIT__3
@@ -3271,7 +3427,18 @@ const IncidentIo\Model\CallRoutesUpdateOptionPayloadV2::DIGIT__7
 const IncidentIo\Model\CallRoutesUpdateOptionPayloadV2::DIGIT__8
 const IncidentIo\Model\CallRoutesUpdateOptionPayloadV2::DIGIT__9
 const IncidentIo\Model\CallRoutesUpdateOptionPayloadV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__1
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__2
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__3
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__4
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__5
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__6
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__7
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__8
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DIGIT__9
+const IncidentIo\Model\CallRoutesUpdateOptionPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesUpdateOptionResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesUpdateOptionResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesUpdatePayloadV2::CUSTOM_LANGUAGE_DE_DE
 const IncidentIo\Model\CallRoutesUpdatePayloadV2::CUSTOM_LANGUAGE_EN_GB
 const IncidentIo\Model\CallRoutesUpdatePayloadV2::CUSTOM_LANGUAGE_EN_US
@@ -3283,7 +3450,19 @@ const IncidentIo\Model\CallRoutesUpdatePayloadV2::CUSTOM_LANGUAGE_PT_PT
 const IncidentIo\Model\CallRoutesUpdatePayloadV2::DISCRIMINATOR
 const IncidentIo\Model\CallRoutesUpdatePayloadV2::RESPONDER_CALLER_ID_ONCALL_NUMBER
 const IncidentIo\Model\CallRoutesUpdatePayloadV2::RESPONDER_CALLER_ID_ROUTE_NUMBER
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_DE_DE
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_EN_GB
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_EN_US
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_ES_ES
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_FR_FR
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_NL_NL
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_PT_BR
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::CUSTOM_LANGUAGE_PT_PT
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::RESPONDER_CALLER_ID_ONCALL_NUMBER
+const IncidentIo\Model\CallRoutesUpdatePayloadV3::RESPONDER_CALLER_ID_ROUTE_NUMBER
 const IncidentIo\Model\CallRoutesUpdateResultV2::DISCRIMINATOR
+const IncidentIo\Model\CallRoutesUpdateResultV3::DISCRIMINATOR
 const IncidentIo\Model\CallSessionV2::DISCRIMINATOR
 const IncidentIo\Model\CallSessionsListResultV2::DISCRIMINATOR
 const IncidentIo\Model\CallTranscriptEntriesListResultV2::DISCRIMINATOR
@@ -3747,6 +3926,10 @@ const IncidentIo\Model\EngineParamV2::ALLOWED_VALUE_TYPES_EXPRESSION
 const IncidentIo\Model\EngineParamV2::ALLOWED_VALUE_TYPES_LITERAL
 const IncidentIo\Model\EngineParamV2::ALLOWED_VALUE_TYPES_REFERENCE
 const IncidentIo\Model\EngineParamV2::DISCRIMINATOR
+const IncidentIo\Model\EngineParamV3::ALLOWED_VALUE_TYPES_EXPRESSION
+const IncidentIo\Model\EngineParamV3::ALLOWED_VALUE_TYPES_LITERAL
+const IncidentIo\Model\EngineParamV3::ALLOWED_VALUE_TYPES_REFERENCE
+const IncidentIo\Model\EngineParamV3::DISCRIMINATOR
 const IncidentIo\Model\EngineReferenceV2::DISCRIMINATOR
 const IncidentIo\Model\ErrorDebug::DISCRIMINATOR
 const IncidentIo\Model\ErrorRateLimit::DISCRIMINATOR
@@ -3781,36 +3964,77 @@ const IncidentIo\Model\EscalationEventV2::EVENT_RESOLVED
 const IncidentIo\Model\EscalationEventV2::EVENT_TRIGGERED
 const IncidentIo\Model\EscalationEventV2::URGENCY_HIGH
 const IncidentIo\Model\EscalationEventV2::URGENCY_LOW
+const IncidentIo\Model\EscalationEventV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationEventV3::EVENT_ACKED
+const IncidentIo\Model\EscalationEventV3::EVENT_CANCELLED
+const IncidentIo\Model\EscalationEventV3::EVENT_ENTERED_GRACE_PERIOD
+const IncidentIo\Model\EscalationEventV3::EVENT_EXPIRED
+const IncidentIo\Model\EscalationEventV3::EVENT_NOTIFIED_CHANNELS
+const IncidentIo\Model\EscalationEventV3::EVENT_NOTIFIED_USERS
+const IncidentIo\Model\EscalationEventV3::EVENT_RESOLVED
+const IncidentIo\Model\EscalationEventV3::EVENT_TRIGGERED
+const IncidentIo\Model\EscalationEventV3::INTERRUPTION_LEVEL_HIGH
+const IncidentIo\Model\EscalationEventV3::INTERRUPTION_LEVEL_LOW
 const IncidentIo\Model\EscalationPathNodeDelayV2::DELAY_INTERVAL_CONDITION_ACTIVE
 const IncidentIo\Model\EscalationPathNodeDelayV2::DELAY_INTERVAL_CONDITION_INACTIVE
 const IncidentIo\Model\EscalationPathNodeDelayV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeDelayV3::DELAY_INTERVAL_CONDITION_ACTIVE
+const IncidentIo\Model\EscalationPathNodeDelayV3::DELAY_INTERVAL_CONDITION_INACTIVE
+const IncidentIo\Model\EscalationPathNodeDelayV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeEscalationPathV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeEscalationPathV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeIfElsePayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeIfElsePayloadV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeIfElseV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeIfElseV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeLevelV2::ACK_MODE_ALL
 const IncidentIo\Model\EscalationPathNodeLevelV2::ACK_MODE_FIRST
 const IncidentIo\Model\EscalationPathNodeLevelV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeLevelV2::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
 const IncidentIo\Model\EscalationPathNodeLevelV2::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
+const IncidentIo\Model\EscalationPathNodeLevelV3::ACK_MODE_ALL
+const IncidentIo\Model\EscalationPathNodeLevelV3::ACK_MODE_FIRST
+const IncidentIo\Model\EscalationPathNodeLevelV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeLevelV3::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
+const IncidentIo\Model\EscalationPathNodeLevelV3::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2::ACK_MODE_ALL
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2::ACK_MODE_FIRST
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3::ACK_MODE_ALL
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3::ACK_MODE_FIRST
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingV2::ACK_MODE_ALL
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingV2::ACK_MODE_FIRST
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingV2::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
 const IncidentIo\Model\EscalationPathNodeLevelWithBindingV2::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingV3::ACK_MODE_ALL
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingV3::ACK_MODE_FIRST
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingV3::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
+const IncidentIo\Model\EscalationPathNodeLevelWithBindingV3::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
 const IncidentIo\Model\EscalationPathNodeNotifyChannelV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeNotifyChannelV2::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
 const IncidentIo\Model\EscalationPathNodeNotifyChannelV2::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
+const IncidentIo\Model\EscalationPathNodeNotifyChannelV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeNotifyChannelV3::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
+const IncidentIo\Model\EscalationPathNodeNotifyChannelV3::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
 const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
 const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
+const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
+const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
 const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
 const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
+const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3::TIME_TO_ACK_INTERVAL_CONDITION_ACTIVE
+const IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3::TIME_TO_ACK_INTERVAL_CONDITION_INACTIVE
 const IncidentIo\Model\EscalationPathNodePayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodePayloadV2::TYPE_DELAY
 const IncidentIo\Model\EscalationPathNodePayloadV2::TYPE_ESCALATION_PATH
@@ -3819,7 +4043,16 @@ const IncidentIo\Model\EscalationPathNodePayloadV2::TYPE_LEVEL
 const IncidentIo\Model\EscalationPathNodePayloadV2::TYPE_NOTIFY_CHANNEL
 const IncidentIo\Model\EscalationPathNodePayloadV2::TYPE_REPEAT
 const IncidentIo\Model\EscalationPathNodePayloadV2::TYPE_VOICEMAIL
+const IncidentIo\Model\EscalationPathNodePayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodePayloadV3::TYPE_DELAY
+const IncidentIo\Model\EscalationPathNodePayloadV3::TYPE_ESCALATION_PATH
+const IncidentIo\Model\EscalationPathNodePayloadV3::TYPE_IF_ELSE
+const IncidentIo\Model\EscalationPathNodePayloadV3::TYPE_LEVEL
+const IncidentIo\Model\EscalationPathNodePayloadV3::TYPE_NOTIFY_CHANNEL
+const IncidentIo\Model\EscalationPathNodePayloadV3::TYPE_REPEAT
+const IncidentIo\Model\EscalationPathNodePayloadV3::TYPE_VOICEMAIL
 const IncidentIo\Model\EscalationPathNodeRepeatV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeRepeatV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathNodeV2::TYPE_DELAY
 const IncidentIo\Model\EscalationPathNodeV2::TYPE_ESCALATION_PATH
@@ -3828,9 +4061,20 @@ const IncidentIo\Model\EscalationPathNodeV2::TYPE_LEVEL
 const IncidentIo\Model\EscalationPathNodeV2::TYPE_NOTIFY_CHANNEL
 const IncidentIo\Model\EscalationPathNodeV2::TYPE_REPEAT
 const IncidentIo\Model\EscalationPathNodeV2::TYPE_VOICEMAIL
+const IncidentIo\Model\EscalationPathNodeV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathNodeV3::TYPE_DELAY
+const IncidentIo\Model\EscalationPathNodeV3::TYPE_ESCALATION_PATH
+const IncidentIo\Model\EscalationPathNodeV3::TYPE_IF_ELSE
+const IncidentIo\Model\EscalationPathNodeV3::TYPE_LEVEL
+const IncidentIo\Model\EscalationPathNodeV3::TYPE_NOTIFY_CHANNEL
+const IncidentIo\Model\EscalationPathNodeV3::TYPE_REPEAT
+const IncidentIo\Model\EscalationPathNodeV3::TYPE_VOICEMAIL
 const IncidentIo\Model\EscalationPathRepeatConfigV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathRepeatConfigV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathRetryConfigV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathRetryConfigV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathRoundRobinConfigV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathRoundRobinConfigV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTargetV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTargetV2::SCHEDULE_MODE_ALL_USERS
 const IncidentIo\Model\EscalationPathTargetV2::SCHEDULE_MODE_ALL_USERS_FOR_ROTA
@@ -3845,6 +4089,20 @@ const IncidentIo\Model\EscalationPathTargetV2::TYPE_SLACK_CHANNEL
 const IncidentIo\Model\EscalationPathTargetV2::TYPE_USER
 const IncidentIo\Model\EscalationPathTargetV2::URGENCY_HIGH
 const IncidentIo\Model\EscalationPathTargetV2::URGENCY_LOW
+const IncidentIo\Model\EscalationPathTargetV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTargetV3::INTERRUPTION_LEVEL_HIGH
+const IncidentIo\Model\EscalationPathTargetV3::INTERRUPTION_LEVEL_LOW
+const IncidentIo\Model\EscalationPathTargetV3::SCHEDULE_MODE_ALL_USERS
+const IncidentIo\Model\EscalationPathTargetV3::SCHEDULE_MODE_ALL_USERS_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetV3::SCHEDULE_MODE_CURRENTLY_ON_CALL
+const IncidentIo\Model\EscalationPathTargetV3::SCHEDULE_MODE_CURRENTLY_ON_CALL_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetV3::SCHEDULE_MODE_EMPTY
+const IncidentIo\Model\EscalationPathTargetV3::SCHEDULE_MODE_NEXT_ON_CALL
+const IncidentIo\Model\EscalationPathTargetV3::SCHEDULE_MODE_NEXT_ON_CALL_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetV3::TYPE_MSTEAMS_CHANNEL
+const IncidentIo\Model\EscalationPathTargetV3::TYPE_SCHEDULE
+const IncidentIo\Model\EscalationPathTargetV3::TYPE_SLACK_CHANNEL
+const IncidentIo\Model\EscalationPathTargetV3::TYPE_USER
 const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2::SCHEDULE_MODE_ALL_USERS
 const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2::SCHEDULE_MODE_ALL_USERS_FOR_ROTA
@@ -3859,6 +4117,20 @@ const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2::TYPE_SLACK_CHAN
 const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2::TYPE_USER
 const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2::URGENCY_HIGH
 const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2::URGENCY_LOW
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::INTERRUPTION_LEVEL_HIGH
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::INTERRUPTION_LEVEL_LOW
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::SCHEDULE_MODE_ALL_USERS
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::SCHEDULE_MODE_ALL_USERS_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::SCHEDULE_MODE_CURRENTLY_ON_CALL
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::SCHEDULE_MODE_CURRENTLY_ON_CALL_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::SCHEDULE_MODE_EMPTY
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::SCHEDULE_MODE_NEXT_ON_CALL
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::SCHEDULE_MODE_NEXT_ON_CALL_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::TYPE_MSTEAMS_CHANNEL
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::TYPE_SCHEDULE
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::TYPE_SLACK_CHANNEL
+const IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3::TYPE_USER
 const IncidentIo\Model\EscalationPathTargetWithBindingV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTargetWithBindingV2::SCHEDULE_MODE_ALL_USERS
 const IncidentIo\Model\EscalationPathTargetWithBindingV2::SCHEDULE_MODE_ALL_USERS_FOR_ROTA
@@ -3873,8 +4145,24 @@ const IncidentIo\Model\EscalationPathTargetWithBindingV2::TYPE_SLACK_CHANNEL
 const IncidentIo\Model\EscalationPathTargetWithBindingV2::TYPE_USER
 const IncidentIo\Model\EscalationPathTargetWithBindingV2::URGENCY_HIGH
 const IncidentIo\Model\EscalationPathTargetWithBindingV2::URGENCY_LOW
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::INTERRUPTION_LEVEL_HIGH
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::INTERRUPTION_LEVEL_LOW
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::SCHEDULE_MODE_ALL_USERS
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::SCHEDULE_MODE_ALL_USERS_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::SCHEDULE_MODE_CURRENTLY_ON_CALL
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::SCHEDULE_MODE_CURRENTLY_ON_CALL_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::SCHEDULE_MODE_EMPTY
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::SCHEDULE_MODE_NEXT_ON_CALL
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::SCHEDULE_MODE_NEXT_ON_CALL_FOR_ROTA
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::TYPE_MSTEAMS_CHANNEL
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::TYPE_SCHEDULE
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::TYPE_SLACK_CHANNEL
+const IncidentIo\Model\EscalationPathTargetWithBindingV3::TYPE_USER
 const IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplateNodeIfElseV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplateNodeIfElseV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplateNodePayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplateNodePayloadV2::TYPE_DELAY
 const IncidentIo\Model\EscalationPathTemplateNodePayloadV2::TYPE_ESCALATION_PATH
@@ -3883,6 +4171,14 @@ const IncidentIo\Model\EscalationPathTemplateNodePayloadV2::TYPE_LEVEL
 const IncidentIo\Model\EscalationPathTemplateNodePayloadV2::TYPE_NOTIFY_CHANNEL
 const IncidentIo\Model\EscalationPathTemplateNodePayloadV2::TYPE_REPEAT
 const IncidentIo\Model\EscalationPathTemplateNodePayloadV2::TYPE_VOICEMAIL
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::TYPE_DELAY
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::TYPE_ESCALATION_PATH
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::TYPE_IF_ELSE
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::TYPE_LEVEL
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::TYPE_NOTIFY_CHANNEL
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::TYPE_REPEAT
+const IncidentIo\Model\EscalationPathTemplateNodePayloadV3::TYPE_VOICEMAIL
 const IncidentIo\Model\EscalationPathTemplateNodeV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplateNodeV2::TYPE_DELAY
 const IncidentIo\Model\EscalationPathTemplateNodeV2::TYPE_ESCALATION_PATH
@@ -3891,28 +4187,57 @@ const IncidentIo\Model\EscalationPathTemplateNodeV2::TYPE_LEVEL
 const IncidentIo\Model\EscalationPathTemplateNodeV2::TYPE_NOTIFY_CHANNEL
 const IncidentIo\Model\EscalationPathTemplateNodeV2::TYPE_REPEAT
 const IncidentIo\Model\EscalationPathTemplateNodeV2::TYPE_VOICEMAIL
+const IncidentIo\Model\EscalationPathTemplateNodeV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplateNodeV3::TYPE_DELAY
+const IncidentIo\Model\EscalationPathTemplateNodeV3::TYPE_ESCALATION_PATH
+const IncidentIo\Model\EscalationPathTemplateNodeV3::TYPE_IF_ELSE
+const IncidentIo\Model\EscalationPathTemplateNodeV3::TYPE_LEVEL
+const IncidentIo\Model\EscalationPathTemplateNodeV3::TYPE_NOTIFY_CHANNEL
+const IncidentIo\Model\EscalationPathTemplateNodeV3::TYPE_REPEAT
+const IncidentIo\Model\EscalationPathTemplateNodeV3::TYPE_VOICEMAIL
 const IncidentIo\Model\EscalationPathTemplateV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplateV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplatesCreateResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplatesCreateResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplatesListResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplatesListResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplatesShowResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplatesShowResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathTemplatesUpdateResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathTemplatesUpdateResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathV2::KIND_STANDALONE
 const IncidentIo\Model\EscalationPathV2::KIND_TEMPLATED
+const IncidentIo\Model\EscalationPathV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathV3::KIND_STANDALONE
+const IncidentIo\Model\EscalationPathV3::KIND_TEMPLATED
 const IncidentIo\Model\EscalationPathsCreatePayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathsCreatePayloadV2::KIND_STANDALONE
 const IncidentIo\Model\EscalationPathsCreatePayloadV2::KIND_TEMPLATED
+const IncidentIo\Model\EscalationPathsCreatePayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathsCreatePayloadV3::KIND_STANDALONE
+const IncidentIo\Model\EscalationPathsCreatePayloadV3::KIND_TEMPLATED
 const IncidentIo\Model\EscalationPathsCreateResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathsCreateResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathsListResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathsListResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathsShowResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathsShowResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathsUpdatePayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationPathsUpdatePayloadV2::KIND_STANDALONE
 const IncidentIo\Model\EscalationPathsUpdatePayloadV2::KIND_TEMPLATED
+const IncidentIo\Model\EscalationPathsUpdatePayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathsUpdatePayloadV3::KIND_STANDALONE
+const IncidentIo\Model\EscalationPathsUpdatePayloadV3::KIND_TEMPLATED
 const IncidentIo\Model\EscalationPathsUpdateResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationPathsUpdateResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationPriorityV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationRespondSnoozeDetailsPayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationUrgencySlimV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationUserResponseOptionsV2::AVAILABLE_ACTIONS_ACK
 const IncidentIo\Model\EscalationUserResponseOptionsV2::AVAILABLE_ACTIONS_NACK
 const IncidentIo\Model\EscalationUserResponseOptionsV2::AVAILABLE_ACTIONS_SNOOZE
@@ -3927,6 +4252,16 @@ const IncidentIo\Model\EscalationV2::STATUS_PENDING_REPEAT
 const IncidentIo\Model\EscalationV2::STATUS_RESOLVED
 const IncidentIo\Model\EscalationV2::STATUS_SNOOZED
 const IncidentIo\Model\EscalationV2::STATUS_TRIGGERED
+const IncidentIo\Model\EscalationV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationV3::STATUS_ACKED
+const IncidentIo\Model\EscalationV3::STATUS_CANCELLED
+const IncidentIo\Model\EscalationV3::STATUS_DELAYED
+const IncidentIo\Model\EscalationV3::STATUS_EXPIRED
+const IncidentIo\Model\EscalationV3::STATUS_PENDING
+const IncidentIo\Model\EscalationV3::STATUS_PENDING_REPEAT
+const IncidentIo\Model\EscalationV3::STATUS_RESOLVED
+const IncidentIo\Model\EscalationV3::STATUS_SNOOZED
+const IncidentIo\Model\EscalationV3::STATUS_TRIGGERED
 const IncidentIo\Model\EscalationWithStatusChangeV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationWithStatusChangeV2::NEW_STATUS_ACKED
 const IncidentIo\Model\EscalationWithStatusChangeV2::NEW_STATUS_CANCELLED
@@ -3946,18 +4281,49 @@ const IncidentIo\Model\EscalationWithStatusChangeV2::PREVIOUS_STATUS_PENDING_REP
 const IncidentIo\Model\EscalationWithStatusChangeV2::PREVIOUS_STATUS_RESOLVED
 const IncidentIo\Model\EscalationWithStatusChangeV2::PREVIOUS_STATUS_SNOOZED
 const IncidentIo\Model\EscalationWithStatusChangeV2::PREVIOUS_STATUS_TRIGGERED
+const IncidentIo\Model\EscalationWithStatusChangeV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_ACKED
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_CANCELLED
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_DELAYED
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_EXPIRED
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_PENDING
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_PENDING_REPEAT
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_RESOLVED
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_SNOOZED
+const IncidentIo\Model\EscalationWithStatusChangeV3::NEW_STATUS_TRIGGERED
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_ACKED
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_CANCELLED
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_DELAYED
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_EXPIRED
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_PENDING
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_PENDING_REPEAT
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_RESOLVED
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_SNOOZED
+const IncidentIo\Model\EscalationWithStatusChangeV3::PREVIOUS_STATUS_TRIGGERED
 const IncidentIo\Model\EscalationsCheckEscalationPermissionsPayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsCheckEscalationPermissionsPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationsCreatePayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsCreatePayloadV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationsCreateResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsCreateResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationsListResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsListResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationsReassignEscalationPayloadV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsReassignEscalationPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationsReassignEscalationResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsReassignEscalationResultV3::DISCRIMINATOR
 const IncidentIo\Model\EscalationsRespondEscalationPayloadV2::DISCRIMINATOR
 const IncidentIo\Model\EscalationsRespondEscalationPayloadV2::RESPONSE_ACK
 const IncidentIo\Model\EscalationsRespondEscalationPayloadV2::RESPONSE_NACK
 const IncidentIo\Model\EscalationsRespondEscalationPayloadV2::RESPONSE_SNOOZE
+const IncidentIo\Model\EscalationsRespondEscalationPayloadV3::DISCRIMINATOR
+const IncidentIo\Model\EscalationsRespondEscalationPayloadV3::RESPONSE_ACK
+const IncidentIo\Model\EscalationsRespondEscalationPayloadV3::RESPONSE_NACK
+const IncidentIo\Model\EscalationsRespondEscalationPayloadV3::RESPONSE_SNOOZE
 const IncidentIo\Model\EscalationsShowResultV2::DISCRIMINATOR
+const IncidentIo\Model\EscalationsShowResultV3::DISCRIMINATOR
 const IncidentIo\Model\ExpressionBranchPayloadV2::DISCRIMINATOR
 const IncidentIo\Model\ExpressionBranchPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\ExpressionBranchV2::DISCRIMINATOR
@@ -5423,6 +5789,45 @@ const IncidentIo\Model\WebhooksPrivateEscalationCreatedV1ResponseBody::EVENT_TYP
 const IncidentIo\Model\WebhooksPrivateEscalationCreatedV1ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
 const IncidentIo\Model\WebhooksPrivateEscalationCreatedV1ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
 const IncidentIo\Model\WebhooksPrivateEscalationCreatedV1ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::DISCRIMINATOR
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_GRANTED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_REVOKED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_DELETED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
 const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody::DISCRIMINATOR
 const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
 const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
@@ -5462,6 +5867,45 @@ const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody::EVE
 const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
 const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
 const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::DISCRIMINATOR
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_GRANTED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_REVOKED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_CREATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_DELETED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
+const IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
 const IncidentIo\Model\WebhooksPrivateIncidentActionCreatedV1ResponseBody::DISCRIMINATOR
 const IncidentIo\Model\WebhooksPrivateIncidentActionCreatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
 const IncidentIo\Model\WebhooksPrivateIncidentActionCreatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
@@ -6008,6 +6452,45 @@ const IncidentIo\Model\WebhooksPublicEscalationCreatedV1ResponseBody::EVENT_TYPE
 const IncidentIo\Model\WebhooksPublicEscalationCreatedV1ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
 const IncidentIo\Model\WebhooksPublicEscalationCreatedV1ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
 const IncidentIo\Model\WebhooksPublicEscalationCreatedV1ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::DISCRIMINATOR
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_GRANTED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_REVOKED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_DELETED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
 const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody::DISCRIMINATOR
 const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
 const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
@@ -6047,6 +6530,45 @@ const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody::EVEN
 const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
 const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
 const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::DISCRIMINATOR
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_GRANTED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_MEMBERSHIP_REVOKED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PRIVATE_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ALERT_ALERT_RESOLVED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_ESCALATION_ESCALATION_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_ACTION_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_FOLLOW_UP_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_CREATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_STATUS_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_INCIDENT_UPDATED_V2
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_PUBLIC_INCIDENT_POSTMORTEM_DOCUMENT_STATUS_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_CREATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_DELETED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_SHIFT_CHANGE_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
+const IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
 const IncidentIo\Model\WebhooksPublicIncidentActionCreatedV1ResponseBody::DISCRIMINATOR
 const IncidentIo\Model\WebhooksPublicIncidentActionCreatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_CREATED_V1
 const IncidentIo\Model\WebhooksPublicIncidentActionCreatedV1ResponseBody::EVENT_TYPE_PRIVATE_ALERT_ALERT_RESOLVED_V1
@@ -6633,6 +7155,7 @@ const IncidentIo\Model\WebhooksStatusPageIncidentUpdateSharedV1ResponseBody::EVE
 const IncidentIo\Model\WebhooksStatusPageIncidentUpdateSharedV1ResponseBody::EVENT_TYPE_SCHEDULE_UPDATED_V1
 const IncidentIo\Model\WebhooksStatusPageIncidentUpdateSharedV1ResponseBody::EVENT_TYPE_STATUS_PAGE_INCIDENT_UPDATE_SHARED_V1
 const IncidentIo\Model\WeekdayIntervalConfigV2::DISCRIMINATOR
+const IncidentIo\Model\WeekdayIntervalConfigV3::DISCRIMINATOR
 const IncidentIo\Model\WeekdayIntervalV2::DISCRIMINATOR
 const IncidentIo\Model\WeekdayIntervalV2::WEEKDAY_FRIDAY
 const IncidentIo\Model\WeekdayIntervalV2::WEEKDAY_MONDAY
@@ -6641,6 +7164,14 @@ const IncidentIo\Model\WeekdayIntervalV2::WEEKDAY_SUNDAY
 const IncidentIo\Model\WeekdayIntervalV2::WEEKDAY_THURSDAY
 const IncidentIo\Model\WeekdayIntervalV2::WEEKDAY_TUESDAY
 const IncidentIo\Model\WeekdayIntervalV2::WEEKDAY_WEDNESDAY
+const IncidentIo\Model\WeekdayIntervalV3::DISCRIMINATOR
+const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_FRIDAY
+const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_MONDAY
+const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_SATURDAY
+const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_SUNDAY
+const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_THURSDAY
+const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_TUESDAY
+const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_WEDNESDAY
 const IncidentIo\Model\WorkflowActorV2::DISCRIMINATOR
 const IncidentIo\Model\WorkflowDelayV2::DISCRIMINATOR
 const IncidentIo\Model\WorkflowFormFieldPayloadV2::DISCRIMINATOR
@@ -7243,6 +7774,75 @@ method IncidentIo\Api\CallRoutesV2Api::callRoutesV2UpdateWithHttpInfo
 method IncidentIo\Api\CallRoutesV2Api::getConfig
 method IncidentIo\Api\CallRoutesV2Api::getHostIndex
 method IncidentIo\Api\CallRoutesV2Api::setHostIndex
+method IncidentIo\Api\CallRoutesV3Api::__construct
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCaller
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOption
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCaller
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOption
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3List
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallers
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptions
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3Show
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCaller
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOption
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3Update
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCaller
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOption
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsync
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsyncWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateRequest
+method IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateWithHttpInfo
+method IncidentIo\Api\CallRoutesV3Api::getConfig
+method IncidentIo\Api\CallRoutesV3Api::getHostIndex
+method IncidentIo\Api\CallRoutesV3Api::setHostIndex
 method IncidentIo\Api\CallSessionsV2Api::__construct
 method IncidentIo\Api\CallSessionsV2Api::callSessionsV2List
 method IncidentIo\Api\CallSessionsV2Api::callSessionsV2ListAsync
@@ -7515,6 +8115,35 @@ method IncidentIo\Api\EscalationPathTemplatesV2Api::escalationPathTemplatesV2Upd
 method IncidentIo\Api\EscalationPathTemplatesV2Api::getConfig
 method IncidentIo\Api\EscalationPathTemplatesV2Api::getHostIndex
 method IncidentIo\Api\EscalationPathTemplatesV2Api::setHostIndex
+method IncidentIo\Api\EscalationPathTemplatesV3Api::__construct
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Create
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateAsync
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateRequest
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Destroy
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyAsync
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyRequest
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3List
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsync
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListRequest
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Show
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowAsync
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowRequest
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Update
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsync
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateRequest
+method IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateWithHttpInfo
+method IncidentIo\Api\EscalationPathTemplatesV3Api::getConfig
+method IncidentIo\Api\EscalationPathTemplatesV3Api::getHostIndex
+method IncidentIo\Api\EscalationPathTemplatesV3Api::setHostIndex
 method IncidentIo\Api\EscalationPathsV2Api::__construct
 method IncidentIo\Api\EscalationPathsV2Api::escalationPathsV2Create
 method IncidentIo\Api\EscalationPathsV2Api::escalationPathsV2CreateAsync
@@ -7544,6 +8173,35 @@ method IncidentIo\Api\EscalationPathsV2Api::escalationPathsV2UpdateWithHttpInfo
 method IncidentIo\Api\EscalationPathsV2Api::getConfig
 method IncidentIo\Api\EscalationPathsV2Api::getHostIndex
 method IncidentIo\Api\EscalationPathsV2Api::setHostIndex
+method IncidentIo\Api\EscalationPathsV3Api::__construct
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Create
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateAsync
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateRequest
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Destroy
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyAsync
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyRequest
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3List
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsync
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListRequest
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Show
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowAsync
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowRequest
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Update
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsync
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsyncWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateRequest
+method IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateWithHttpInfo
+method IncidentIo\Api\EscalationPathsV3Api::getConfig
+method IncidentIo\Api\EscalationPathsV3Api::getHostIndex
+method IncidentIo\Api\EscalationPathsV3Api::setHostIndex
 method IncidentIo\Api\EscalationsV2Api::__construct
 method IncidentIo\Api\EscalationsV2Api::escalationsV2CancelEscalation
 method IncidentIo\Api\EscalationsV2Api::escalationsV2CancelEscalationAsync
@@ -7583,6 +8241,45 @@ method IncidentIo\Api\EscalationsV2Api::escalationsV2ShowWithHttpInfo
 method IncidentIo\Api\EscalationsV2Api::getConfig
 method IncidentIo\Api\EscalationsV2Api::getHostIndex
 method IncidentIo\Api\EscalationsV2Api::setHostIndex
+method IncidentIo\Api\EscalationsV3Api::__construct
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalation
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationAsync
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationAsyncWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationRequest
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissions
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsync
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsyncWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsRequest
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3Create
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CreateAsync
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CreateAsyncWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CreateRequest
+method IncidentIo\Api\EscalationsV3Api::escalationsV3CreateWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3List
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalation
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsync
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsyncWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationRequest
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalation
+method IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsync
+method IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsyncWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationRequest
+method IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3Show
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ShowAsync
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ShowAsyncWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ShowRequest
+method IncidentIo\Api\EscalationsV3Api::escalationsV3ShowWithHttpInfo
+method IncidentIo\Api\EscalationsV3Api::getConfig
+method IncidentIo\Api\EscalationsV3Api::getHostIndex
+method IncidentIo\Api\EscalationsV3Api::setHostIndex
 method IncidentIo\Api\FollowUpsV2Api::__construct
 method IncidentIo\Api\FollowUpsV2Api::followUpsV2ConnectExternalIssue
 method IncidentIo\Api\FollowUpsV2Api::followUpsV2ConnectExternalIssueAsync
@@ -10217,6 +10914,201 @@ param IncidentIo\Api\CallRoutesV2Api::callRoutesV2UpdateWithHttpInfo $callRoutes
 param IncidentIo\Api\CallRoutesV2Api::callRoutesV2UpdateWithHttpInfo $contentType
 param IncidentIo\Api\CallRoutesV2Api::callRoutesV2UpdateWithHttpInfo $id
 param IncidentIo\Api\CallRoutesV2Api::setHostIndex $hostIndex
+param IncidentIo\Api\CallRoutesV3Api::__construct $client
+param IncidentIo\Api\CallRoutesV3Api::__construct $config
+param IncidentIo\Api\CallRoutesV3Api::__construct $hostIndex
+param IncidentIo\Api\CallRoutesV3Api::__construct $selector
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCaller $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCaller $callRoutesCreateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCaller $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsync $callRoutesCreateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsyncWithHttpInfo $callRoutesCreateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerRequest $callRoutesCreateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerWithHttpInfo $callRoutesCreateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateAllowedCallerWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOption $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOption $callRoutesCreateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOption $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsync $callRoutesCreateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsyncWithHttpInfo $callRoutesCreateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionRequest $callRoutesCreateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionWithHttpInfo $callRoutesCreateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3CreateOptionWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCaller $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCaller $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCaller $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyAllowedCallerWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOption $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOption $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOption $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3DestroyOptionWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3List $after
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3List $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3List $pageSize
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallers $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallers $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAllowedCallersWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsync $after
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsync $pageSize
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsyncWithHttpInfo $after
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListAsyncWithHttpInfo $pageSize
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptions $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptions $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListOptionsWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListRequest $after
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListRequest $pageSize
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListWithHttpInfo $after
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ListWithHttpInfo $pageSize
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3Show $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3Show $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCaller $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCaller $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCaller $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAllowedCallerWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOption $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOption $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOption $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowOptionWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3ShowWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3Update $callRoutesUpdatePayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3Update $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3Update $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCaller $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCaller $callRoutesUpdateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCaller $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCaller $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsync $callRoutesUpdateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsyncWithHttpInfo $callRoutesUpdateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerRequest $callRoutesUpdateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerWithHttpInfo $callRoutesUpdateAllowedCallerPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAllowedCallerWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsync $callRoutesUpdatePayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsyncWithHttpInfo $callRoutesUpdatePayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOption $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOption $callRoutesUpdateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOption $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOption $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsync $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsync $callRoutesUpdateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsync $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsync $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsyncWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsyncWithHttpInfo $callRoutesUpdateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionAsyncWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionRequest $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionRequest $callRoutesUpdateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionWithHttpInfo $callRouteId
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionWithHttpInfo $callRoutesUpdateOptionPayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateOptionWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateRequest $callRoutesUpdatePayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateRequest $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateRequest $id
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateWithHttpInfo $callRoutesUpdatePayloadV3
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateWithHttpInfo $contentType
+param IncidentIo\Api\CallRoutesV3Api::callRoutesV3UpdateWithHttpInfo $id
+param IncidentIo\Api\CallRoutesV3Api::setHostIndex $hostIndex
 param IncidentIo\Api\CallSessionsV2Api::__construct $client
 param IncidentIo\Api\CallSessionsV2Api::__construct $config
 param IncidentIo\Api\CallSessionsV2Api::__construct $hostIndex
@@ -10827,6 +11719,76 @@ param IncidentIo\Api\EscalationPathTemplatesV2Api::escalationPathTemplatesV2Upda
 param IncidentIo\Api\EscalationPathTemplatesV2Api::escalationPathTemplatesV2UpdateWithHttpInfo $escalationPathTemplatesUpdatePayloadV2
 param IncidentIo\Api\EscalationPathTemplatesV2Api::escalationPathTemplatesV2UpdateWithHttpInfo $id
 param IncidentIo\Api\EscalationPathTemplatesV2Api::setHostIndex $hostIndex
+param IncidentIo\Api\EscalationPathTemplatesV3Api::__construct $client
+param IncidentIo\Api\EscalationPathTemplatesV3Api::__construct $config
+param IncidentIo\Api\EscalationPathTemplatesV3Api::__construct $hostIndex
+param IncidentIo\Api\EscalationPathTemplatesV3Api::__construct $selector
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Create $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Create $escalationPathTemplatesCreatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateAsync $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateAsync $escalationPathTemplatesCreatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateAsyncWithHttpInfo $escalationPathTemplatesCreatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateRequest $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateRequest $escalationPathTemplatesCreatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3CreateWithHttpInfo $escalationPathTemplatesCreatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Destroy $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Destroy $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyAsync $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyAsync $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyRequest $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyRequest $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3DestroyWithHttpInfo $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3List $after
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3List $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3List $pageSize
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3List $search
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsync $after
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsync $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsync $pageSize
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsync $search
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsyncWithHttpInfo $after
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsyncWithHttpInfo $pageSize
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListAsyncWithHttpInfo $search
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListRequest $after
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListRequest $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListRequest $pageSize
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListRequest $search
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListWithHttpInfo $after
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListWithHttpInfo $pageSize
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ListWithHttpInfo $search
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Show $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Show $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowAsync $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowAsync $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowRequest $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowRequest $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3ShowWithHttpInfo $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Update $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Update $escalationPathTemplatesUpdatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3Update $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsync $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsync $escalationPathTemplatesUpdatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsync $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsyncWithHttpInfo $escalationPathTemplatesUpdatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateRequest $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateRequest $escalationPathTemplatesUpdatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateRequest $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateWithHttpInfo $escalationPathTemplatesUpdatePayloadV3
+param IncidentIo\Api\EscalationPathTemplatesV3Api::escalationPathTemplatesV3UpdateWithHttpInfo $id
+param IncidentIo\Api\EscalationPathTemplatesV3Api::setHostIndex $hostIndex
 param IncidentIo\Api\EscalationPathsV2Api::__construct $client
 param IncidentIo\Api\EscalationPathsV2Api::__construct $config
 param IncidentIo\Api\EscalationPathsV2Api::__construct $hostIndex
@@ -10892,6 +11854,71 @@ param IncidentIo\Api\EscalationPathsV2Api::escalationPathsV2UpdateWithHttpInfo $
 param IncidentIo\Api\EscalationPathsV2Api::escalationPathsV2UpdateWithHttpInfo $escalationPathsUpdatePayloadV2
 param IncidentIo\Api\EscalationPathsV2Api::escalationPathsV2UpdateWithHttpInfo $id
 param IncidentIo\Api\EscalationPathsV2Api::setHostIndex $hostIndex
+param IncidentIo\Api\EscalationPathsV3Api::__construct $client
+param IncidentIo\Api\EscalationPathsV3Api::__construct $config
+param IncidentIo\Api\EscalationPathsV3Api::__construct $hostIndex
+param IncidentIo\Api\EscalationPathsV3Api::__construct $selector
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Create $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Create $escalationPathsCreatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateAsync $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateAsync $escalationPathsCreatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateAsyncWithHttpInfo $escalationPathsCreatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateRequest $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateRequest $escalationPathsCreatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3CreateWithHttpInfo $escalationPathsCreatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Destroy $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Destroy $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyAsync $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyAsync $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyRequest $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyRequest $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3DestroyWithHttpInfo $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3List $after
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3List $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3List $pageSize
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsync $after
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsync $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsync $pageSize
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsyncWithHttpInfo $after
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListAsyncWithHttpInfo $pageSize
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListRequest $after
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListRequest $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListRequest $pageSize
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListWithHttpInfo $after
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ListWithHttpInfo $pageSize
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Show $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Show $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowAsync $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowAsync $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowRequest $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowRequest $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3ShowWithHttpInfo $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Update $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Update $escalationPathsUpdatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3Update $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsync $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsync $escalationPathsUpdatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsync $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsyncWithHttpInfo $escalationPathsUpdatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateRequest $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateRequest $escalationPathsUpdatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateRequest $id
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateWithHttpInfo $contentType
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateWithHttpInfo $escalationPathsUpdatePayloadV3
+param IncidentIo\Api\EscalationPathsV3Api::escalationPathsV3UpdateWithHttpInfo $id
+param IncidentIo\Api\EscalationPathsV3Api::setHostIndex $hostIndex
 param IncidentIo\Api\EscalationsV2Api::__construct $client
 param IncidentIo\Api\EscalationsV2Api::__construct $config
 param IncidentIo\Api\EscalationsV2Api::__construct $hostIndex
@@ -11022,6 +12049,141 @@ param IncidentIo\Api\EscalationsV2Api::escalationsV2ShowRequest $id
 param IncidentIo\Api\EscalationsV2Api::escalationsV2ShowWithHttpInfo $contentType
 param IncidentIo\Api\EscalationsV2Api::escalationsV2ShowWithHttpInfo $id
 param IncidentIo\Api\EscalationsV2Api::setHostIndex $hostIndex
+param IncidentIo\Api\EscalationsV3Api::__construct $client
+param IncidentIo\Api\EscalationsV3Api::__construct $config
+param IncidentIo\Api\EscalationsV3Api::__construct $hostIndex
+param IncidentIo\Api\EscalationsV3Api::__construct $selector
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalation $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalation $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationAsync $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationAsync $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationRequest $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationRequest $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CancelEscalationWithHttpInfo $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissions $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissions $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissions $escalationsCheckEscalationPermissionsPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsync $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsync $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsync $escalationsCheckEscalationPermissionsPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsyncWithHttpInfo $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsAsyncWithHttpInfo $escalationsCheckEscalationPermissionsPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsRequest $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsRequest $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsRequest $escalationsCheckEscalationPermissionsPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsWithHttpInfo $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CheckEscalationPermissionsWithHttpInfo $escalationsCheckEscalationPermissionsPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3Create $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3Create $escalationsCreatePayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateAsync $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateAsync $escalationsCreatePayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateAsyncWithHttpInfo $escalationsCreatePayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateRequest $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateRequest $escalationsCreatePayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3CreateWithHttpInfo $escalationsCreatePayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $after
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $alert
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $createdAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $escalationPath
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $idempotencyKey
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $incident
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $pageSize
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $status
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $updatedAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3List $urgency
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $after
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $alert
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $createdAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $escalationPath
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $idempotencyKey
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $incident
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $pageSize
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $status
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $updatedAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsync $urgency
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $after
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $alert
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $createdAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $escalationPath
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $idempotencyKey
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $incident
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $pageSize
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $status
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $updatedAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListAsyncWithHttpInfo $urgency
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $after
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $alert
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $createdAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $escalationPath
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $idempotencyKey
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $incident
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $pageSize
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $status
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $updatedAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListRequest $urgency
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $after
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $alert
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $createdAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $escalationPath
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $idempotencyKey
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $incident
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $pageSize
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $status
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $updatedAt
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ListWithHttpInfo $urgency
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalation $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalation $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalation $escalationsReassignEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsync $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsync $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsync $escalationsReassignEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsyncWithHttpInfo $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationAsyncWithHttpInfo $escalationsReassignEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationRequest $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationRequest $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationRequest $escalationsReassignEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationWithHttpInfo $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ReassignEscalationWithHttpInfo $escalationsReassignEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalation $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalation $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalation $escalationsRespondEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsync $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsync $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsync $escalationsRespondEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsyncWithHttpInfo $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationAsyncWithHttpInfo $escalationsRespondEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationRequest $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationRequest $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationRequest $escalationsRespondEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationWithHttpInfo $escalationId
+param IncidentIo\Api\EscalationsV3Api::escalationsV3RespondEscalationWithHttpInfo $escalationsRespondEscalationPayloadV3
+param IncidentIo\Api\EscalationsV3Api::escalationsV3Show $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3Show $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowAsync $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowAsync $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowAsyncWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowAsyncWithHttpInfo $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowRequest $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowRequest $id
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowWithHttpInfo $contentType
+param IncidentIo\Api\EscalationsV3Api::escalationsV3ShowWithHttpInfo $id
+param IncidentIo\Api\EscalationsV3Api::setHostIndex $hostIndex
 param IncidentIo\Api\FollowUpsV2Api::__construct $client
 param IncidentIo\Api\FollowUpsV2Api::__construct $config
 param IncidentIo\Api\FollowUpsV2Api::__construct $hostIndex
@@ -18352,21 +19514,39 @@ property IncidentIo\Model\CallRouteOptionV2 digit
 property IncidentIo\Model\CallRouteOptionV2 id
 property IncidentIo\Model\CallRouteOptionV2 path
 property IncidentIo\Model\CallRouteOptionV2 prompt
+property IncidentIo\Model\CallRouteOptionV3 digit
+property IncidentIo\Model\CallRouteOptionV3 id
+property IncidentIo\Model\CallRouteOptionV3 path
+property IncidentIo\Model\CallRouteOptionV3 prompt
 property IncidentIo\Model\CallRoutePathNodeLevelV2 targets
+property IncidentIo\Model\CallRoutePathNodeLevelV3 targets
 property IncidentIo\Model\CallRoutePathNodePayloadV2 id
 property IncidentIo\Model\CallRoutePathNodePayloadV2 level
 property IncidentIo\Model\CallRoutePathNodePayloadV2 type
 property IncidentIo\Model\CallRoutePathNodePayloadV2 voicemail
+property IncidentIo\Model\CallRoutePathNodePayloadV3 id
+property IncidentIo\Model\CallRoutePathNodePayloadV3 level
+property IncidentIo\Model\CallRoutePathNodePayloadV3 type
+property IncidentIo\Model\CallRoutePathNodePayloadV3 voicemail
 property IncidentIo\Model\CallRoutePathNodeV2 id
 property IncidentIo\Model\CallRoutePathNodeV2 level
 property IncidentIo\Model\CallRoutePathNodeV2 type
 property IncidentIo\Model\CallRoutePathNodeV2 voicemail
+property IncidentIo\Model\CallRoutePathNodeV3 id
+property IncidentIo\Model\CallRoutePathNodeV3 level
+property IncidentIo\Model\CallRoutePathNodeV3 type
+property IncidentIo\Model\CallRoutePathNodeV3 voicemail
 property IncidentIo\Model\CallRoutePathNodeVoicemailV2 greetingText
 property IncidentIo\Model\CallRouteTargetV2 id
 property IncidentIo\Model\CallRouteTargetV2 scheduleMode
 property IncidentIo\Model\CallRouteTargetV2 selectedRotaId
 property IncidentIo\Model\CallRouteTargetV2 type
 property IncidentIo\Model\CallRouteTargetV2 urgency
+property IncidentIo\Model\CallRouteTargetV3 id
+property IncidentIo\Model\CallRouteTargetV3 interruptionLevel
+property IncidentIo\Model\CallRouteTargetV3 scheduleMode
+property IncidentIo\Model\CallRouteTargetV3 selectedRotaId
+property IncidentIo\Model\CallRouteTargetV3 type
 property IncidentIo\Model\CallRouteV2 allowedCallers
 property IncidentIo\Model\CallRouteV2 countryCode
 property IncidentIo\Model\CallRouteV2 createdAt
@@ -18381,33 +19561,74 @@ property IncidentIo\Model\CallRouteV2 phoneNumberType
 property IncidentIo\Model\CallRouteV2 responderCallerId
 property IncidentIo\Model\CallRouteV2 updatedAt
 property IncidentIo\Model\CallRouteV2 useCallerAllowlist
+property IncidentIo\Model\CallRouteV3 allowedCallers
+property IncidentIo\Model\CallRouteV3 countryCode
+property IncidentIo\Model\CallRouteV3 createdAt
+property IncidentIo\Model\CallRouteV3 currentState
+property IncidentIo\Model\CallRouteV3 customLanguage
+property IncidentIo\Model\CallRouteV3 id
+property IncidentIo\Model\CallRouteV3 name
+property IncidentIo\Model\CallRouteV3 options
+property IncidentIo\Model\CallRouteV3 path
+property IncidentIo\Model\CallRouteV3 phoneNumber
+property IncidentIo\Model\CallRouteV3 phoneNumberType
+property IncidentIo\Model\CallRouteV3 responderCallerId
+property IncidentIo\Model\CallRouteV3 updatedAt
+property IncidentIo\Model\CallRouteV3 useCallerAllowlist
 property IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV2 name
 property IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV2 phoneNumber
+property IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV3 name
+property IncidentIo\Model\CallRoutesCreateAllowedCallerPayloadV3 phoneNumber
 property IncidentIo\Model\CallRoutesCreateAllowedCallerResultV2 allowedCaller
+property IncidentIo\Model\CallRoutesCreateAllowedCallerResultV3 allowedCaller
 property IncidentIo\Model\CallRoutesCreateOptionPayloadV2 digit
 property IncidentIo\Model\CallRoutesCreateOptionPayloadV2 path
 property IncidentIo\Model\CallRoutesCreateOptionPayloadV2 prompt
+property IncidentIo\Model\CallRoutesCreateOptionPayloadV3 digit
+property IncidentIo\Model\CallRoutesCreateOptionPayloadV3 path
+property IncidentIo\Model\CallRoutesCreateOptionPayloadV3 prompt
 property IncidentIo\Model\CallRoutesCreateOptionResultV2 option
+property IncidentIo\Model\CallRoutesCreateOptionResultV3 option
 property IncidentIo\Model\CallRoutesListAllowedCallersResultV2 allowedCallers
+property IncidentIo\Model\CallRoutesListAllowedCallersResultV3 allowedCallers
 property IncidentIo\Model\CallRoutesListOptionsResultV2 options
+property IncidentIo\Model\CallRoutesListOptionsResultV3 options
 property IncidentIo\Model\CallRoutesListResultV2 callRoutes
 property IncidentIo\Model\CallRoutesListResultV2 paginationMeta
+property IncidentIo\Model\CallRoutesListResultV3 callRoutes
+property IncidentIo\Model\CallRoutesListResultV3 paginationMeta
 property IncidentIo\Model\CallRoutesShowAllowedCallerResultV2 allowedCaller
+property IncidentIo\Model\CallRoutesShowAllowedCallerResultV3 allowedCaller
 property IncidentIo\Model\CallRoutesShowOptionResultV2 option
+property IncidentIo\Model\CallRoutesShowOptionResultV3 option
 property IncidentIo\Model\CallRoutesShowResultV2 callRoute
+property IncidentIo\Model\CallRoutesShowResultV3 callRoute
 property IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV2 name
 property IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV2 phoneNumber
+property IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV3 name
+property IncidentIo\Model\CallRoutesUpdateAllowedCallerPayloadV3 phoneNumber
 property IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV2 allowedCaller
+property IncidentIo\Model\CallRoutesUpdateAllowedCallerResultV3 allowedCaller
 property IncidentIo\Model\CallRoutesUpdateOptionPayloadV2 digit
 property IncidentIo\Model\CallRoutesUpdateOptionPayloadV2 path
 property IncidentIo\Model\CallRoutesUpdateOptionPayloadV2 prompt
+property IncidentIo\Model\CallRoutesUpdateOptionPayloadV3 digit
+property IncidentIo\Model\CallRoutesUpdateOptionPayloadV3 path
+property IncidentIo\Model\CallRoutesUpdateOptionPayloadV3 prompt
 property IncidentIo\Model\CallRoutesUpdateOptionResultV2 option
+property IncidentIo\Model\CallRoutesUpdateOptionResultV3 option
 property IncidentIo\Model\CallRoutesUpdatePayloadV2 customLanguage
 property IncidentIo\Model\CallRoutesUpdatePayloadV2 name
 property IncidentIo\Model\CallRoutesUpdatePayloadV2 path
 property IncidentIo\Model\CallRoutesUpdatePayloadV2 responderCallerId
 property IncidentIo\Model\CallRoutesUpdatePayloadV2 useCallerAllowlist
+property IncidentIo\Model\CallRoutesUpdatePayloadV3 customLanguage
+property IncidentIo\Model\CallRoutesUpdatePayloadV3 name
+property IncidentIo\Model\CallRoutesUpdatePayloadV3 path
+property IncidentIo\Model\CallRoutesUpdatePayloadV3 responderCallerId
+property IncidentIo\Model\CallRoutesUpdatePayloadV3 useCallerAllowlist
 property IncidentIo\Model\CallRoutesUpdateResultV2 callRoute
+property IncidentIo\Model\CallRoutesUpdateResultV3 callRoute
 property IncidentIo\Model\CallSessionV2 endedAt
 property IncidentIo\Model\CallSessionV2 id
 property IncidentIo\Model\CallSessionV2 incidentId
@@ -18858,6 +20079,14 @@ property IncidentIo\Model\EngineParamV2 label
 property IncidentIo\Model\EngineParamV2 name
 property IncidentIo\Model\EngineParamV2 optional
 property IncidentIo\Model\EngineParamV2 type
+property IncidentIo\Model\EngineParamV3 allowedValueTypes
+property IncidentIo\Model\EngineParamV3 array
+property IncidentIo\Model\EngineParamV3 defaultValue
+property IncidentIo\Model\EngineParamV3 description
+property IncidentIo\Model\EngineParamV3 label
+property IncidentIo\Model\EngineParamV3 name
+property IncidentIo\Model\EngineParamV3 optional
+property IncidentIo\Model\EngineParamV3 type
 property IncidentIo\Model\EngineReferenceV2 array
 property IncidentIo\Model\EngineReferenceV2 key
 property IncidentIo\Model\EngineReferenceV2 label
@@ -18889,16 +20118,32 @@ property IncidentIo\Model\EscalationEventV2 id
 property IncidentIo\Model\EscalationEventV2 occurredAt
 property IncidentIo\Model\EscalationEventV2 urgency
 property IncidentIo\Model\EscalationEventV2 users
+property IncidentIo\Model\EscalationEventV3 channels
+property IncidentIo\Model\EscalationEventV3 event
+property IncidentIo\Model\EscalationEventV3 id
+property IncidentIo\Model\EscalationEventV3 interruptionLevel
+property IncidentIo\Model\EscalationEventV3 occurredAt
+property IncidentIo\Model\EscalationEventV3 users
 property IncidentIo\Model\EscalationPathNodeDelayV2 delayIntervalCondition
 property IncidentIo\Model\EscalationPathNodeDelayV2 delaySeconds
 property IncidentIo\Model\EscalationPathNodeDelayV2 delayWeekdayIntervalConfigId
+property IncidentIo\Model\EscalationPathNodeDelayV3 delayIntervalCondition
+property IncidentIo\Model\EscalationPathNodeDelayV3 delaySeconds
+property IncidentIo\Model\EscalationPathNodeDelayV3 delayWeekdayIntervalConfigId
 property IncidentIo\Model\EscalationPathNodeEscalationPathV2 escalationPathId
+property IncidentIo\Model\EscalationPathNodeEscalationPathV3 escalationPathId
 property IncidentIo\Model\EscalationPathNodeIfElsePayloadV2 conditions
 property IncidentIo\Model\EscalationPathNodeIfElsePayloadV2 elsePath
 property IncidentIo\Model\EscalationPathNodeIfElsePayloadV2 thenPath
+property IncidentIo\Model\EscalationPathNodeIfElsePayloadV3 conditions
+property IncidentIo\Model\EscalationPathNodeIfElsePayloadV3 elsePath
+property IncidentIo\Model\EscalationPathNodeIfElsePayloadV3 thenPath
 property IncidentIo\Model\EscalationPathNodeIfElseV2 conditions
 property IncidentIo\Model\EscalationPathNodeIfElseV2 elsePath
 property IncidentIo\Model\EscalationPathNodeIfElseV2 thenPath
+property IncidentIo\Model\EscalationPathNodeIfElseV3 conditions
+property IncidentIo\Model\EscalationPathNodeIfElseV3 elsePath
+property IncidentIo\Model\EscalationPathNodeIfElseV3 thenPath
 property IncidentIo\Model\EscalationPathNodeLevelV2 ackMode
 property IncidentIo\Model\EscalationPathNodeLevelV2 retryConfig
 property IncidentIo\Model\EscalationPathNodeLevelV2 roundRobinConfig
@@ -18906,6 +20151,13 @@ property IncidentIo\Model\EscalationPathNodeLevelV2 targets
 property IncidentIo\Model\EscalationPathNodeLevelV2 timeToAckIntervalCondition
 property IncidentIo\Model\EscalationPathNodeLevelV2 timeToAckSeconds
 property IncidentIo\Model\EscalationPathNodeLevelV2 timeToAckWeekdayIntervalConfigId
+property IncidentIo\Model\EscalationPathNodeLevelV3 ackMode
+property IncidentIo\Model\EscalationPathNodeLevelV3 retryConfig
+property IncidentIo\Model\EscalationPathNodeLevelV3 roundRobinConfig
+property IncidentIo\Model\EscalationPathNodeLevelV3 targets
+property IncidentIo\Model\EscalationPathNodeLevelV3 timeToAckIntervalCondition
+property IncidentIo\Model\EscalationPathNodeLevelV3 timeToAckSeconds
+property IncidentIo\Model\EscalationPathNodeLevelV3 timeToAckWeekdayIntervalConfigId
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2 ackMode
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2 retryConfig
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2 roundRobinConfig
@@ -18913,6 +20165,13 @@ property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2 targets
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2 timeToAckIntervalCondition
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2 timeToAckSeconds
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV2 timeToAckWeekdayIntervalConfigId
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3 ackMode
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3 retryConfig
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3 roundRobinConfig
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3 targets
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3 timeToAckIntervalCondition
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3 timeToAckSeconds
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingPayloadV3 timeToAckWeekdayIntervalConfigId
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingV2 ackMode
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingV2 retryConfig
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingV2 roundRobinConfig
@@ -18920,18 +20179,37 @@ property IncidentIo\Model\EscalationPathNodeLevelWithBindingV2 targets
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingV2 timeToAckIntervalCondition
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingV2 timeToAckSeconds
 property IncidentIo\Model\EscalationPathNodeLevelWithBindingV2 timeToAckWeekdayIntervalConfigId
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingV3 ackMode
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingV3 retryConfig
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingV3 roundRobinConfig
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingV3 targets
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingV3 timeToAckIntervalCondition
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingV3 timeToAckSeconds
+property IncidentIo\Model\EscalationPathNodeLevelWithBindingV3 timeToAckWeekdayIntervalConfigId
 property IncidentIo\Model\EscalationPathNodeNotifyChannelV2 targets
 property IncidentIo\Model\EscalationPathNodeNotifyChannelV2 timeToAckIntervalCondition
 property IncidentIo\Model\EscalationPathNodeNotifyChannelV2 timeToAckSeconds
 property IncidentIo\Model\EscalationPathNodeNotifyChannelV2 timeToAckWeekdayIntervalConfigId
+property IncidentIo\Model\EscalationPathNodeNotifyChannelV3 targets
+property IncidentIo\Model\EscalationPathNodeNotifyChannelV3 timeToAckIntervalCondition
+property IncidentIo\Model\EscalationPathNodeNotifyChannelV3 timeToAckSeconds
+property IncidentIo\Model\EscalationPathNodeNotifyChannelV3 timeToAckWeekdayIntervalConfigId
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2 targets
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2 timeToAckIntervalCondition
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2 timeToAckSeconds
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV2 timeToAckWeekdayIntervalConfigId
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3 targets
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3 timeToAckIntervalCondition
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3 timeToAckSeconds
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingPayloadV3 timeToAckWeekdayIntervalConfigId
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2 targets
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2 timeToAckIntervalCondition
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2 timeToAckSeconds
 property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV2 timeToAckWeekdayIntervalConfigId
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3 targets
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3 timeToAckIntervalCondition
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3 timeToAckSeconds
+property IncidentIo\Model\EscalationPathNodeNotifyChannelWithBindingV3 timeToAckWeekdayIntervalConfigId
 property IncidentIo\Model\EscalationPathNodePayloadV2 delay
 property IncidentIo\Model\EscalationPathNodePayloadV2 escalationPath
 property IncidentIo\Model\EscalationPathNodePayloadV2 id
@@ -18940,8 +20218,18 @@ property IncidentIo\Model\EscalationPathNodePayloadV2 level
 property IncidentIo\Model\EscalationPathNodePayloadV2 notifyChannel
 property IncidentIo\Model\EscalationPathNodePayloadV2 repeat
 property IncidentIo\Model\EscalationPathNodePayloadV2 type
+property IncidentIo\Model\EscalationPathNodePayloadV3 delay
+property IncidentIo\Model\EscalationPathNodePayloadV3 escalationPath
+property IncidentIo\Model\EscalationPathNodePayloadV3 id
+property IncidentIo\Model\EscalationPathNodePayloadV3 ifElse
+property IncidentIo\Model\EscalationPathNodePayloadV3 level
+property IncidentIo\Model\EscalationPathNodePayloadV3 notifyChannel
+property IncidentIo\Model\EscalationPathNodePayloadV3 repeat
+property IncidentIo\Model\EscalationPathNodePayloadV3 type
 property IncidentIo\Model\EscalationPathNodeRepeatV2 repeatTimes
 property IncidentIo\Model\EscalationPathNodeRepeatV2 toNode
+property IncidentIo\Model\EscalationPathNodeRepeatV3 repeatTimes
+property IncidentIo\Model\EscalationPathNodeRepeatV3 toNode
 property IncidentIo\Model\EscalationPathNodeV2 delay
 property IncidentIo\Model\EscalationPathNodeV2 escalationPath
 property IncidentIo\Model\EscalationPathNodeV2 id
@@ -18950,35 +20238,72 @@ property IncidentIo\Model\EscalationPathNodeV2 level
 property IncidentIo\Model\EscalationPathNodeV2 notifyChannel
 property IncidentIo\Model\EscalationPathNodeV2 repeat
 property IncidentIo\Model\EscalationPathNodeV2 type
+property IncidentIo\Model\EscalationPathNodeV3 delay
+property IncidentIo\Model\EscalationPathNodeV3 escalationPath
+property IncidentIo\Model\EscalationPathNodeV3 id
+property IncidentIo\Model\EscalationPathNodeV3 ifElse
+property IncidentIo\Model\EscalationPathNodeV3 level
+property IncidentIo\Model\EscalationPathNodeV3 notifyChannel
+property IncidentIo\Model\EscalationPathNodeV3 repeat
+property IncidentIo\Model\EscalationPathNodeV3 type
 property IncidentIo\Model\EscalationPathRepeatConfigV2 delayRepeatOnActivity
 property IncidentIo\Model\EscalationPathRepeatConfigV2 repeatAfterSeconds
+property IncidentIo\Model\EscalationPathRepeatConfigV3 delayRepeatOnActivity
+property IncidentIo\Model\EscalationPathRepeatConfigV3 repeatAfterSeconds
 property IncidentIo\Model\EscalationPathRetryConfigV2 attempts
 property IncidentIo\Model\EscalationPathRetryConfigV2 intervalSeconds
+property IncidentIo\Model\EscalationPathRetryConfigV3 attempts
+property IncidentIo\Model\EscalationPathRetryConfigV3 intervalSeconds
 property IncidentIo\Model\EscalationPathRoundRobinConfigV2 enabled
 property IncidentIo\Model\EscalationPathRoundRobinConfigV2 rotateAfterSeconds
+property IncidentIo\Model\EscalationPathRoundRobinConfigV3 enabled
+property IncidentIo\Model\EscalationPathRoundRobinConfigV3 rotateAfterSeconds
 property IncidentIo\Model\EscalationPathTargetV2 id
 property IncidentIo\Model\EscalationPathTargetV2 scheduleMode
 property IncidentIo\Model\EscalationPathTargetV2 selectedRotaId
 property IncidentIo\Model\EscalationPathTargetV2 type
 property IncidentIo\Model\EscalationPathTargetV2 urgency
+property IncidentIo\Model\EscalationPathTargetV3 id
+property IncidentIo\Model\EscalationPathTargetV3 interruptionLevel
+property IncidentIo\Model\EscalationPathTargetV3 scheduleMode
+property IncidentIo\Model\EscalationPathTargetV3 selectedRotaId
+property IncidentIo\Model\EscalationPathTargetV3 type
 property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2 binding
 property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2 id
 property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2 scheduleMode
 property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2 selectedRotaId
 property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2 type
 property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV2 urgency
+property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3 binding
+property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3 id
+property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3 interruptionLevel
+property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3 scheduleMode
+property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3 selectedRotaId
+property IncidentIo\Model\EscalationPathTargetWithBindingPayloadV3 type
 property IncidentIo\Model\EscalationPathTargetWithBindingV2 binding
 property IncidentIo\Model\EscalationPathTargetWithBindingV2 id
 property IncidentIo\Model\EscalationPathTargetWithBindingV2 scheduleMode
 property IncidentIo\Model\EscalationPathTargetWithBindingV2 selectedRotaId
 property IncidentIo\Model\EscalationPathTargetWithBindingV2 type
 property IncidentIo\Model\EscalationPathTargetWithBindingV2 urgency
+property IncidentIo\Model\EscalationPathTargetWithBindingV3 binding
+property IncidentIo\Model\EscalationPathTargetWithBindingV3 id
+property IncidentIo\Model\EscalationPathTargetWithBindingV3 interruptionLevel
+property IncidentIo\Model\EscalationPathTargetWithBindingV3 scheduleMode
+property IncidentIo\Model\EscalationPathTargetWithBindingV3 selectedRotaId
+property IncidentIo\Model\EscalationPathTargetWithBindingV3 type
 property IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV2 conditions
 property IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV2 elsePath
 property IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV2 thenPath
+property IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV3 conditions
+property IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV3 elsePath
+property IncidentIo\Model\EscalationPathTemplateNodeIfElsePayloadV3 thenPath
 property IncidentIo\Model\EscalationPathTemplateNodeIfElseV2 conditions
 property IncidentIo\Model\EscalationPathTemplateNodeIfElseV2 elsePath
 property IncidentIo\Model\EscalationPathTemplateNodeIfElseV2 thenPath
+property IncidentIo\Model\EscalationPathTemplateNodeIfElseV3 conditions
+property IncidentIo\Model\EscalationPathTemplateNodeIfElseV3 elsePath
+property IncidentIo\Model\EscalationPathTemplateNodeIfElseV3 thenPath
 property IncidentIo\Model\EscalationPathTemplateNodePayloadV2 delay
 property IncidentIo\Model\EscalationPathTemplateNodePayloadV2 escalationPath
 property IncidentIo\Model\EscalationPathTemplateNodePayloadV2 id
@@ -18987,6 +20312,14 @@ property IncidentIo\Model\EscalationPathTemplateNodePayloadV2 level
 property IncidentIo\Model\EscalationPathTemplateNodePayloadV2 notifyChannel
 property IncidentIo\Model\EscalationPathTemplateNodePayloadV2 repeat
 property IncidentIo\Model\EscalationPathTemplateNodePayloadV2 type
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 delay
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 escalationPath
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 id
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 ifElse
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 level
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 notifyChannel
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 repeat
+property IncidentIo\Model\EscalationPathTemplateNodePayloadV3 type
 property IncidentIo\Model\EscalationPathTemplateNodeV2 delay
 property IncidentIo\Model\EscalationPathTemplateNodeV2 escalationPath
 property IncidentIo\Model\EscalationPathTemplateNodeV2 id
@@ -18995,6 +20328,14 @@ property IncidentIo\Model\EscalationPathTemplateNodeV2 level
 property IncidentIo\Model\EscalationPathTemplateNodeV2 notifyChannel
 property IncidentIo\Model\EscalationPathTemplateNodeV2 repeat
 property IncidentIo\Model\EscalationPathTemplateNodeV2 type
+property IncidentIo\Model\EscalationPathTemplateNodeV3 delay
+property IncidentIo\Model\EscalationPathTemplateNodeV3 escalationPath
+property IncidentIo\Model\EscalationPathTemplateNodeV3 id
+property IncidentIo\Model\EscalationPathTemplateNodeV3 ifElse
+property IncidentIo\Model\EscalationPathTemplateNodeV3 level
+property IncidentIo\Model\EscalationPathTemplateNodeV3 notifyChannel
+property IncidentIo\Model\EscalationPathTemplateNodeV3 repeat
+property IncidentIo\Model\EscalationPathTemplateNodeV3 type
 property IncidentIo\Model\EscalationPathTemplateV2 description
 property IncidentIo\Model\EscalationPathTemplateV2 expressions
 property IncidentIo\Model\EscalationPathTemplateV2 hasHistoricalEscalationPathVersions
@@ -19004,6 +20345,15 @@ property IncidentIo\Model\EscalationPathTemplateV2 params
 property IncidentIo\Model\EscalationPathTemplateV2 path
 property IncidentIo\Model\EscalationPathTemplateV2 repeatConfig
 property IncidentIo\Model\EscalationPathTemplateV2 workingHours
+property IncidentIo\Model\EscalationPathTemplateV3 description
+property IncidentIo\Model\EscalationPathTemplateV3 expressions
+property IncidentIo\Model\EscalationPathTemplateV3 hasHistoricalEscalationPathVersions
+property IncidentIo\Model\EscalationPathTemplateV3 id
+property IncidentIo\Model\EscalationPathTemplateV3 name
+property IncidentIo\Model\EscalationPathTemplateV3 params
+property IncidentIo\Model\EscalationPathTemplateV3 path
+property IncidentIo\Model\EscalationPathTemplateV3 repeatConfig
+property IncidentIo\Model\EscalationPathTemplateV3 workingHours
 property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2 description
 property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2 expressions
 property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2 name
@@ -19011,10 +20361,21 @@ property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2 params
 property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2 path
 property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2 repeatConfig
 property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV2 workingHours
+property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3 description
+property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3 expressions
+property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3 name
+property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3 params
+property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3 path
+property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3 repeatConfig
+property IncidentIo\Model\EscalationPathTemplatesCreatePayloadV3 workingHours
 property IncidentIo\Model\EscalationPathTemplatesCreateResultV2 escalationPathTemplate
+property IncidentIo\Model\EscalationPathTemplatesCreateResultV3 escalationPathTemplate
 property IncidentIo\Model\EscalationPathTemplatesListResultV2 escalationPathTemplates
 property IncidentIo\Model\EscalationPathTemplatesListResultV2 paginationMeta
+property IncidentIo\Model\EscalationPathTemplatesListResultV3 escalationPathTemplates
+property IncidentIo\Model\EscalationPathTemplatesListResultV3 paginationMeta
 property IncidentIo\Model\EscalationPathTemplatesShowResultV2 escalationPathTemplate
+property IncidentIo\Model\EscalationPathTemplatesShowResultV3 escalationPathTemplate
 property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2 description
 property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2 expressions
 property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2 name
@@ -19022,7 +20383,15 @@ property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2 params
 property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2 path
 property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2 repeatConfig
 property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV2 workingHours
+property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3 description
+property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3 expressions
+property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3 name
+property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3 params
+property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3 path
+property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3 repeatConfig
+property IncidentIo\Model\EscalationPathTemplatesUpdatePayloadV3 workingHours
 property IncidentIo\Model\EscalationPathTemplatesUpdateResultV2 escalationPathTemplate
+property IncidentIo\Model\EscalationPathTemplatesUpdateResultV3 escalationPathTemplate
 property IncidentIo\Model\EscalationPathV2 currentResponders
 property IncidentIo\Model\EscalationPathV2 id
 property IncidentIo\Model\EscalationPathV2 kind
@@ -19033,6 +20402,16 @@ property IncidentIo\Model\EscalationPathV2 repeatConfig
 property IncidentIo\Model\EscalationPathV2 teamIds
 property IncidentIo\Model\EscalationPathV2 templateId
 property IncidentIo\Model\EscalationPathV2 workingHours
+property IncidentIo\Model\EscalationPathV3 currentResponders
+property IncidentIo\Model\EscalationPathV3 id
+property IncidentIo\Model\EscalationPathV3 kind
+property IncidentIo\Model\EscalationPathV3 name
+property IncidentIo\Model\EscalationPathV3 paramBindings
+property IncidentIo\Model\EscalationPathV3 path
+property IncidentIo\Model\EscalationPathV3 repeatConfig
+property IncidentIo\Model\EscalationPathV3 teamIds
+property IncidentIo\Model\EscalationPathV3 templateId
+property IncidentIo\Model\EscalationPathV3 workingHours
 property IncidentIo\Model\EscalationPathsCreatePayloadV2 kind
 property IncidentIo\Model\EscalationPathsCreatePayloadV2 name
 property IncidentIo\Model\EscalationPathsCreatePayloadV2 paramBindings
@@ -19041,10 +20420,22 @@ property IncidentIo\Model\EscalationPathsCreatePayloadV2 repeatConfig
 property IncidentIo\Model\EscalationPathsCreatePayloadV2 teamIds
 property IncidentIo\Model\EscalationPathsCreatePayloadV2 templateId
 property IncidentIo\Model\EscalationPathsCreatePayloadV2 workingHours
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 kind
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 name
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 paramBindings
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 path
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 repeatConfig
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 teamIds
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 templateId
+property IncidentIo\Model\EscalationPathsCreatePayloadV3 workingHours
 property IncidentIo\Model\EscalationPathsCreateResultV2 escalationPath
+property IncidentIo\Model\EscalationPathsCreateResultV3 escalationPath
 property IncidentIo\Model\EscalationPathsListResultV2 escalationPaths
 property IncidentIo\Model\EscalationPathsListResultV2 paginationMeta
+property IncidentIo\Model\EscalationPathsListResultV3 escalationPaths
+property IncidentIo\Model\EscalationPathsListResultV3 paginationMeta
 property IncidentIo\Model\EscalationPathsShowResultV2 escalationPath
+property IncidentIo\Model\EscalationPathsShowResultV3 escalationPath
 property IncidentIo\Model\EscalationPathsUpdatePayloadV2 kind
 property IncidentIo\Model\EscalationPathsUpdatePayloadV2 name
 property IncidentIo\Model\EscalationPathsUpdatePayloadV2 paramBindings
@@ -19053,10 +20444,21 @@ property IncidentIo\Model\EscalationPathsUpdatePayloadV2 repeatConfig
 property IncidentIo\Model\EscalationPathsUpdatePayloadV2 teamIds
 property IncidentIo\Model\EscalationPathsUpdatePayloadV2 templateId
 property IncidentIo\Model\EscalationPathsUpdatePayloadV2 workingHours
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 kind
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 name
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 paramBindings
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 path
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 repeatConfig
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 teamIds
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 templateId
+property IncidentIo\Model\EscalationPathsUpdatePayloadV3 workingHours
 property IncidentIo\Model\EscalationPathsUpdateResultV2 escalationPath
+property IncidentIo\Model\EscalationPathsUpdateResultV3 escalationPath
 property IncidentIo\Model\EscalationPriorityV2 name
 property IncidentIo\Model\EscalationRespondSnoozeDetailsPayloadV2 reason
 property IncidentIo\Model\EscalationRespondSnoozeDetailsPayloadV2 snoozeUntil
+property IncidentIo\Model\EscalationUrgencySlimV3 id
+property IncidentIo\Model\EscalationUrgencySlimV3 name
 property IncidentIo\Model\EscalationUserResponseOptionsV2 availableActions
 property IncidentIo\Model\EscalationUserResponseOptionsV2 userId
 property IncidentIo\Model\EscalationV2 createdAt
@@ -19071,30 +20473,67 @@ property IncidentIo\Model\EscalationV2 relatedIncidents
 property IncidentIo\Model\EscalationV2 status
 property IncidentIo\Model\EscalationV2 title
 property IncidentIo\Model\EscalationV2 updatedAt
+property IncidentIo\Model\EscalationV3 createdAt
+property IncidentIo\Model\EscalationV3 creator
+property IncidentIo\Model\EscalationV3 description
+property IncidentIo\Model\EscalationV3 escalationPathId
+property IncidentIo\Model\EscalationV3 events
+property IncidentIo\Model\EscalationV3 id
+property IncidentIo\Model\EscalationV3 relatedAlerts
+property IncidentIo\Model\EscalationV3 relatedIncidents
+property IncidentIo\Model\EscalationV3 status
+property IncidentIo\Model\EscalationV3 title
+property IncidentIo\Model\EscalationV3 updatedAt
+property IncidentIo\Model\EscalationV3 urgency
 property IncidentIo\Model\EscalationWithStatusChangeV2 actor
 property IncidentIo\Model\EscalationWithStatusChangeV2 escalation
 property IncidentIo\Model\EscalationWithStatusChangeV2 newStatus
 property IncidentIo\Model\EscalationWithStatusChangeV2 previousStatus
+property IncidentIo\Model\EscalationWithStatusChangeV3 actor
+property IncidentIo\Model\EscalationWithStatusChangeV3 escalation
+property IncidentIo\Model\EscalationWithStatusChangeV3 newStatus
+property IncidentIo\Model\EscalationWithStatusChangeV3 previousStatus
 property IncidentIo\Model\EscalationsCheckEscalationPermissionsPayloadV2 userIds
+property IncidentIo\Model\EscalationsCheckEscalationPermissionsPayloadV3 userIds
 property IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV2 responseOptions
+property IncidentIo\Model\EscalationsCheckEscalationPermissionsResultV3 responseOptions
 property IncidentIo\Model\EscalationsCreatePayloadV2 description
 property IncidentIo\Model\EscalationsCreatePayloadV2 escalationPathId
 property IncidentIo\Model\EscalationsCreatePayloadV2 idempotencyKey
 property IncidentIo\Model\EscalationsCreatePayloadV2 incidentId
 property IncidentIo\Model\EscalationsCreatePayloadV2 title
 property IncidentIo\Model\EscalationsCreatePayloadV2 userIds
+property IncidentIo\Model\EscalationsCreatePayloadV3 description
+property IncidentIo\Model\EscalationsCreatePayloadV3 escalationPathId
+property IncidentIo\Model\EscalationsCreatePayloadV3 idempotencyKey
+property IncidentIo\Model\EscalationsCreatePayloadV3 incidentId
+property IncidentIo\Model\EscalationsCreatePayloadV3 title
+property IncidentIo\Model\EscalationsCreatePayloadV3 urgencyId
+property IncidentIo\Model\EscalationsCreatePayloadV3 userIds
 property IncidentIo\Model\EscalationsCreateResultV2 escalation
+property IncidentIo\Model\EscalationsCreateResultV3 escalation
 property IncidentIo\Model\EscalationsListResultV2 escalations
 property IncidentIo\Model\EscalationsListResultV2 paginationMeta
+property IncidentIo\Model\EscalationsListResultV3 escalations
+property IncidentIo\Model\EscalationsListResultV3 paginationMeta
 property IncidentIo\Model\EscalationsReassignEscalationPayloadV2 description
 property IncidentIo\Model\EscalationsReassignEscalationPayloadV2 escalationPathId
 property IncidentIo\Model\EscalationsReassignEscalationPayloadV2 resolveOriginal
 property IncidentIo\Model\EscalationsReassignEscalationPayloadV2 title
 property IncidentIo\Model\EscalationsReassignEscalationPayloadV2 userIds
+property IncidentIo\Model\EscalationsReassignEscalationPayloadV3 description
+property IncidentIo\Model\EscalationsReassignEscalationPayloadV3 escalationPathId
+property IncidentIo\Model\EscalationsReassignEscalationPayloadV3 resolveOriginal
+property IncidentIo\Model\EscalationsReassignEscalationPayloadV3 title
+property IncidentIo\Model\EscalationsReassignEscalationPayloadV3 userIds
 property IncidentIo\Model\EscalationsReassignEscalationResultV2 escalation
+property IncidentIo\Model\EscalationsReassignEscalationResultV3 escalation
 property IncidentIo\Model\EscalationsRespondEscalationPayloadV2 response
 property IncidentIo\Model\EscalationsRespondEscalationPayloadV2 snoozeDetails
+property IncidentIo\Model\EscalationsRespondEscalationPayloadV3 response
+property IncidentIo\Model\EscalationsRespondEscalationPayloadV3 snoozeDetails
 property IncidentIo\Model\EscalationsShowResultV2 escalation
+property IncidentIo\Model\EscalationsShowResultV3 escalation
 property IncidentIo\Model\ExpressionBranchPayloadV2 conditionGroups
 property IncidentIo\Model\ExpressionBranchPayloadV2 result
 property IncidentIo\Model\ExpressionBranchPayloadV3 conditionGroups
@@ -20825,8 +22264,12 @@ property IncidentIo\Model\WebhooksPrivateAlertResolvedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPrivateAlertResolvedV1ResponseBody privateAlertAlertResolvedV1
 property IncidentIo\Model\WebhooksPrivateEscalationCreatedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPrivateEscalationCreatedV1ResponseBody privateEscalationEscalationCreatedV1
+property IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody eventType
+property IncidentIo\Model\WebhooksPrivateEscalationCreatedV2ResponseBody privateEscalationEscalationCreatedV2
 property IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV1ResponseBody privateEscalationEscalationStatusUpdatedV1
+property IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody eventType
+property IncidentIo\Model\WebhooksPrivateEscalationStatusUpdatedV2ResponseBody privateEscalationEscalationStatusUpdatedV2
 property IncidentIo\Model\WebhooksPrivateIncidentActionCreatedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPrivateIncidentActionCreatedV1ResponseBody privateIncidentActionCreatedV1
 property IncidentIo\Model\WebhooksPrivateIncidentActionUpdatedV1ResponseBody eventType
@@ -20855,8 +22298,12 @@ property IncidentIo\Model\WebhooksPublicAlertResolvedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPublicAlertResolvedV1ResponseBody publicAlertAlertResolvedV1
 property IncidentIo\Model\WebhooksPublicEscalationCreatedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPublicEscalationCreatedV1ResponseBody publicEscalationEscalationCreatedV1
+property IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody eventType
+property IncidentIo\Model\WebhooksPublicEscalationCreatedV2ResponseBody publicEscalationEscalationCreatedV2
 property IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV1ResponseBody publicEscalationEscalationStatusUpdatedV1
+property IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody eventType
+property IncidentIo\Model\WebhooksPublicEscalationStatusUpdatedV2ResponseBody publicEscalationEscalationStatusUpdatedV2
 property IncidentIo\Model\WebhooksPublicIncidentActionCreatedV1ResponseBody eventType
 property IncidentIo\Model\WebhooksPublicIncidentActionCreatedV1ResponseBody publicIncidentActionCreatedV1
 property IncidentIo\Model\WebhooksPublicIncidentActionUpdatedV1ResponseBody eventType
@@ -20891,9 +22338,16 @@ property IncidentIo\Model\WeekdayIntervalConfigV2 id
 property IncidentIo\Model\WeekdayIntervalConfigV2 name
 property IncidentIo\Model\WeekdayIntervalConfigV2 timezone
 property IncidentIo\Model\WeekdayIntervalConfigV2 weekdayIntervals
+property IncidentIo\Model\WeekdayIntervalConfigV3 id
+property IncidentIo\Model\WeekdayIntervalConfigV3 name
+property IncidentIo\Model\WeekdayIntervalConfigV3 timezone
+property IncidentIo\Model\WeekdayIntervalConfigV3 weekdayIntervals
 property IncidentIo\Model\WeekdayIntervalV2 endTime
 property IncidentIo\Model\WeekdayIntervalV2 startTime
 property IncidentIo\Model\WeekdayIntervalV2 weekday
+property IncidentIo\Model\WeekdayIntervalV3 endTime
+property IncidentIo\Model\WeekdayIntervalV3 startTime
+property IncidentIo\Model\WeekdayIntervalV3 weekday
 property IncidentIo\Model\WorkflowActorV2 id
 property IncidentIo\Model\WorkflowActorV2 name
 property IncidentIo\Model\WorkflowDelayV2 conditionsApplyOverDelay
