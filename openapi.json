@@ -195385,7 +195385,7 @@
     "/v2/escalation_path_templates": {
       "get": {
         "deprecated": true,
-        "description": "Deprecated: use \u003ccode\u003eGET /v3/escalation_path_templates\u003c/code\u003e instead. Returns a 409 if any template branches on escalation urgency.\n\nList active escalation path templates.",
+        "description": "Deprecated: use \u003ccode\u003eGET /v3/escalation_path_templates\u003c/code\u003e instead. Leaves out any template that branches on escalation urgency, so a page can hold fewer than \u003ccode\u003epage_size\u003c/code\u003e results, or none, while \u003ccode\u003eafter\u003c/code\u003e is still set. Keep paging until \u003ccode\u003eafter\u003c/code\u003e is empty. Use \u003ccode\u003eGET /v3/escalation_path_templates\u003c/code\u003e to see every template.\n\nList active escalation path templates.",
         "operationId": "Escalation Path Templates V2#List",
         "parameters": [
           {
@@ -198165,7 +198165,7 @@
     "/v2/escalation_paths": {
       "get": {
         "deprecated": true,
-        "description": "Deprecated: use \u003ccode\u003eGET /v3/escalation_paths\u003c/code\u003e instead. Returns a 409 if any path branches on escalation urgency.\n\nList all escalation paths in your account.\n\nAn escalation path is a series of steps that describe how a page should be escalated,\nrepresented as a graph, supporting conditional branches based on alert priority and\nworking intervals.\n",
+        "description": "Deprecated: use \u003ccode\u003eGET /v3/escalation_paths\u003c/code\u003e instead. Leaves out any path that branches on escalation urgency, so a page can hold fewer than \u003ccode\u003epage_size\u003c/code\u003e results, or none, while \u003ccode\u003eafter\u003c/code\u003e is still set. Keep paging until \u003ccode\u003eafter\u003c/code\u003e is empty. Use \u003ccode\u003eGET /v3/escalation_paths\u003c/code\u003e to see every path.\n\nList all escalation paths in your account.\n\nAn escalation path is a series of steps that describe how a page should be escalated,\nrepresented as a graph, supporting conditional branches based on alert priority and\nworking intervals.\n",
         "operationId": "Escalation Paths V2#List",
         "parameters": [
           {
