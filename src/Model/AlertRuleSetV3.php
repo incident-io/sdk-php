@@ -369,7 +369,7 @@ class AlertRuleSetV3 implements ModelInterface, ArrayAccess, JsonSerializable
     /**
      * Sets blocks
      *
-     * @param \IncidentIo\Model\AlertRuleBlockV3[] $blocks The blocks of rules, in order. Every block runs for an alert.
+     * @param \IncidentIo\Model\AlertRuleBlockV3[] $blocks The blocks of rules, in order. Every enabled block runs for an alert.
      *
      * @return $this
      */

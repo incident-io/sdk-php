@@ -230,6 +230,7 @@ class IncidentIo\Model\AlertRoutesUpdatePayloadV3
 class IncidentIo\Model\AlertRoutesUpdateResultV2
 class IncidentIo\Model\AlertRoutesUpdateResultV3
 class IncidentIo\Model\AlertRuleActionV3
+class IncidentIo\Model\AlertRuleBlockPayloadV3
 class IncidentIo\Model\AlertRuleBlockV3
 class IncidentIo\Model\AlertRuleBranchV3
 class IncidentIo\Model\AlertRuleCreateIncidentActionV3
@@ -2230,6 +2231,7 @@ const IncidentIo\Model\AlertRuleActionV3::TYPE_CREATE_INCIDENT
 const IncidentIo\Model\AlertRuleActionV3::TYPE_ESCALATE
 const IncidentIo\Model\AlertRuleActionV3::TYPE_POST_MICROSOFT_TEAMS
 const IncidentIo\Model\AlertRuleActionV3::TYPE_POST_SLACK
+const IncidentIo\Model\AlertRuleBlockPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\AlertRuleBlockV3::DISCRIMINATOR
 const IncidentIo\Model\AlertRuleBranchV3::DISCRIMINATOR
 const IncidentIo\Model\AlertRuleCreateIncidentActionV3::DISCRIMINATOR
@@ -15802,7 +15804,12 @@ property IncidentIo\Model\AlertRuleActionV3 id
 property IncidentIo\Model\AlertRuleActionV3 postMicrosoftTeams
 property IncidentIo\Model\AlertRuleActionV3 postSlack
 property IncidentIo\Model\AlertRuleActionV3 type
+property IncidentIo\Model\AlertRuleBlockPayloadV3 branches
+property IncidentIo\Model\AlertRuleBlockPayloadV3 enabled
+property IncidentIo\Model\AlertRuleBlockPayloadV3 id
+property IncidentIo\Model\AlertRuleBlockPayloadV3 messageTemplate
 property IncidentIo\Model\AlertRuleBlockV3 branches
+property IncidentIo\Model\AlertRuleBlockV3 enabled
 property IncidentIo\Model\AlertRuleBlockV3 id
 property IncidentIo\Model\AlertRuleBlockV3 messageTemplate
 property IncidentIo\Model\AlertRuleBranchV3 actions

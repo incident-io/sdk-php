@@ -18615,7 +18615,7 @@
         ],
         "type": "object"
       },
-      "AlertRuleBlockV3": {
+      "AlertRuleBlockPayloadV3": {
         "description": "One block of rules. Inside a block, the first branch whose conditions hold runs.",
         "example": {
           "branches": [
@@ -18890,6 +18890,7 @@
               "id": "production"
             }
           ],
+          "enabled": true,
           "id": "page-owning-team",
           "message_template": {
             "array_value": [
@@ -19184,6 +19185,11 @@
             },
             "type": "array"
           },
+          "enabled": {
+            "description": "Whether the block runs. A disabled block is kept, but never matches an alert. Omit to keep the block's current state; a new block starts enabled.",
+            "example": true,
+            "type": "boolean"
+          },
           "id": {
             "description": "Identifier for this block, unique within the set. Choose a readable key and send the same one on every update, so the block keeps its identity.",
             "example": "page-owning-team",
@@ -19198,6 +19204,599 @@
         "required": [
           "id",
           "branches"
+        ],
+        "type": "object"
+      },
+      "AlertRuleBlockV3": {
+        "description": "One block of rules. Inside a block, the first branch whose conditions hold runs.",
+        "example": {
+          "branches": [
+            {
+              "actions": [
+                {
+                  "create_incident": {
+                    "auto_decline": false,
+                    "incident_template": {
+                      "array_value": [
+                        {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      ],
+                      "value": {
+                        "literal": "SEV123",
+                        "reference": "incident.severity"
+                      }
+                    },
+                    "is_private": false,
+                    "membership_teams": {
+                      "array_value": [
+                        {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      ],
+                      "value": {
+                        "literal": "SEV123",
+                        "reference": "incident.severity"
+                      }
+                    }
+                  },
+                  "escalate": {
+                    "auto_cancel": true,
+                    "escalation_paths": {
+                      "array_value": [
+                        {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      ],
+                      "value": {
+                        "literal": "SEV123",
+                        "reference": "incident.severity"
+                      }
+                    },
+                    "grace_period_seconds": 120,
+                    "mode": "on_each_new_alert",
+                    "urgency": {
+                      "array_value": [
+                        {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      ],
+                      "value": {
+                        "literal": "SEV123",
+                        "reference": "incident.severity"
+                      }
+                    },
+                    "users": {
+                      "array_value": [
+                        {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      ],
+                      "value": {
+                        "literal": "SEV123",
+                        "reference": "incident.severity"
+                      }
+                    }
+                  },
+                  "id": "page-team",
+                  "post_microsoft_teams": {
+                    "channel_visibility": "public",
+                    "channels": {
+                      "array_value": [
+                        {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      ],
+                      "value": {
+                        "literal": "SEV123",
+                        "reference": "incident.severity"
+                      }
+                    },
+                    "mode": "per_alert"
+                  },
+                  "post_slack": {
+                    "channel_visibility": "public",
+                    "channels": {
+                      "array_value": [
+                        {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      ],
+                      "value": {
+                        "literal": "SEV123",
+                        "reference": "incident.severity"
+                      }
+                    },
+                    "mode": "per_alert"
+                  },
+                  "type": "escalate"
+                }
+              ],
+              "branches": [
+                {
+                  "actions": [
+                    {
+                      "create_incident": {
+                        "auto_decline": false,
+                        "incident_template": {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        },
+                        "is_private": false,
+                        "membership_teams": {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        }
+                      },
+                      "escalate": {
+                        "auto_cancel": true,
+                        "escalation_paths": {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        },
+                        "grace_period_seconds": 120,
+                        "mode": "on_each_new_alert",
+                        "urgency": {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        },
+                        "users": {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        }
+                      },
+                      "id": "page-team",
+                      "post_microsoft_teams": {
+                        "channel_visibility": "public",
+                        "channels": {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        },
+                        "mode": "per_alert"
+                      },
+                      "post_slack": {
+                        "channel_visibility": "public",
+                        "channels": {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        },
+                        "mode": "per_alert"
+                      },
+                      "type": "escalate"
+                    }
+                  ],
+                  "condition_groups": [
+                    {
+                      "conditions": [
+                        {
+                          "operation": "one_of",
+                          "param_bindings": [
+                            {
+                              "array_value": [
+                                {
+                                  "literal": "SEV123",
+                                  "reference": "incident.severity"
+                                }
+                              ],
+                              "value": {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            }
+                          ],
+                          "subject": "alert.priority"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "production-grafana"
+                }
+              ],
+              "condition_groups": [
+                {
+                  "conditions": [
+                    {
+                      "operation": "one_of",
+                      "param_bindings": [
+                        {
+                          "array_value": [
+                            {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          ],
+                          "value": {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        }
+                      ],
+                      "subject": "alert.priority"
+                    }
+                  ]
+                }
+              ],
+              "id": "production"
+            }
+          ],
+          "enabled": true,
+          "id": "page-owning-team",
+          "message_template": {
+            "array_value": [
+              {
+                "literal": "SEV123",
+                "reference": "incident.severity"
+              }
+            ],
+            "value": {
+              "literal": "SEV123",
+              "reference": "incident.severity"
+            }
+          }
+        },
+        "properties": {
+          "branches": {
+            "description": "One or two branches: an if branch, and optionally an else branch with no condition groups",
+            "example": [
+              {
+                "actions": [
+                  {
+                    "create_incident": {
+                      "auto_decline": false,
+                      "incident_template": {
+                        "array_value": [
+                          {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        ],
+                        "value": {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      },
+                      "is_private": false,
+                      "membership_teams": {
+                        "array_value": [
+                          {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        ],
+                        "value": {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      }
+                    },
+                    "escalate": {
+                      "auto_cancel": true,
+                      "escalation_paths": {
+                        "array_value": [
+                          {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        ],
+                        "value": {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      },
+                      "grace_period_seconds": 120,
+                      "mode": "on_each_new_alert",
+                      "urgency": {
+                        "array_value": [
+                          {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        ],
+                        "value": {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      },
+                      "users": {
+                        "array_value": [
+                          {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        ],
+                        "value": {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      }
+                    },
+                    "id": "page-team",
+                    "post_microsoft_teams": {
+                      "channel_visibility": "public",
+                      "channels": {
+                        "array_value": [
+                          {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        ],
+                        "value": {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      },
+                      "mode": "per_alert"
+                    },
+                    "post_slack": {
+                      "channel_visibility": "public",
+                      "channels": {
+                        "array_value": [
+                          {
+                            "literal": "SEV123",
+                            "reference": "incident.severity"
+                          }
+                        ],
+                        "value": {
+                          "literal": "SEV123",
+                          "reference": "incident.severity"
+                        }
+                      },
+                      "mode": "per_alert"
+                    },
+                    "type": "escalate"
+                  }
+                ],
+                "branches": [
+                  {
+                    "actions": [
+                      {
+                        "create_incident": {
+                          "auto_decline": false,
+                          "incident_template": {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          },
+                          "is_private": false,
+                          "membership_teams": {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          }
+                        },
+                        "escalate": {
+                          "auto_cancel": true,
+                          "escalation_paths": {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          },
+                          "grace_period_seconds": 120,
+                          "mode": "on_each_new_alert",
+                          "urgency": {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          },
+                          "users": {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          }
+                        },
+                        "id": "page-team",
+                        "post_microsoft_teams": {
+                          "channel_visibility": "public",
+                          "channels": {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          },
+                          "mode": "per_alert"
+                        },
+                        "post_slack": {
+                          "channel_visibility": "public",
+                          "channels": {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          },
+                          "mode": "per_alert"
+                        },
+                        "type": "escalate"
+                      }
+                    ],
+                    "condition_groups": [
+                      {
+                        "conditions": [
+                          {
+                            "operation": "one_of",
+                            "param_bindings": [
+                              {
+                                "array_value": [
+                                  {
+                                    "literal": "SEV123",
+                                    "reference": "incident.severity"
+                                  }
+                                ],
+                                "value": {
+                                  "literal": "SEV123",
+                                  "reference": "incident.severity"
+                                }
+                              }
+                            ],
+                            "subject": "alert.priority"
+                          }
+                        ]
+                      }
+                    ],
+                    "id": "production-grafana"
+                  }
+                ],
+                "condition_groups": [
+                  {
+                    "conditions": [
+                      {
+                        "operation": "one_of",
+                        "param_bindings": [
+                          {
+                            "array_value": [
+                              {
+                                "literal": "SEV123",
+                                "reference": "incident.severity"
+                              }
+                            ],
+                            "value": {
+                              "literal": "SEV123",
+                              "reference": "incident.severity"
+                            }
+                          }
+                        ],
+                        "subject": "alert.priority"
+                      }
+                    ]
+                  }
+                ],
+                "id": "production"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AlertRuleBranchV3"
+            },
+            "type": "array"
+          },
+          "enabled": {
+            "description": "Whether the block runs. A disabled block is kept, but never matches an alert.",
+            "example": true,
+            "type": "boolean"
+          },
+          "id": {
+            "description": "Identifier for this block, unique within the set. Choose a readable key and send the same one on every update, so the block keeps its identity.",
+            "example": "page-owning-team",
+            "maxLength": 128,
+            "minLength": 1,
+            "type": "string"
+          },
+          "message_template": {
+            "$ref": "#/components/schemas/EngineParamBindingPayloadV3"
+          }
+        },
+        "required": [
+          "id",
+          "branches",
+          "enabled"
         ],
         "type": "object"
       },
@@ -20525,6 +21124,7 @@
                   "id": "production"
                 }
               ],
+              "enabled": true,
               "id": "page-owning-team",
               "message_template": {
                 "array_value": [
@@ -20678,7 +21278,7 @@
         },
         "properties": {
           "blocks": {
-            "description": "The blocks of rules, in order. Every block runs for an alert.",
+            "description": "The blocks of rules, in order. Every enabled block runs for an alert.",
             "example": [
               {
                 "branches": [
@@ -20953,6 +21553,7 @@
                     "id": "production"
                   }
                 ],
+                "enabled": true,
                 "id": "page-owning-team",
                 "message_template": {
                   "array_value": [
@@ -21426,6 +22027,7 @@
                   "id": "production"
                 }
               ],
+              "enabled": true,
               "id": "page-owning-team",
               "message_template": {
                 "array_value": [
@@ -21575,7 +22177,7 @@
         },
         "properties": {
           "blocks": {
-            "description": "The blocks of rules, in order. Every block runs for an alert.",
+            "description": "The blocks of rules, in order. Every enabled block runs for an alert.",
             "example": [
               {
                 "branches": [
@@ -21850,6 +22452,7 @@
                     "id": "production"
                   }
                 ],
+                "enabled": true,
                 "id": "page-owning-team",
                 "message_template": {
                   "array_value": [
@@ -21866,7 +22469,7 @@
               }
             ],
             "items": {
-              "$ref": "#/components/schemas/AlertRuleBlockV3"
+              "$ref": "#/components/schemas/AlertRuleBlockPayloadV3"
             },
             "type": "array"
           },
@@ -22296,6 +22899,7 @@
                     "id": "production"
                   }
                 ],
+                "enabled": true,
                 "id": "page-owning-team",
                 "message_template": {
                   "array_value": [
@@ -22736,6 +23340,7 @@
                       "id": "production"
                     }
                   ],
+                  "enabled": true,
                   "id": "page-owning-team",
                   "message_template": {
                     "array_value": [
@@ -23171,6 +23776,7 @@
                         "id": "production"
                       }
                     ],
+                    "enabled": true,
                     "id": "page-owning-team",
                     "message_template": {
                       "array_value": [
@@ -23615,6 +24221,7 @@
                     "id": "production"
                   }
                 ],
+                "enabled": true,
                 "id": "page-owning-team",
                 "message_template": {
                   "array_value": [
@@ -24053,6 +24660,7 @@
                   "id": "production"
                 }
               ],
+              "enabled": true,
               "id": "page-owning-team",
               "message_template": {
                 "array_value": [
@@ -24201,7 +24809,7 @@
         },
         "properties": {
           "blocks": {
-            "description": "The blocks of rules, in order. Every block runs for an alert.",
+            "description": "The blocks of rules, in order. Every enabled block runs for an alert.",
             "example": [
               {
                 "branches": [
@@ -24476,6 +25084,7 @@
                     "id": "production"
                   }
                 ],
+                "enabled": true,
                 "id": "page-owning-team",
                 "message_template": {
                   "array_value": [
@@ -24492,7 +25101,7 @@
               }
             ],
             "items": {
-              "$ref": "#/components/schemas/AlertRuleBlockV3"
+              "$ref": "#/components/schemas/AlertRuleBlockPayloadV3"
             },
             "type": "array"
           },
@@ -24912,6 +25521,7 @@
                     "id": "production"
                   }
                 ],
+                "enabled": true,
                 "id": "page-owning-team",
                 "message_template": {
                   "array_value": [
@@ -245689,6 +246299,7 @@
                               "id": "production"
                             }
                           ],
+                          "enabled": true,
                           "id": "page-owning-team",
                           "message_template": {
                             "array_value": [
@@ -246289,6 +246900,7 @@
                         "id": "production"
                       }
                     ],
+                    "enabled": true,
                     "id": "page-owning-team",
                     "message_template": {
                       "array_value": [
@@ -246723,6 +247335,7 @@
                             "id": "production"
                           }
                         ],
+                        "enabled": true,
                         "id": "page-owning-team",
                         "message_template": {
                           "array_value": [
@@ -247512,6 +248125,7 @@
                             "id": "production"
                           }
                         ],
+                        "enabled": true,
                         "id": "page-owning-team",
                         "message_template": {
                           "array_value": [
@@ -248121,6 +248735,7 @@
                         "id": "production"
                       }
                     ],
+                    "enabled": true,
                     "id": "page-owning-team",
                     "message_template": {
                       "array_value": [
@@ -248554,6 +249169,7 @@
                             "id": "production"
                           }
                         ],
+                        "enabled": true,
                         "id": "page-owning-team",
                         "message_template": {
                           "array_value": [

@@ -58,6 +58,7 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $openAPITypes = [
         'branches' => '\IncidentIo\Model\AlertRuleBranchV3[]',
+        'enabled' => 'bool',
         'id' => 'string',
         'messageTemplate' => '\IncidentIo\Model\EngineParamBindingPayloadV3'
     ];
@@ -69,6 +70,7 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $openAPIFormats = [
         'branches' => null,
+        'enabled' => null,
         'id' => null,
         'messageTemplate' => null
     ];
@@ -80,6 +82,7 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $openAPINullables = [
         'branches' => false,
+        'enabled' => false,
         'id' => false,
         'messageTemplate' => false
     ];
@@ -161,6 +164,7 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $attributeMap = [
         'branches' => 'branches',
+        'enabled' => 'enabled',
         'id' => 'id',
         'messageTemplate' => 'message_template'
     ];
@@ -172,6 +176,7 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $setters = [
         'branches' => 'setBranches',
+        'enabled' => 'setEnabled',
         'id' => 'setId',
         'messageTemplate' => 'setMessageTemplate'
     ];
@@ -183,6 +188,7 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
      */
     protected static array $getters = [
         'branches' => 'getBranches',
+        'enabled' => 'getEnabled',
         'id' => 'getId',
         'messageTemplate' => 'getMessageTemplate'
     ];
@@ -235,6 +241,7 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
     public function __construct(?array $data = null)
     {
         $this->setIfExists('branches', $data ?? [], null);
+        $this->setIfExists('enabled', $data ?? [], null);
         $this->setIfExists('id', $data ?? [], null);
         $this->setIfExists('messageTemplate', $data ?? [], null);
     }
@@ -266,6 +273,9 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
 
         if ($this->container['branches'] === null) {
             $invalidProperties[] = "'branches' can't be null";
+        }
+        if ($this->container['enabled'] === null) {
+            $invalidProperties[] = "'enabled' can't be null";
         }
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
@@ -313,6 +323,33 @@ class AlertRuleBlockV3 implements ModelInterface, ArrayAccess, JsonSerializable
             throw new InvalidArgumentException('non-nullable branches cannot be null');
         }
         $this->container['branches'] = $branches;
+
+        return $this;
+    }
+
+    /**
+     * Gets enabled
+     *
+     * @return bool
+     */
+    public function getEnabled(): bool
+    {
+        return $this->container['enabled'];
+    }
+
+    /**
+     * Sets enabled
+     *
+     * @param bool $enabled Whether the block runs. A disabled block is kept, but never matches an alert.
+     *
+     * @return $this
+     */
+    public function setEnabled(bool $enabled): static
+    {
+        if (is_null($enabled)) {
+            throw new InvalidArgumentException('non-nullable enabled cannot be null');
+        }
+        $this->container['enabled'] = $enabled;
 
         return $this;
     }

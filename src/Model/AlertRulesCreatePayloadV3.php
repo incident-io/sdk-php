@@ -56,7 +56,7 @@ class AlertRulesCreatePayloadV3 implements ModelInterface, ArrayAccess, JsonSeri
      * @var array<string, string>
      */
     protected static array $openAPITypes = [
-        'blocks' => '\IncidentIo\Model\AlertRuleBlockV3[]',
+        'blocks' => '\IncidentIo\Model\AlertRuleBlockPayloadV3[]',
         'expressions' => '\IncidentIo\Model\ExpressionPayloadV3[]',
         'kind' => 'string',
         'messageTemplate' => '\IncidentIo\Model\EngineParamBindingPayloadV3',
@@ -315,7 +315,7 @@ class AlertRulesCreatePayloadV3 implements ModelInterface, ArrayAccess, JsonSeri
     /**
      * Gets blocks
      *
-     * @return \IncidentIo\Model\AlertRuleBlockV3[]
+     * @return \IncidentIo\Model\AlertRuleBlockPayloadV3[]
      */
     public function getBlocks(): array
     {
@@ -325,7 +325,7 @@ class AlertRulesCreatePayloadV3 implements ModelInterface, ArrayAccess, JsonSeri
     /**
      * Sets blocks
      *
-     * @param \IncidentIo\Model\AlertRuleBlockV3[] $blocks The blocks of rules, in order. Every block runs for an alert.
+     * @param \IncidentIo\Model\AlertRuleBlockPayloadV3[] $blocks The blocks of rules, in order. Every enabled block runs for an alert.
      *
      * @return $this
      */

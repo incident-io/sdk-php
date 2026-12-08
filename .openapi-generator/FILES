@@ -230,6 +230,7 @@ src/Model/AlertRoutesUpdatePayloadV3.php
 src/Model/AlertRoutesUpdateResultV2.php
 src/Model/AlertRoutesUpdateResultV3.php
 src/Model/AlertRuleActionV3.php
+src/Model/AlertRuleBlockPayloadV3.php
 src/Model/AlertRuleBlockV3.php
 src/Model/AlertRuleBranchV3.php
 src/Model/AlertRuleCreateIncidentActionV3.php
