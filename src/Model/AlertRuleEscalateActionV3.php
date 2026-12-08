@@ -60,6 +60,7 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         'autoCancel' => 'bool',
         'escalationPaths' => '\IncidentIo\Model\EngineParamBindingPayloadV3',
         'gracePeriodSeconds' => 'int',
+        'isPrivate' => 'bool',
         'mode' => 'string',
         'urgency' => '\IncidentIo\Model\EngineParamBindingPayloadV3',
         'users' => '\IncidentIo\Model\EngineParamBindingPayloadV3'
@@ -74,6 +75,7 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         'autoCancel' => null,
         'escalationPaths' => null,
         'gracePeriodSeconds' => 'int32',
+        'isPrivate' => null,
         'mode' => null,
         'urgency' => null,
         'users' => null
@@ -88,6 +90,7 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         'autoCancel' => false,
         'escalationPaths' => false,
         'gracePeriodSeconds' => false,
+        'isPrivate' => false,
         'mode' => false,
         'urgency' => false,
         'users' => false
@@ -172,6 +175,7 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         'autoCancel' => 'auto_cancel',
         'escalationPaths' => 'escalation_paths',
         'gracePeriodSeconds' => 'grace_period_seconds',
+        'isPrivate' => 'is_private',
         'mode' => 'mode',
         'urgency' => 'urgency',
         'users' => 'users'
@@ -186,6 +190,7 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         'autoCancel' => 'setAutoCancel',
         'escalationPaths' => 'setEscalationPaths',
         'gracePeriodSeconds' => 'setGracePeriodSeconds',
+        'isPrivate' => 'setIsPrivate',
         'mode' => 'setMode',
         'urgency' => 'setUrgency',
         'users' => 'setUsers'
@@ -200,6 +205,7 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         'autoCancel' => 'getAutoCancel',
         'escalationPaths' => 'getEscalationPaths',
         'gracePeriodSeconds' => 'getGracePeriodSeconds',
+        'isPrivate' => 'getIsPrivate',
         'mode' => 'getMode',
         'urgency' => 'getUrgency',
         'users' => 'getUsers'
@@ -270,6 +276,7 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         $this->setIfExists('autoCancel', $data ?? [], null);
         $this->setIfExists('escalationPaths', $data ?? [], null);
         $this->setIfExists('gracePeriodSeconds', $data ?? [], null);
+        $this->setIfExists('isPrivate', $data ?? [], null);
         $this->setIfExists('mode', $data ?? [], null);
         $this->setIfExists('urgency', $data ?? [], null);
         $this->setIfExists('users', $data ?? [], null);
@@ -397,6 +404,33 @@ class AlertRuleEscalateActionV3 implements ModelInterface, ArrayAccess, JsonSeri
         }
 
         $this->container['gracePeriodSeconds'] = $gracePeriodSeconds;
+
+        return $this;
+    }
+
+    /**
+     * Gets isPrivate
+     *
+     * @return bool|null
+     */
+    public function getIsPrivate(): ?bool
+    {
+        return $this->container['isPrivate'];
+    }
+
+    /**
+     * Sets isPrivate
+     *
+     * @param bool|null $isPrivate Page privately. A private escalation notifies only private Slack channels, and only the people it pages and people who can see its private incident can see it. A private alert makes it private anyway. A later escalation linked to a public incident is public. Omit it on update to keep the current value. Defaults to false.
+     *
+     * @return $this
+     */
+    public function setIsPrivate(?bool $isPrivate): static
+    {
+        if (is_null($isPrivate)) {
+            throw new InvalidArgumentException('non-nullable isPrivate cannot be null');
+        }
+        $this->container['isPrivate'] = $isPrivate;
 
         return $this;
     }

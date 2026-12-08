@@ -15825,6 +15825,7 @@ property IncidentIo\Model\AlertRuleCreateIncidentActionV3 membershipTeams
 property IncidentIo\Model\AlertRuleEscalateActionV3 autoCancel
 property IncidentIo\Model\AlertRuleEscalateActionV3 escalationPaths
 property IncidentIo\Model\AlertRuleEscalateActionV3 gracePeriodSeconds
+property IncidentIo\Model\AlertRuleEscalateActionV3 isPrivate
 property IncidentIo\Model\AlertRuleEscalateActionV3 mode
 property IncidentIo\Model\AlertRuleEscalateActionV3 urgency
 property IncidentIo\Model\AlertRuleEscalateActionV3 users
