@@ -789,6 +789,7 @@ src/Model/AuditLogsStatusPageCreatedV1.php
 src/Model/AuditLogsStatusPageCreatedV2.php
 src/Model/AuditLogsStatusPageDeletedV1.php
 src/Model/AuditLogsStatusPageDeletedV2.php
+src/Model/AuditLogsStatusPageGuidanceConfigUpdatedV1.php
 src/Model/AuditLogsStatusPageIncidentUpdateApprovalBypassedV1.php
 src/Model/AuditLogsStatusPageIncidentUpdateApprovalRequestedV1.php
 src/Model/AuditLogsStatusPageIncidentUpdateApprovalRevokedV1.php
