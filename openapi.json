@@ -268574,7 +268574,7 @@
       "name": "Telemetry V2"
     },
     {
-      "description": "View users.\n\nUsers all have a single base role, and can be assigned multiple custom roles. They can be managed via your Slack workspace or SAML provider.\n",
+      "description": "View users.\n\nUsers all have a single default access group, and can be assigned multiple custom access groups. They can be managed via your Slack workspace or SAML provider.\n",
       "name": "Users V2"
     },
     {
