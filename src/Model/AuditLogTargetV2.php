@@ -307,6 +307,7 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public const TYPE_ACTIVITY_LOG = 'activity_log';
     public const TYPE_TIMELINE_ITEM = 'timeline_item';
     public const TYPE_ON_CALL_UPSELL_REQUEST = 'on_call_upsell_request';
+    public const TYPE_CREDIT_TERMS_ACCEPTANCE = 'credit_terms_acceptance';
 
     /**
      * Gets allowable values of the enum
@@ -405,6 +406,7 @@ class AuditLogTargetV2 implements ModelInterface, ArrayAccess, JsonSerializable
             self::TYPE_ACTIVITY_LOG,
             self::TYPE_TIMELINE_ITEM,
             self::TYPE_ON_CALL_UPSELL_REQUEST,
+            self::TYPE_CREDIT_TERMS_ACCEPTANCE,
         ];
     }
 

@@ -113,7 +113,8 @@
               "users_viewer",
               "access_control_manage",
               "audit_logs_viewer",
-              "incident_alerts_link"
+              "incident_alerts_link",
+              "post_incident_tasks_editor"
             ],
             "example": "viewer",
             "type": "string",
@@ -396,7 +397,8 @@
                 "users_viewer",
                 "access_control_manage",
                 "audit_logs_viewer",
-                "incident_alerts_link"
+                "incident_alerts_link",
+                "post_incident_tasks_editor"
               ],
               "example": "viewer",
               "type": "string"
@@ -833,7 +835,8 @@
                 "users_viewer",
                 "access_control_manage",
                 "audit_logs_viewer",
-                "incident_alerts_link"
+                "incident_alerts_link",
+                "post_incident_tasks_editor"
               ],
               "example": "viewer",
               "type": "string"
@@ -32872,6 +32875,36 @@
         ],
         "type": "object"
       },
+      "AuditLogCreditTermsAcceptedMetadataV2": {
+        "example": {
+          "accepted_by_user_id": "01JV9EMFCFRGCFVNDWTBKT2EBR",
+          "on_demand_rate": "1.00 USD",
+          "terms_version": "2026-12-15"
+        },
+        "properties": {
+          "accepted_by_user_id": {
+            "description": "The ID of the user who accepted the terms",
+            "example": "01JV9EMFCFRGCFVNDWTBKT2EBR",
+            "type": "string"
+          },
+          "on_demand_rate": {
+            "description": "The on-demand rate per credit shown when the terms were accepted",
+            "example": "1.00 USD",
+            "type": "string"
+          },
+          "terms_version": {
+            "description": "The version of the online terms that was accepted",
+            "example": "2026-12-15",
+            "type": "string"
+          }
+        },
+        "required": [
+          "terms_version",
+          "on_demand_rate",
+          "accepted_by_user_id"
+        ],
+        "type": "object"
+      },
       "AuditLogEmailOtpLoginSettingUpdatedMetadataV2": {
         "example": {
           "enabled": "true"
@@ -34734,7 +34767,8 @@
               "workflow",
               "activity_log",
               "timeline_item",
-              "on_call_upsell_request"
+              "on_call_upsell_request",
+              "credit_terms_acceptance"
             ],
             "example": "user",
             "type": "string"
@@ -42152,6 +42186,90 @@
           "actor",
           "targets",
           "context"
+        ],
+        "type": "object"
+      },
+      "AuditLogsCreditTermsAcceptedV1": {
+        "example": {
+          "action": "credit_terms.accepted",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "accepted_by_user_id": "01JV9EMFCFRGCFVNDWTBKT2EBR",
+            "on_demand_rate": "1.00 USD",
+            "terms_version": "2026-12-15"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Credit terms (2026-12-15)",
+              "type": "credit_terms_acceptance"
+            }
+          ],
+          "version": 1
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "credit_terms.accepted",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogCreditTermsAcceptedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Credit terms (2026-12-15)",
+                "type": "credit_terms_acceptance"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 1,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
         ],
         "type": "object"
       },
@@ -110923,7 +111041,8 @@
                 "users_viewer",
                 "access_control_manage",
                 "audit_logs_viewer",
-                "incident_alerts_link"
+                "incident_alerts_link",
+                "post_incident_tasks_editor"
               ],
               "example": "viewer",
               "type": "string",
@@ -272818,6 +272937,57 @@
                 },
                 "schema": {
                   "$ref": "#/components/schemas/AuditLogsConnectorConfigUpdatedV2"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/credit_terms.accepted.1": {
+      "get": {
+        "description": "This entry is created whenever a billing admin accepts the credit terms to turn on usage credits.",
+        "operationId": "CreditTermsAcceptedV1",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "credit_terms.accepted",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "accepted_by_user_id": "01JV9EMFCFRGCFVNDWTBKT2EBR",
+                    "on_demand_rate": "1.00 USD",
+                    "terms_version": "2026-12-15"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Credit terms (2026-12-15)",
+                      "type": "credit_terms_acceptance"
+                    }
+                  ],
+                  "version": 1
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsCreditTermsAcceptedV1"
                 }
               }
             },

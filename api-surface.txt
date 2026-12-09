@@ -316,6 +316,7 @@ class IncidentIo\Model\AuditLogAnnouncementRuleMetadataV2
 class IncidentIo\Model\AuditLogCatalogAttributeUpdatedMetadataV2
 class IncidentIo\Model\AuditLogCatalogAttributeUpdatedMetadataV2V2
 class IncidentIo\Model\AuditLogCodeRepositoryAccessedMetadataV2
+class IncidentIo\Model\AuditLogCreditTermsAcceptedMetadataV2
 class IncidentIo\Model\AuditLogEmailOtpLoginSettingUpdatedMetadataV2
 class IncidentIo\Model\AuditLogEntryContextV2
 class IncidentIo\Model\AuditLogExtensionConnectorCalledMetadataV2
@@ -467,6 +468,7 @@ class IncidentIo\Model\AuditLogsConnectorConfigTokenGeneratedV1
 class IncidentIo\Model\AuditLogsConnectorConfigTokenGeneratedV2
 class IncidentIo\Model\AuditLogsConnectorConfigUpdatedV1
 class IncidentIo\Model\AuditLogsConnectorConfigUpdatedV2
+class IncidentIo\Model\AuditLogsCreditTermsAcceptedV1
 class IncidentIo\Model\AuditLogsCustomFieldCreatedV1
 class IncidentIo\Model\AuditLogsCustomFieldCreatedV2
 class IncidentIo\Model\AuditLogsCustomFieldDeletedV1
@@ -1838,6 +1840,7 @@ const IncidentIo\Model\APIKeyRoleV1::NAME_POLICIES_VIEWER
 const IncidentIo\Model\APIKeyRoleV1::NAME_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_POSTMORTEMS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_POST_INCIDENT_FLOW_OPT_OUT
+const IncidentIo\Model\APIKeyRoleV1::NAME_POST_INCIDENT_TASKS_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_PRIVATE_WORKFLOWS_EDITOR
@@ -1908,6 +1911,7 @@ const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POLICIES_VIEWER
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POSTMORTEMS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POST_INCIDENT_FLOW_OPT_OUT
+const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_POST_INCIDENT_TASKS_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_PRIVATE_WORKFLOWS_EDITOR
@@ -1981,6 +1985,7 @@ const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POLICIES_VIEWER
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POSTMORTEMS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POST_INCIDENT_FLOW_OPT_OUT
+const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_POST_INCIDENT_TASKS_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_PRIVATE_WORKFLOWS_EDITOR
@@ -2621,6 +2626,7 @@ const IncidentIo\Model\AuditLogAnnouncementRuleMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogCatalogAttributeUpdatedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogCatalogAttributeUpdatedMetadataV2V2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogCodeRepositoryAccessedMetadataV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogCreditTermsAcceptedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogEmailOtpLoginSettingUpdatedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogEntryContextV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogExtensionConnectorCalledMetadataV2::DISCRIMINATOR
@@ -2704,6 +2710,7 @@ const IncidentIo\Model\AuditLogTargetV2::TYPE_CATALOG_ENTRY
 const IncidentIo\Model\AuditLogTargetV2::TYPE_CATALOG_TYPE
 const IncidentIo\Model\AuditLogTargetV2::TYPE_CODE_REPOSITORY
 const IncidentIo\Model\AuditLogTargetV2::TYPE_CONNECTOR_CONFIG
+const IncidentIo\Model\AuditLogTargetV2::TYPE_CREDIT_TERMS_ACCEPTANCE
 const IncidentIo\Model\AuditLogTargetV2::TYPE_CUSTOM_FIELD
 const IncidentIo\Model\AuditLogTargetV2::TYPE_DEBRIEF_INVITE_RULE
 const IncidentIo\Model\AuditLogTargetV2::TYPE_ESCALATION
@@ -2879,6 +2886,7 @@ const IncidentIo\Model\AuditLogsConnectorConfigTokenGeneratedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsConnectorConfigTokenGeneratedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsConnectorConfigUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsConnectorConfigUpdatedV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsCreditTermsAcceptedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsCustomFieldCreatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsCustomFieldCreatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsCustomFieldDeletedV1::DISCRIMINATOR
@@ -4591,6 +4599,7 @@ const IncidentIo\Model\IdentityV1::ROLES_POLICIES_VIEWER
 const IncidentIo\Model\IdentityV1::ROLES_POLICY_FINDINGS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_POSTMORTEMS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_POST_INCIDENT_FLOW_OPT_OUT
+const IncidentIo\Model\IdentityV1::ROLES_POST_INCIDENT_TASKS_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_PRIVATE_ESCALATION_WORKFLOWS_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_PRIVATE_POLICIES_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_PRIVATE_WORKFLOWS_EDITOR
@@ -16129,6 +16138,9 @@ property IncidentIo\Model\AuditLogCodeRepositoryAccessedMetadataV2 investigation
 property IncidentIo\Model\AuditLogCodeRepositoryAccessedMetadataV2 revisionSha
 property IncidentIo\Model\AuditLogCodeRepositoryAccessedMetadataV2 runType
 property IncidentIo\Model\AuditLogCodeRepositoryAccessedMetadataV2 userId
+property IncidentIo\Model\AuditLogCreditTermsAcceptedMetadataV2 acceptedByUserId
+property IncidentIo\Model\AuditLogCreditTermsAcceptedMetadataV2 onDemandRate
+property IncidentIo\Model\AuditLogCreditTermsAcceptedMetadataV2 termsVersion
 property IncidentIo\Model\AuditLogEmailOtpLoginSettingUpdatedMetadataV2 enabled
 property IncidentIo\Model\AuditLogEntryContextV2 location
 property IncidentIo\Model\AuditLogEntryContextV2 userAgent
@@ -16952,6 +16964,13 @@ property IncidentIo\Model\AuditLogsConnectorConfigUpdatedV2 context
 property IncidentIo\Model\AuditLogsConnectorConfigUpdatedV2 occurredAt
 property IncidentIo\Model\AuditLogsConnectorConfigUpdatedV2 targets
 property IncidentIo\Model\AuditLogsConnectorConfigUpdatedV2 version
+property IncidentIo\Model\AuditLogsCreditTermsAcceptedV1 action
+property IncidentIo\Model\AuditLogsCreditTermsAcceptedV1 actor
+property IncidentIo\Model\AuditLogsCreditTermsAcceptedV1 context
+property IncidentIo\Model\AuditLogsCreditTermsAcceptedV1 metadata
+property IncidentIo\Model\AuditLogsCreditTermsAcceptedV1 occurredAt
+property IncidentIo\Model\AuditLogsCreditTermsAcceptedV1 targets
+property IncidentIo\Model\AuditLogsCreditTermsAcceptedV1 version
 property IncidentIo\Model\AuditLogsCustomFieldCreatedV1 action
 property IncidentIo\Model\AuditLogsCustomFieldCreatedV1 actor
 property IncidentIo\Model\AuditLogsCustomFieldCreatedV1 context

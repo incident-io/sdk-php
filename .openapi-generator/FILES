@@ -316,6 +316,7 @@ src/Model/AuditLogAnnouncementRuleMetadataV2.php
 src/Model/AuditLogCatalogAttributeUpdatedMetadataV2.php
 src/Model/AuditLogCatalogAttributeUpdatedMetadataV2V2.php
 src/Model/AuditLogCodeRepositoryAccessedMetadataV2.php
+src/Model/AuditLogCreditTermsAcceptedMetadataV2.php
 src/Model/AuditLogEmailOtpLoginSettingUpdatedMetadataV2.php
 src/Model/AuditLogEntryContextV2.php
 src/Model/AuditLogExtensionConnectorCalledMetadataV2.php
@@ -467,6 +468,7 @@ src/Model/AuditLogsConnectorConfigTokenGeneratedV1.php
 src/Model/AuditLogsConnectorConfigTokenGeneratedV2.php
 src/Model/AuditLogsConnectorConfigUpdatedV1.php
 src/Model/AuditLogsConnectorConfigUpdatedV2.php
+src/Model/AuditLogsCreditTermsAcceptedV1.php
 src/Model/AuditLogsCustomFieldCreatedV1.php
 src/Model/AuditLogsCustomFieldCreatedV2.php
 src/Model/AuditLogsCustomFieldDeletedV1.php

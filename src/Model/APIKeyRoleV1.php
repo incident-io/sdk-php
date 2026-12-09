@@ -265,6 +265,7 @@ class APIKeyRoleV1 implements ModelInterface, ArrayAccess, JsonSerializable
     public const NAME_ACCESS_CONTROL_MANAGE = 'access_control_manage';
     public const NAME_AUDIT_LOGS_VIEWER = 'audit_logs_viewer';
     public const NAME_INCIDENT_ALERTS_LINK = 'incident_alerts_link';
+    public const NAME_POST_INCIDENT_TASKS_EDITOR = 'post_incident_tasks_editor';
 
     /**
      * Gets allowable values of the enum
@@ -327,6 +328,7 @@ class APIKeyRoleV1 implements ModelInterface, ArrayAccess, JsonSerializable
             self::NAME_ACCESS_CONTROL_MANAGE,
             self::NAME_AUDIT_LOGS_VIEWER,
             self::NAME_INCIDENT_ALERTS_LINK,
+            self::NAME_POST_INCIDENT_TASKS_EDITOR,
         ];
     }
 
