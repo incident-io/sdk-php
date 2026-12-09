@@ -62,6 +62,7 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
         'continueOnStepError' => 'bool',
         'delay' => '\IncidentIo\Model\WorkflowDelayV2',
         'expressions' => '\IncidentIo\Model\ExpressionPayloadV2[]',
+        'failureNotificationConfig' => '\IncidentIo\Model\WorkflowFailureNotificationConfigV2',
         'folder' => 'string',
         'formFields' => '\IncidentIo\Model\WorkflowFormFieldPayloadV2[]',
         'includePrivateEscalations' => 'bool',
@@ -90,6 +91,7 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
         'continueOnStepError' => null,
         'delay' => null,
         'expressions' => null,
+        'failureNotificationConfig' => null,
         'folder' => null,
         'formFields' => null,
         'includePrivateEscalations' => null,
@@ -118,6 +120,7 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
         'continueOnStepError' => false,
         'delay' => false,
         'expressions' => false,
+        'failureNotificationConfig' => false,
         'folder' => false,
         'formFields' => false,
         'includePrivateEscalations' => false,
@@ -216,6 +219,7 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
         'continueOnStepError' => 'continue_on_step_error',
         'delay' => 'delay',
         'expressions' => 'expressions',
+        'failureNotificationConfig' => 'failure_notification_config',
         'folder' => 'folder',
         'formFields' => 'form_fields',
         'includePrivateEscalations' => 'include_private_escalations',
@@ -244,6 +248,7 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
         'continueOnStepError' => 'setContinueOnStepError',
         'delay' => 'setDelay',
         'expressions' => 'setExpressions',
+        'failureNotificationConfig' => 'setFailureNotificationConfig',
         'folder' => 'setFolder',
         'formFields' => 'setFormFields',
         'includePrivateEscalations' => 'setIncludePrivateEscalations',
@@ -272,6 +277,7 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
         'continueOnStepError' => 'getContinueOnStepError',
         'delay' => 'getDelay',
         'expressions' => 'getExpressions',
+        'failureNotificationConfig' => 'getFailureNotificationConfig',
         'folder' => 'getFolder',
         'formFields' => 'getFormFields',
         'includePrivateEscalations' => 'getIncludePrivateEscalations',
@@ -424,6 +430,7 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
         $this->setIfExists('continueOnStepError', $data ?? [], null);
         $this->setIfExists('delay', $data ?? [], null);
         $this->setIfExists('expressions', $data ?? [], null);
+        $this->setIfExists('failureNotificationConfig', $data ?? [], null);
         $this->setIfExists('folder', $data ?? [], null);
         $this->setIfExists('formFields', $data ?? [], null);
         $this->setIfExists('includePrivateEscalations', $data ?? [], null);
@@ -659,6 +666,33 @@ class WorkflowsUpdateWorkflowPayloadV2 implements ModelInterface, ArrayAccess, J
             throw new InvalidArgumentException('non-nullable expressions cannot be null');
         }
         $this->container['expressions'] = $expressions;
+
+        return $this;
+    }
+
+    /**
+     * Gets failureNotificationConfig
+     *
+     * @return \IncidentIo\Model\WorkflowFailureNotificationConfigV2|null
+     */
+    public function getFailureNotificationConfig(): ?\IncidentIo\Model\WorkflowFailureNotificationConfigV2
+    {
+        return $this->container['failureNotificationConfig'];
+    }
+
+    /**
+     * Sets failureNotificationConfig
+     *
+     * @param \IncidentIo\Model\WorkflowFailureNotificationConfigV2|null $failureNotificationConfig failureNotificationConfig
+     *
+     * @return $this
+     */
+    public function setFailureNotificationConfig(?\IncidentIo\Model\WorkflowFailureNotificationConfigV2 $failureNotificationConfig): static
+    {
+        if (is_null($failureNotificationConfig)) {
+            throw new InvalidArgumentException('non-nullable failureNotificationConfig cannot be null');
+        }
+        $this->container['failureNotificationConfig'] = $failureNotificationConfig;
 
         return $this;
     }

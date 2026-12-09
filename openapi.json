@@ -112,7 +112,8 @@
               "user_sessions_revoke",
               "users_viewer",
               "access_control_manage",
-              "audit_logs_viewer"
+              "audit_logs_viewer",
+              "incident_alerts_link"
             ],
             "example": "viewer",
             "type": "string",
@@ -394,7 +395,8 @@
                 "user_sessions_revoke",
                 "users_viewer",
                 "access_control_manage",
-                "audit_logs_viewer"
+                "audit_logs_viewer",
+                "incident_alerts_link"
               ],
               "example": "viewer",
               "type": "string"
@@ -830,7 +832,8 @@
                 "user_sessions_revoke",
                 "users_viewer",
                 "access_control_manage",
-                "audit_logs_viewer"
+                "audit_logs_viewer",
+                "incident_alerts_link"
               ],
               "example": "viewer",
               "type": "string"
@@ -110919,7 +110922,8 @@
                 "user_sessions_revoke",
                 "users_viewer",
                 "access_control_manage",
-                "audit_logs_viewer"
+                "audit_logs_viewer",
+                "incident_alerts_link"
               ],
               "example": "viewer",
               "type": "string",
@@ -152654,6 +152658,56 @@
         ],
         "type": "object"
       },
+      "WorkflowFailureNotificationConfigV2": {
+        "example": {
+          "chat_channel_ids": [
+            "C02AW36C1M5"
+          ],
+          "email_addresses": [
+            "ops@example.com"
+          ],
+          "notify_admins_and_owners": true,
+          "use_organization_defaults": false
+        },
+        "properties": {
+          "chat_channel_ids": {
+            "description": "Slack channel IDs to post to, up to 10. An empty list posts to no channel.",
+            "example": [
+              "C02AW36C1M5"
+            ],
+            "items": {
+              "example": "abc123",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "email_addresses": {
+            "description": "Email addresses to notify, up to 20",
+            "example": [
+              "ops@example.com"
+            ],
+            "items": {
+              "example": "abc123",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "notify_admins_and_owners": {
+            "description": "Whether we email every admin and owner. Defaults to true. On a private incident, we only email the admins and owners who can see it.",
+            "example": true,
+            "type": "boolean"
+          },
+          "use_organization_defaults": {
+            "description": "If true, the workflow posts to your organization's default failure notification channel and emails every admin and owner, and we ignore the other fields. If false, the other fields replace those defaults.",
+            "example": false,
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "use_organization_defaults"
+        ],
+        "type": "object"
+      },
       "WorkflowFormFieldPayloadV2": {
         "example": {
           "array": true,
@@ -154013,6 +154067,16 @@
               "root_reference": "incident.status"
             }
           ],
+          "failure_notification_config": {
+            "chat_channel_ids": [
+              "C02AW36C1M5"
+            ],
+            "email_addresses": [
+              "ops@example.com"
+            ],
+            "notify_admins_and_owners": true,
+            "use_organization_defaults": false
+          },
           "folder": "My folder 01",
           "form_fields": [
             {
@@ -154291,6 +154355,9 @@
             },
             "type": "array"
           },
+          "failure_notification_config": {
+            "$ref": "#/components/schemas/WorkflowFailureNotificationConfigV2"
+          },
           "folder": {
             "description": "Folder to display the workflow in",
             "example": "My folder 01",
@@ -154464,6 +154531,7 @@
         },
         "required": [
           "include_private_incidents",
+          "failure_notification_config",
           "id",
           "name",
           "trigger",
@@ -154634,6 +154702,16 @@
               "root_reference": "incident.status"
             }
           ],
+          "failure_notification_config": {
+            "chat_channel_ids": [
+              "C02AW36C1M5"
+            ],
+            "email_addresses": [
+              "ops@example.com"
+            ],
+            "notify_admins_and_owners": true,
+            "use_organization_defaults": false
+          },
           "folder": "My folder 01",
           "form_fields": [
             {
@@ -154870,6 +154948,9 @@
               "$ref": "#/components/schemas/ExpressionPayloadV2"
             },
             "type": "array"
+          },
+          "failure_notification_config": {
+            "$ref": "#/components/schemas/WorkflowFailureNotificationConfigV2"
           },
           "folder": {
             "description": "Folder to display the workflow in",
@@ -155226,6 +155307,16 @@
                 "root_reference": "incident.status"
               }
             ],
+            "failure_notification_config": {
+              "chat_channel_ids": [
+                "C02AW36C1M5"
+              ],
+              "email_addresses": [
+                "ops@example.com"
+              ],
+              "notify_admins_and_owners": true,
+              "use_organization_defaults": false
+            },
             "folder": "My folder 01",
             "form_fields": [
               {
@@ -155971,6 +156062,16 @@
                 "root_reference": "incident.status"
               }
             ],
+            "failure_notification_config": {
+              "chat_channel_ids": [
+                "C02AW36C1M5"
+              ],
+              "email_addresses": [
+                "ops@example.com"
+              ],
+              "notify_admins_and_owners": true,
+              "use_organization_defaults": false
+            },
             "folder": "My folder 01",
             "form_fields": [
               {
@@ -156205,6 +156306,16 @@
               "root_reference": "incident.status"
             }
           ],
+          "failure_notification_config": {
+            "chat_channel_ids": [
+              "C02AW36C1M5"
+            ],
+            "email_addresses": [
+              "ops@example.com"
+            ],
+            "notify_admins_and_owners": true,
+            "use_organization_defaults": false
+          },
           "folder": "My folder 01",
           "form_fields": [
             {
@@ -156441,6 +156552,9 @@
               "$ref": "#/components/schemas/ExpressionPayloadV2"
             },
             "type": "array"
+          },
+          "failure_notification_config": {
+            "$ref": "#/components/schemas/WorkflowFailureNotificationConfigV2"
           },
           "folder": {
             "description": "Folder to display the workflow in",
@@ -156796,6 +156910,16 @@
                 "root_reference": "incident.status"
               }
             ],
+            "failure_notification_config": {
+              "chat_channel_ids": [
+                "C02AW36C1M5"
+              ],
+              "email_addresses": [
+                "ops@example.com"
+              ],
+              "notify_admins_and_owners": true,
+              "use_organization_defaults": false
+            },
             "folder": "My folder 01",
             "form_fields": [
               {
@@ -237633,6 +237757,16 @@
                     "root_reference": "incident.status"
                   }
                 ],
+                "failure_notification_config": {
+                  "chat_channel_ids": [
+                    "C02AW36C1M5"
+                  ],
+                  "email_addresses": [
+                    "ops@example.com"
+                  ],
+                  "notify_admins_and_owners": true,
+                  "use_organization_defaults": false
+                },
                 "folder": "My folder 01",
                 "form_fields": [
                   {
@@ -237891,6 +238025,16 @@
                         "root_reference": "incident.status"
                       }
                     ],
+                    "failure_notification_config": {
+                      "chat_channel_ids": [
+                        "C02AW36C1M5"
+                      ],
+                      "email_addresses": [
+                        "ops@example.com"
+                      ],
+                      "notify_admins_and_owners": true,
+                      "use_organization_defaults": false
+                    },
                     "folder": "My folder 01",
                     "form_fields": [
                       {
@@ -238528,6 +238672,16 @@
                         "root_reference": "incident.status"
                       }
                     ],
+                    "failure_notification_config": {
+                      "chat_channel_ids": [
+                        "C02AW36C1M5"
+                      ],
+                      "email_addresses": [
+                        "ops@example.com"
+                      ],
+                      "notify_admins_and_owners": true,
+                      "use_organization_defaults": false
+                    },
                     "folder": "My folder 01",
                     "form_fields": [
                       {
@@ -238935,6 +239089,16 @@
                     "root_reference": "incident.status"
                   }
                 ],
+                "failure_notification_config": {
+                  "chat_channel_ids": [
+                    "C02AW36C1M5"
+                  ],
+                  "email_addresses": [
+                    "ops@example.com"
+                  ],
+                  "notify_admins_and_owners": true,
+                  "use_organization_defaults": false
+                },
                 "folder": "My folder 01",
                 "form_fields": [
                   {
@@ -239193,6 +239357,16 @@
                         "root_reference": "incident.status"
                       }
                     ],
+                    "failure_notification_config": {
+                      "chat_channel_ids": [
+                        "C02AW36C1M5"
+                      ],
+                      "email_addresses": [
+                        "ops@example.com"
+                      ],
+                      "notify_admins_and_owners": true,
+                      "use_organization_defaults": false
+                    },
                     "folder": "My folder 01",
                     "form_fields": [
                       {

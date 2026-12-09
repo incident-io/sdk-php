@@ -1706,6 +1706,7 @@ class IncidentIo\Model\WeekdayIntervalV2
 class IncidentIo\Model\WeekdayIntervalV3
 class IncidentIo\Model\WorkflowActorV2
 class IncidentIo\Model\WorkflowDelayV2
+class IncidentIo\Model\WorkflowFailureNotificationConfigV2
 class IncidentIo\Model\WorkflowFormFieldPayloadV2
 class IncidentIo\Model\WorkflowFormFieldV2
 class IncidentIo\Model\WorkflowRunSlimV2
@@ -1816,6 +1817,7 @@ const IncidentIo\Model\APIKeyRoleV1::NAME_ESCALATION_CREATOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_GLOBAL_ACCESS
 const IncidentIo\Model\APIKeyRoleV1::NAME_GLOSSARY_ENTRIES_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_HEARTBEATS_PING
+const IncidentIo\Model\APIKeyRoleV1::NAME_INCIDENT_ALERTS_LINK
 const IncidentIo\Model\APIKeyRoleV1::NAME_INCIDENT_CREATOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_INCIDENT_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_INCIDENT_MEMBERSHIPS_EDITOR
@@ -1885,6 +1887,7 @@ const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ESCALATION_CREATOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_GLOBAL_ACCESS
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_GLOSSARY_ENTRIES_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_HEARTBEATS_PING
+const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_INCIDENT_ALERTS_LINK
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_INCIDENT_CREATOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_INCIDENT_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_INCIDENT_MEMBERSHIPS_EDITOR
@@ -1957,6 +1960,7 @@ const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ESCALATION_CREATOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_GLOBAL_ACCESS
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_GLOSSARY_ENTRIES_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_HEARTBEATS_PING
+const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_INCIDENT_ALERTS_LINK
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_INCIDENT_CREATOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_INCIDENT_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_INCIDENT_MEMBERSHIPS_EDITOR
@@ -4566,6 +4570,7 @@ const IncidentIo\Model\IdentityV1::ROLES_ESCALATION_CREATOR
 const IncidentIo\Model\IdentityV1::ROLES_GLOBAL_ACCESS
 const IncidentIo\Model\IdentityV1::ROLES_GLOSSARY_ENTRIES_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_HEARTBEATS_PING
+const IncidentIo\Model\IdentityV1::ROLES_INCIDENT_ALERTS_LINK
 const IncidentIo\Model\IdentityV1::ROLES_INCIDENT_CREATOR
 const IncidentIo\Model\IdentityV1::ROLES_INCIDENT_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_INCIDENT_MEMBERSHIPS_EDITOR
@@ -7182,6 +7187,7 @@ const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_TUESDAY
 const IncidentIo\Model\WeekdayIntervalV3::WEEKDAY_WEDNESDAY
 const IncidentIo\Model\WorkflowActorV2::DISCRIMINATOR
 const IncidentIo\Model\WorkflowDelayV2::DISCRIMINATOR
+const IncidentIo\Model\WorkflowFailureNotificationConfigV2::DISCRIMINATOR
 const IncidentIo\Model\WorkflowFormFieldPayloadV2::DISCRIMINATOR
 const IncidentIo\Model\WorkflowFormFieldV2::DISCRIMINATOR
 const IncidentIo\Model\WorkflowRunSlimV2::DISCRIMINATOR
@@ -22381,6 +22387,10 @@ property IncidentIo\Model\WorkflowActorV2 id
 property IncidentIo\Model\WorkflowActorV2 name
 property IncidentIo\Model\WorkflowDelayV2 conditionsApplyOverDelay
 property IncidentIo\Model\WorkflowDelayV2 forSeconds
+property IncidentIo\Model\WorkflowFailureNotificationConfigV2 chatChannelIds
+property IncidentIo\Model\WorkflowFailureNotificationConfigV2 emailAddresses
+property IncidentIo\Model\WorkflowFailureNotificationConfigV2 notifyAdminsAndOwners
+property IncidentIo\Model\WorkflowFailureNotificationConfigV2 useOrganizationDefaults
 property IncidentIo\Model\WorkflowFormFieldPayloadV2 array
 property IncidentIo\Model\WorkflowFormFieldPayloadV2 description
 property IncidentIo\Model\WorkflowFormFieldPayloadV2 id
@@ -22452,6 +22462,7 @@ property IncidentIo\Model\WorkflowV2 conditionGroups
 property IncidentIo\Model\WorkflowV2 continueOnStepError
 property IncidentIo\Model\WorkflowV2 delay
 property IncidentIo\Model\WorkflowV2 expressions
+property IncidentIo\Model\WorkflowV2 failureNotificationConfig
 property IncidentIo\Model\WorkflowV2 folder
 property IncidentIo\Model\WorkflowV2 formFields
 property IncidentIo\Model\WorkflowV2 id
@@ -22475,6 +22486,7 @@ property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 conditionGroups
 property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 continueOnStepError
 property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 delay
 property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 expressions
+property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 failureNotificationConfig
 property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 folder
 property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 formFields
 property IncidentIo\Model\WorkflowsCreateWorkflowPayloadV2 includePrivateEscalations
@@ -22500,6 +22512,7 @@ property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 conditionGroups
 property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 continueOnStepError
 property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 delay
 property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 expressions
+property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 failureNotificationConfig
 property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 folder
 property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 formFields
 property IncidentIo\Model\WorkflowsUpdateWorkflowPayloadV2 includePrivateEscalations

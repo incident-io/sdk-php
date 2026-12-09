@@ -61,6 +61,7 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         'continueOnStepError' => 'bool',
         'delay' => '\IncidentIo\Model\WorkflowDelayV2',
         'expressions' => '\IncidentIo\Model\ExpressionV2[]',
+        'failureNotificationConfig' => '\IncidentIo\Model\WorkflowFailureNotificationConfigV2',
         'folder' => 'string',
         'formFields' => '\IncidentIo\Model\WorkflowFormFieldV2[]',
         'id' => 'string',
@@ -91,6 +92,7 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         'continueOnStepError' => null,
         'delay' => null,
         'expressions' => null,
+        'failureNotificationConfig' => null,
         'folder' => null,
         'formFields' => null,
         'id' => null,
@@ -121,6 +123,7 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         'continueOnStepError' => false,
         'delay' => false,
         'expressions' => false,
+        'failureNotificationConfig' => false,
         'folder' => false,
         'formFields' => false,
         'id' => false,
@@ -221,6 +224,7 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         'continueOnStepError' => 'continue_on_step_error',
         'delay' => 'delay',
         'expressions' => 'expressions',
+        'failureNotificationConfig' => 'failure_notification_config',
         'folder' => 'folder',
         'formFields' => 'form_fields',
         'id' => 'id',
@@ -251,6 +255,7 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         'continueOnStepError' => 'setContinueOnStepError',
         'delay' => 'setDelay',
         'expressions' => 'setExpressions',
+        'failureNotificationConfig' => 'setFailureNotificationConfig',
         'folder' => 'setFolder',
         'formFields' => 'setFormFields',
         'id' => 'setId',
@@ -281,6 +286,7 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         'continueOnStepError' => 'getContinueOnStepError',
         'delay' => 'getDelay',
         'expressions' => 'getExpressions',
+        'failureNotificationConfig' => 'getFailureNotificationConfig',
         'folder' => 'getFolder',
         'formFields' => 'getFormFields',
         'id' => 'getId',
@@ -435,6 +441,7 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         $this->setIfExists('continueOnStepError', $data ?? [], null);
         $this->setIfExists('delay', $data ?? [], null);
         $this->setIfExists('expressions', $data ?? [], null);
+        $this->setIfExists('failureNotificationConfig', $data ?? [], null);
         $this->setIfExists('folder', $data ?? [], null);
         $this->setIfExists('formFields', $data ?? [], null);
         $this->setIfExists('id', $data ?? [], null);
@@ -490,6 +497,9 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
         }
         if ($this->container['expressions'] === null) {
             $invalidProperties[] = "'expressions' can't be null";
+        }
+        if ($this->container['failureNotificationConfig'] === null) {
+            $invalidProperties[] = "'failureNotificationConfig' can't be null";
         }
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
@@ -670,6 +680,33 @@ class WorkflowV2 implements ModelInterface, ArrayAccess, JsonSerializable
             throw new InvalidArgumentException('non-nullable expressions cannot be null');
         }
         $this->container['expressions'] = $expressions;
+
+        return $this;
+    }
+
+    /**
+     * Gets failureNotificationConfig
+     *
+     * @return \IncidentIo\Model\WorkflowFailureNotificationConfigV2
+     */
+    public function getFailureNotificationConfig(): \IncidentIo\Model\WorkflowFailureNotificationConfigV2
+    {
+        return $this->container['failureNotificationConfig'];
+    }
+
+    /**
+     * Sets failureNotificationConfig
+     *
+     * @param \IncidentIo\Model\WorkflowFailureNotificationConfigV2 $failureNotificationConfig failureNotificationConfig
+     *
+     * @return $this
+     */
+    public function setFailureNotificationConfig(\IncidentIo\Model\WorkflowFailureNotificationConfigV2 $failureNotificationConfig): static
+    {
+        if (is_null($failureNotificationConfig)) {
+            throw new InvalidArgumentException('non-nullable failureNotificationConfig cannot be null');
+        }
+        $this->container['failureNotificationConfig'] = $failureNotificationConfig;
 
         return $this;
     }

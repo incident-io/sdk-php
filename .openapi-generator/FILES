@@ -1706,6 +1706,7 @@ src/Model/WeekdayIntervalV2.php
 src/Model/WeekdayIntervalV3.php
 src/Model/WorkflowActorV2.php
 src/Model/WorkflowDelayV2.php
+src/Model/WorkflowFailureNotificationConfigV2.php
 src/Model/WorkflowFormFieldPayloadV2.php
 src/Model/WorkflowFormFieldV2.php
 src/Model/WorkflowRunSlimV2.php
