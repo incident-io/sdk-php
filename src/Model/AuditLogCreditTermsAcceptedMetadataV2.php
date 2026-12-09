@@ -57,8 +57,7 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
      */
     protected static array $openAPITypes = [
         'acceptedByUserId' => 'string',
-        'onDemandRate' => 'string',
-        'termsVersion' => 'string'
+        'onDemandRate' => 'string'
     ];
 
     /**
@@ -68,8 +67,7 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
      */
     protected static array $openAPIFormats = [
         'acceptedByUserId' => null,
-        'onDemandRate' => null,
-        'termsVersion' => null
+        'onDemandRate' => null
     ];
 
     /**
@@ -79,8 +77,7 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
      */
     protected static array $openAPINullables = [
         'acceptedByUserId' => false,
-        'onDemandRate' => false,
-        'termsVersion' => false
+        'onDemandRate' => false
     ];
 
     /**
@@ -160,8 +157,7 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
      */
     protected static array $attributeMap = [
         'acceptedByUserId' => 'accepted_by_user_id',
-        'onDemandRate' => 'on_demand_rate',
-        'termsVersion' => 'terms_version'
+        'onDemandRate' => 'on_demand_rate'
     ];
 
     /**
@@ -171,8 +167,7 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
      */
     protected static array $setters = [
         'acceptedByUserId' => 'setAcceptedByUserId',
-        'onDemandRate' => 'setOnDemandRate',
-        'termsVersion' => 'setTermsVersion'
+        'onDemandRate' => 'setOnDemandRate'
     ];
 
     /**
@@ -182,8 +177,7 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
      */
     protected static array $getters = [
         'acceptedByUserId' => 'getAcceptedByUserId',
-        'onDemandRate' => 'getOnDemandRate',
-        'termsVersion' => 'getTermsVersion'
+        'onDemandRate' => 'getOnDemandRate'
     ];
 
     /**
@@ -235,7 +229,6 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
     {
         $this->setIfExists('acceptedByUserId', $data ?? [], null);
         $this->setIfExists('onDemandRate', $data ?? [], null);
-        $this->setIfExists('termsVersion', $data ?? [], null);
     }
 
     /**
@@ -268,9 +261,6 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
         }
         if ($this->container['onDemandRate'] === null) {
             $invalidProperties[] = "'onDemandRate' can't be null";
-        }
-        if ($this->container['termsVersion'] === null) {
-            $invalidProperties[] = "'termsVersion' can't be null";
         }
         return $invalidProperties;
     }
@@ -334,33 +324,6 @@ class AuditLogCreditTermsAcceptedMetadataV2 implements ModelInterface, ArrayAcce
             throw new InvalidArgumentException('non-nullable onDemandRate cannot be null');
         }
         $this->container['onDemandRate'] = $onDemandRate;
-
-        return $this;
-    }
-
-    /**
-     * Gets termsVersion
-     *
-     * @return string
-     */
-    public function getTermsVersion(): string
-    {
-        return $this->container['termsVersion'];
-    }
-
-    /**
-     * Sets termsVersion
-     *
-     * @param string $termsVersion The version of the online terms that was accepted
-     *
-     * @return $this
-     */
-    public function setTermsVersion(string $termsVersion): static
-    {
-        if (is_null($termsVersion)) {
-            throw new InvalidArgumentException('non-nullable termsVersion cannot be null');
-        }
-        $this->container['termsVersion'] = $termsVersion;
 
         return $this;
     }

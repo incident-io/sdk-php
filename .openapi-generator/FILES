@@ -361,6 +361,7 @@ src/Model/AuditLogReliabilityReviewSpendLimitUpdatedMetadataV2.php
 src/Model/AuditLogSCIMGroupSeatMappingChangedMetadataV2.php
 src/Model/AuditLogScheduleOverrideMetadataV2.php
 src/Model/AuditLogStatusPageApprovalRuleUpdatedMetadataV2.php
+src/Model/AuditLogStatusPageApprovalRuleUpdatedMetadataV2V2.php
 src/Model/AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2.php
 src/Model/AuditLogTargetV2.php
 src/Model/AuditLogTelemetryDataSourceAccessInheritanceChangedMetadataV2.php
@@ -789,6 +790,7 @@ src/Model/AuditLogsSeverityDeletedV2.php
 src/Model/AuditLogsSeverityUpdatedV1.php
 src/Model/AuditLogsSeverityUpdatedV2.php
 src/Model/AuditLogsStatusPageApprovalRuleUpdatedV1.php
+src/Model/AuditLogsStatusPageApprovalRuleUpdatedV2.php
 src/Model/AuditLogsStatusPageCreatedV1.php
 src/Model/AuditLogsStatusPageCreatedV2.php
 src/Model/AuditLogsStatusPageDeletedV1.php
