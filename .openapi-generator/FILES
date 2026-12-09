@@ -334,6 +334,7 @@ src/Model/AuditLogIntegrationUpdatedMetadataV2.php
 src/Model/AuditLogInvestigationConfigUpdatedMetadataV2.php
 src/Model/AuditLogInvestigationTriggerMetadataV2.php
 src/Model/AuditLogMicrosoftEntraTenantLinkedMetadataV2.php
+src/Model/AuditLogMicrosoftEntraTenantUnlinkedMetadataV2.php
 src/Model/AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2.php
 src/Model/AuditLogMobileKeyArchivedMetadataV2.php
 src/Model/AuditLogMobileKeyCreatedMetadataV2.php
@@ -618,6 +619,7 @@ src/Model/AuditLogsMaintenanceWindowUpdatedV1.php
 src/Model/AuditLogsMaintenanceWindowUpdatedV2.php
 src/Model/AuditLogsMicrosoftEntraTenantLinkedV1.php
 src/Model/AuditLogsMicrosoftEntraTenantLinkedV2.php
+src/Model/AuditLogsMicrosoftEntraTenantUnlinkedV1.php
 src/Model/AuditLogsMobileIntuneEnabledSettingUpdatedV1.php
 src/Model/AuditLogsMobileIntuneEnabledSettingUpdatedV2.php
 src/Model/AuditLogsMobileKeyArchivedV1.php
