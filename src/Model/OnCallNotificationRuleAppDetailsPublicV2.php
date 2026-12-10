@@ -292,7 +292,7 @@ class OnCallNotificationRuleAppDetailsPublicV2 implements ModelInterface, ArrayA
     /**
      * Sets pushNotificationCriticality
      *
-     * @param string $pushNotificationCriticality Controls the interruption level of push notifications. 'critical' bypasses Do Not Disturb, 'active' respects it.
+     * @param string $pushNotificationCriticality Push notification criticality: whether push notifications bypass Do Not Disturb. 'critical' bypasses it, 'active' respects it.
      *
      * @return $this
      */

@@ -129134,7 +129134,7 @@
         },
         "properties": {
           "push_notification_criticality": {
-            "description": "Controls the interruption level of push notifications. 'critical' bypasses Do Not Disturb, 'active' respects it.",
+            "description": "Push notification criticality: whether push notifications bypass Do Not Disturb. 'critical' bypasses it, 'active' respects it.",
             "enum": [
               "critical",
               "active"
