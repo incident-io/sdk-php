@@ -339,6 +339,7 @@ class IncidentIo\Model\AuditLogMicrosoftEntraTenantUnlinkedMetadataV2
 class IncidentIo\Model\AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2
 class IncidentIo\Model\AuditLogMobileKeyArchivedMetadataV2
 class IncidentIo\Model\AuditLogMobileKeyCreatedMetadataV2
+class IncidentIo\Model\AuditLogMobileSessionLifetimeSettingUpdatedMetadataV2
 class IncidentIo\Model\AuditLogOnCallNotificationMethodMetadataV2
 class IncidentIo\Model\AuditLogOnCallNotificationPauseMetadataV2
 class IncidentIo\Model\AuditLogOnCallUpsellRequestedMetadataV2
@@ -380,6 +381,7 @@ class IncidentIo\Model\AuditLogTwilioConnectionMetadataV2
 class IncidentIo\Model\AuditLogUserLoggedInMetadataV2
 class IncidentIo\Model\AuditLogUserRoleMembershipChangedMetadataV2
 class IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2
+class IncidentIo\Model\AuditLogWorkflowTestedMetadataV2
 class IncidentIo\Model\AuditLogsAPIKeyCreatedV1
 class IncidentIo\Model\AuditLogsAPIKeyCreatedV2
 class IncidentIo\Model\AuditLogsAPIKeyCreatedV3
@@ -627,6 +629,7 @@ class IncidentIo\Model\AuditLogsMobileIntuneEnabledSettingUpdatedV1
 class IncidentIo\Model\AuditLogsMobileIntuneEnabledSettingUpdatedV2
 class IncidentIo\Model\AuditLogsMobileKeyArchivedV1
 class IncidentIo\Model\AuditLogsMobileKeyCreatedV1
+class IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1
 class IncidentIo\Model\AuditLogsNudgeCreatedV1
 class IncidentIo\Model\AuditLogsNudgeCreatedV2
 class IncidentIo\Model\AuditLogsNudgeDeletedV1
@@ -879,6 +882,7 @@ class IncidentIo\Model\AuditLogsWorkflowCreatedV1
 class IncidentIo\Model\AuditLogsWorkflowCreatedV2
 class IncidentIo\Model\AuditLogsWorkflowDeletedV1
 class IncidentIo\Model\AuditLogsWorkflowDeletedV2
+class IncidentIo\Model\AuditLogsWorkflowTestedV1
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV1
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV2
 class IncidentIo\Model\CallRouteAllowedCallerV2
@@ -2651,6 +2655,7 @@ const IncidentIo\Model\AuditLogMicrosoftEntraTenantUnlinkedMetadataV2::DISCRIMIN
 const IncidentIo\Model\AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogMobileKeyArchivedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogMobileKeyCreatedMetadataV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogMobileSessionLifetimeSettingUpdatedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogOnCallNotificationMethodMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogOnCallNotificationPauseMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogOnCallUpsellRequestedMetadataV2::DISCRIMINATOR
@@ -2800,6 +2805,7 @@ const IncidentIo\Model\AuditLogTwilioConnectionMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogUserLoggedInMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogUserRoleMembershipChangedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogWorkflowTestedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAPIKeyCreatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAPIKeyCreatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAPIKeyCreatedV3::DISCRIMINATOR
@@ -3047,6 +3053,7 @@ const IncidentIo\Model\AuditLogsMobileIntuneEnabledSettingUpdatedV1::DISCRIMINAT
 const IncidentIo\Model\AuditLogsMobileIntuneEnabledSettingUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsMobileKeyArchivedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsMobileKeyCreatedV1::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsNudgeCreatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsNudgeCreatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsNudgeDeletedV1::DISCRIMINATOR
@@ -3299,6 +3306,7 @@ const IncidentIo\Model\AuditLogsWorkflowCreatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowCreatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowDeletedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowDeletedV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsWorkflowTestedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\CallRouteAllowedCallerV2::DISCRIMINATOR
@@ -16270,6 +16278,7 @@ property IncidentIo\Model\AuditLogMobileKeyCreatedMetadataV2 deviceModelName
 property IncidentIo\Model\AuditLogMobileKeyCreatedMetadataV2 deviceName
 property IncidentIo\Model\AuditLogMobileKeyCreatedMetadataV2 platform
 property IncidentIo\Model\AuditLogMobileKeyCreatedMetadataV2 signInMethod
+property IncidentIo\Model\AuditLogMobileSessionLifetimeSettingUpdatedMetadataV2 lifetimeDays
 property IncidentIo\Model\AuditLogOnCallNotificationMethodMetadataV2 targetUser
 property IncidentIo\Model\AuditLogOnCallNotificationPauseMetadataV2 beforeEndsAt
 property IncidentIo\Model\AuditLogOnCallNotificationPauseMetadataV2 beforeReason
@@ -16422,6 +16431,10 @@ property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 afterBas
 property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 afterCustomRoleSlugs
 property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 beforeBaseRoleSlug
 property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 beforeCustomRoleSlugs
+property IncidentIo\Model\AuditLogWorkflowTestedMetadataV2 escalationCount
+property IncidentIo\Model\AuditLogWorkflowTestedMetadataV2 escalationIds
+property IncidentIo\Model\AuditLogWorkflowTestedMetadataV2 incidentCount
+property IncidentIo\Model\AuditLogWorkflowTestedMetadataV2 incidentIds
 property IncidentIo\Model\AuditLogsAPIKeyCreatedV1 action
 property IncidentIo\Model\AuditLogsAPIKeyCreatedV1 actor
 property IncidentIo\Model\AuditLogsAPIKeyCreatedV1 context
@@ -17962,6 +17975,13 @@ property IncidentIo\Model\AuditLogsMobileKeyCreatedV1 metadata
 property IncidentIo\Model\AuditLogsMobileKeyCreatedV1 occurredAt
 property IncidentIo\Model\AuditLogsMobileKeyCreatedV1 targets
 property IncidentIo\Model\AuditLogsMobileKeyCreatedV1 version
+property IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1 action
+property IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1 actor
+property IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1 context
+property IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1 metadata
+property IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1 occurredAt
+property IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1 targets
+property IncidentIo\Model\AuditLogsMobileSessionLifetimeSettingUpdatedV1 version
 property IncidentIo\Model\AuditLogsNudgeCreatedV1 action
 property IncidentIo\Model\AuditLogsNudgeCreatedV1 actor
 property IncidentIo\Model\AuditLogsNudgeCreatedV1 context
@@ -19567,6 +19587,13 @@ property IncidentIo\Model\AuditLogsWorkflowDeletedV2 context
 property IncidentIo\Model\AuditLogsWorkflowDeletedV2 occurredAt
 property IncidentIo\Model\AuditLogsWorkflowDeletedV2 targets
 property IncidentIo\Model\AuditLogsWorkflowDeletedV2 version
+property IncidentIo\Model\AuditLogsWorkflowTestedV1 action
+property IncidentIo\Model\AuditLogsWorkflowTestedV1 actor
+property IncidentIo\Model\AuditLogsWorkflowTestedV1 context
+property IncidentIo\Model\AuditLogsWorkflowTestedV1 metadata
+property IncidentIo\Model\AuditLogsWorkflowTestedV1 occurredAt
+property IncidentIo\Model\AuditLogsWorkflowTestedV1 targets
+property IncidentIo\Model\AuditLogsWorkflowTestedV1 version
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV1 action
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV1 actor
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV1 context

@@ -339,6 +339,7 @@ src/Model/AuditLogMicrosoftEntraTenantUnlinkedMetadataV2.php
 src/Model/AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2.php
 src/Model/AuditLogMobileKeyArchivedMetadataV2.php
 src/Model/AuditLogMobileKeyCreatedMetadataV2.php
+src/Model/AuditLogMobileSessionLifetimeSettingUpdatedMetadataV2.php
 src/Model/AuditLogOnCallNotificationMethodMetadataV2.php
 src/Model/AuditLogOnCallNotificationPauseMetadataV2.php
 src/Model/AuditLogOnCallUpsellRequestedMetadataV2.php
@@ -380,6 +381,7 @@ src/Model/AuditLogTwilioConnectionMetadataV2.php
 src/Model/AuditLogUserLoggedInMetadataV2.php
 src/Model/AuditLogUserRoleMembershipChangedMetadataV2.php
 src/Model/AuditLogUserSCIMGroupMappingChangedMetadataV2.php
+src/Model/AuditLogWorkflowTestedMetadataV2.php
 src/Model/AuditLogsAPIKeyCreatedV1.php
 src/Model/AuditLogsAPIKeyCreatedV2.php
 src/Model/AuditLogsAPIKeyCreatedV3.php
@@ -627,6 +629,7 @@ src/Model/AuditLogsMobileIntuneEnabledSettingUpdatedV1.php
 src/Model/AuditLogsMobileIntuneEnabledSettingUpdatedV2.php
 src/Model/AuditLogsMobileKeyArchivedV1.php
 src/Model/AuditLogsMobileKeyCreatedV1.php
+src/Model/AuditLogsMobileSessionLifetimeSettingUpdatedV1.php
 src/Model/AuditLogsNudgeCreatedV1.php
 src/Model/AuditLogsNudgeCreatedV2.php
 src/Model/AuditLogsNudgeDeletedV1.php
@@ -879,6 +882,7 @@ src/Model/AuditLogsWorkflowCreatedV1.php
 src/Model/AuditLogsWorkflowCreatedV2.php
 src/Model/AuditLogsWorkflowDeletedV1.php
 src/Model/AuditLogsWorkflowDeletedV2.php
+src/Model/AuditLogsWorkflowTestedV1.php
 src/Model/AuditLogsWorkflowUpdatedV1.php
 src/Model/AuditLogsWorkflowUpdatedV2.php
 src/Model/CallRouteAllowedCallerV2.php
