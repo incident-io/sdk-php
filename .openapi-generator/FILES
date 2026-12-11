@@ -381,6 +381,7 @@ src/Model/AuditLogTwilioConnectionMetadataV2.php
 src/Model/AuditLogUserLoggedInMetadataV2.php
 src/Model/AuditLogUserRoleMembershipChangedMetadataV2.php
 src/Model/AuditLogUserSCIMGroupMappingChangedMetadataV2.php
+src/Model/AuditLogWorkflowChangedMetadataV2.php
 src/Model/AuditLogWorkflowTestedMetadataV2.php
 src/Model/AuditLogsAPIKeyCreatedV1.php
 src/Model/AuditLogsAPIKeyCreatedV2.php
@@ -880,11 +881,13 @@ src/Model/AuditLogsUserUpdatedV1.php
 src/Model/AuditLogsUserUpdatedV2.php
 src/Model/AuditLogsWorkflowCreatedV1.php
 src/Model/AuditLogsWorkflowCreatedV2.php
+src/Model/AuditLogsWorkflowCreatedV3.php
 src/Model/AuditLogsWorkflowDeletedV1.php
 src/Model/AuditLogsWorkflowDeletedV2.php
 src/Model/AuditLogsWorkflowTestedV1.php
 src/Model/AuditLogsWorkflowUpdatedV1.php
 src/Model/AuditLogsWorkflowUpdatedV2.php
+src/Model/AuditLogsWorkflowUpdatedV3.php
 src/Model/CallRouteAllowedCallerV2.php
 src/Model/CallRouteOptionV2.php
 src/Model/CallRouteOptionV3.php

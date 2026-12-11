@@ -381,6 +381,7 @@ class IncidentIo\Model\AuditLogTwilioConnectionMetadataV2
 class IncidentIo\Model\AuditLogUserLoggedInMetadataV2
 class IncidentIo\Model\AuditLogUserRoleMembershipChangedMetadataV2
 class IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2
+class IncidentIo\Model\AuditLogWorkflowChangedMetadataV2
 class IncidentIo\Model\AuditLogWorkflowTestedMetadataV2
 class IncidentIo\Model\AuditLogsAPIKeyCreatedV1
 class IncidentIo\Model\AuditLogsAPIKeyCreatedV2
@@ -880,11 +881,13 @@ class IncidentIo\Model\AuditLogsUserUpdatedV1
 class IncidentIo\Model\AuditLogsUserUpdatedV2
 class IncidentIo\Model\AuditLogsWorkflowCreatedV1
 class IncidentIo\Model\AuditLogsWorkflowCreatedV2
+class IncidentIo\Model\AuditLogsWorkflowCreatedV3
 class IncidentIo\Model\AuditLogsWorkflowDeletedV1
 class IncidentIo\Model\AuditLogsWorkflowDeletedV2
 class IncidentIo\Model\AuditLogsWorkflowTestedV1
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV1
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV2
+class IncidentIo\Model\AuditLogsWorkflowUpdatedV3
 class IncidentIo\Model\CallRouteAllowedCallerV2
 class IncidentIo\Model\CallRouteOptionV2
 class IncidentIo\Model\CallRouteOptionV3
@@ -2805,6 +2808,7 @@ const IncidentIo\Model\AuditLogTwilioConnectionMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogUserLoggedInMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogUserRoleMembershipChangedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogWorkflowChangedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogWorkflowTestedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAPIKeyCreatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAPIKeyCreatedV2::DISCRIMINATOR
@@ -3304,11 +3308,13 @@ const IncidentIo\Model\AuditLogsUserUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsUserUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowCreatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowCreatedV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsWorkflowCreatedV3::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowDeletedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowDeletedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowTestedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowUpdatedV2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsWorkflowUpdatedV3::DISCRIMINATOR
 const IncidentIo\Model\CallRouteAllowedCallerV2::DISCRIMINATOR
 const IncidentIo\Model\CallRouteOptionV2::DIGIT__1
 const IncidentIo\Model\CallRouteOptionV2::DIGIT__2
@@ -16431,6 +16437,7 @@ property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 afterBas
 property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 afterCustomRoleSlugs
 property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 beforeBaseRoleSlug
 property IncidentIo\Model\AuditLogUserSCIMGroupMappingChangedMetadataV2 beforeCustomRoleSlugs
+property IncidentIo\Model\AuditLogWorkflowChangedMetadataV2 changed
 property IncidentIo\Model\AuditLogWorkflowTestedMetadataV2 escalationCount
 property IncidentIo\Model\AuditLogWorkflowTestedMetadataV2 escalationIds
 property IncidentIo\Model\AuditLogWorkflowTestedMetadataV2 incidentCount
@@ -19575,6 +19582,13 @@ property IncidentIo\Model\AuditLogsWorkflowCreatedV2 context
 property IncidentIo\Model\AuditLogsWorkflowCreatedV2 occurredAt
 property IncidentIo\Model\AuditLogsWorkflowCreatedV2 targets
 property IncidentIo\Model\AuditLogsWorkflowCreatedV2 version
+property IncidentIo\Model\AuditLogsWorkflowCreatedV3 action
+property IncidentIo\Model\AuditLogsWorkflowCreatedV3 actor
+property IncidentIo\Model\AuditLogsWorkflowCreatedV3 context
+property IncidentIo\Model\AuditLogsWorkflowCreatedV3 metadata
+property IncidentIo\Model\AuditLogsWorkflowCreatedV3 occurredAt
+property IncidentIo\Model\AuditLogsWorkflowCreatedV3 targets
+property IncidentIo\Model\AuditLogsWorkflowCreatedV3 version
 property IncidentIo\Model\AuditLogsWorkflowDeletedV1 action
 property IncidentIo\Model\AuditLogsWorkflowDeletedV1 actor
 property IncidentIo\Model\AuditLogsWorkflowDeletedV1 context
@@ -19606,6 +19620,13 @@ property IncidentIo\Model\AuditLogsWorkflowUpdatedV2 context
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV2 occurredAt
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV2 targets
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV2 version
+property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 action
+property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 actor
+property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 context
+property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 metadata
+property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 occurredAt
+property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 targets
+property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 version
 property IncidentIo\Model\CallRouteAllowedCallerV2 id
 property IncidentIo\Model\CallRouteAllowedCallerV2 name
 property IncidentIo\Model\CallRouteAllowedCallerV2 phoneNumber

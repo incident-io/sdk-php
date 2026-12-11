@@ -35333,6 +35333,19 @@
         },
         "type": "object"
       },
+      "AuditLogWorkflowChangedMetadataV2": {
+        "example": {
+          "changed": "agent_access"
+        },
+        "properties": {
+          "changed": {
+            "description": "Settings the save changed that other entries name without the workflow, comma separated (agent_access). Absent when it changed none of them. The access_grant entries in the same save say what the agent access change was",
+            "example": "agent_access",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
       "AuditLogWorkflowTestedMetadataV2": {
         "example": {
           "escalation_count": "1",
@@ -74885,6 +74898,88 @@
         ],
         "type": "object"
       },
+      "AuditLogsWorkflowCreatedV3": {
+        "example": {
+          "action": "workflow.created",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "changed": "agent_access"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Nudge to write a postmortem",
+              "type": "workflow"
+            }
+          ],
+          "version": 3
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "workflow.created",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogWorkflowChangedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Nudge to write a postmortem",
+                "type": "workflow"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 3,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
+        ],
+        "type": "object"
+      },
       "AuditLogsWorkflowDeletedV1": {
         "example": {
           "action": "workflow.deleted",
@@ -75267,6 +75362,88 @@
           "actor",
           "targets",
           "context"
+        ],
+        "type": "object"
+      },
+      "AuditLogsWorkflowUpdatedV3": {
+        "example": {
+          "action": "workflow.updated",
+          "actor": {
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "metadata": {
+              "user_base_role_slug": "admin",
+              "user_custom_role_slugs": "engineering,security"
+            },
+            "name": "John Doe",
+            "type": "user"
+          },
+          "context": {
+            "location": "1.2.3.4",
+            "user_agent": "Chrome/91.0.4472.114"
+          },
+          "metadata": {
+            "changed": "agent_access"
+          },
+          "occurred_at": "2021-08-17T13:28:57.801578Z",
+          "targets": [
+            {
+              "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+              "name": "Nudge to write a postmortem",
+              "type": "workflow"
+            }
+          ],
+          "version": 3
+        },
+        "properties": {
+          "action": {
+            "description": "The type of log entry that this is",
+            "example": "workflow.updated",
+            "type": "string"
+          },
+          "actor": {
+            "$ref": "#/components/schemas/AuditLogActorV2"
+          },
+          "context": {
+            "$ref": "#/components/schemas/AuditLogEntryContextV2"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/AuditLogWorkflowChangedMetadataV2"
+          },
+          "occurred_at": {
+            "description": "When the entry occurred",
+            "example": "2021-08-17T13:28:57.801578Z",
+            "format": "date-time",
+            "type": "string"
+          },
+          "targets": {
+            "description": "The custom field that was created",
+            "example": [
+              {
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "name": "Nudge to write a postmortem",
+                "type": "workflow"
+              }
+            ],
+            "items": {
+              "$ref": "#/components/schemas/AuditLogTargetV2"
+            },
+            "type": "array"
+          },
+          "version": {
+            "description": "Which version the event is",
+            "example": 3,
+            "format": "int64",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "occurred_at",
+          "version",
+          "actor",
+          "targets",
+          "context",
+          "metadata"
         ],
         "type": "object"
       },
@@ -293236,6 +293413,55 @@
         ]
       }
     },
+    "/x-audit-logs/workflow.created.3": {
+      "get": {
+        "description": "This entry is created whenever a workflow is created",
+        "operationId": "WorkflowCreatedV3",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "workflow.created",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "changed": "agent_access"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Nudge to write a postmortem",
+                      "type": "workflow"
+                    }
+                  ],
+                  "version": 3
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsWorkflowCreatedV3"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
     "/x-audit-logs/workflow.deleted.1": {
       "get": {
         "description": "This entry is created whenever a workflow is deleted",
@@ -293461,6 +293687,55 @@
                 },
                 "schema": {
                   "$ref": "#/components/schemas/AuditLogsWorkflowUpdatedV2"
+                }
+              }
+            },
+            "description": "OK response."
+          }
+        },
+        "tags": [
+          "Audit logs"
+        ]
+      }
+    },
+    "/x-audit-logs/workflow.updated.3": {
+      "get": {
+        "description": "This entry is created whenever a workflow is updated",
+        "operationId": "WorkflowUpdatedV3",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "action": "workflow.updated",
+                  "actor": {
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "metadata": {
+                      "user_base_role_slug": "admin",
+                      "user_custom_role_slugs": "engineering,security"
+                    },
+                    "name": "John Doe",
+                    "type": "user"
+                  },
+                  "context": {
+                    "location": "1.2.3.4",
+                    "user_agent": "Chrome/91.0.4472.114"
+                  },
+                  "metadata": {
+                    "changed": "agent_access"
+                  },
+                  "occurred_at": "2021-08-17T13:28:57.801578Z",
+                  "targets": [
+                    {
+                      "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                      "name": "Nudge to write a postmortem",
+                      "type": "workflow"
+                    }
+                  ],
+                  "version": 3
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/AuditLogsWorkflowUpdatedV3"
                 }
               }
             },
