@@ -114,7 +114,9 @@
               "access_control_manage",
               "audit_logs_viewer",
               "incident_alerts_link",
-              "post_incident_tasks_editor"
+              "post_incident_tasks_editor",
+              "read_connector_tools_use",
+              "connector_tools_use"
             ],
             "example": "viewer",
             "type": "string",
@@ -398,7 +400,9 @@
                 "access_control_manage",
                 "audit_logs_viewer",
                 "incident_alerts_link",
-                "post_incident_tasks_editor"
+                "post_incident_tasks_editor",
+                "read_connector_tools_use",
+                "connector_tools_use"
               ],
               "example": "viewer",
               "type": "string"
@@ -836,7 +840,9 @@
                 "access_control_manage",
                 "audit_logs_viewer",
                 "incident_alerts_link",
-                "post_incident_tasks_editor"
+                "post_incident_tasks_editor",
+                "read_connector_tools_use",
+                "connector_tools_use"
               ],
               "example": "viewer",
               "type": "string"
@@ -111576,7 +111582,9 @@
                 "access_control_manage",
                 "audit_logs_viewer",
                 "incident_alerts_link",
-                "post_incident_tasks_editor"
+                "post_incident_tasks_editor",
+                "read_connector_tools_use",
+                "connector_tools_use"
               ],
               "example": "viewer",
               "type": "string",

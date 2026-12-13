@@ -290,6 +290,8 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
     public const ROLE_NAMES_AUDIT_LOGS_VIEWER = 'audit_logs_viewer';
     public const ROLE_NAMES_INCIDENT_ALERTS_LINK = 'incident_alerts_link';
     public const ROLE_NAMES_POST_INCIDENT_TASKS_EDITOR = 'post_incident_tasks_editor';
+    public const ROLE_NAMES_READ_CONNECTOR_TOOLS_USE = 'read_connector_tools_use';
+    public const ROLE_NAMES_CONNECTOR_TOOLS_USE = 'connector_tools_use';
     public const TEAM_ROLE_NAMES_CATALOG_EDITOR = 'catalog_editor';
     public const TEAM_ROLE_NAMES_SCHEDULES_EDITOR = 'schedules_editor';
     public const TEAM_ROLE_NAMES_SCHEDULES_READER = 'schedules_reader';
@@ -367,6 +369,8 @@ class APIKeysCreatePayloadV1 implements ModelInterface, ArrayAccess, JsonSeriali
             self::ROLE_NAMES_AUDIT_LOGS_VIEWER,
             self::ROLE_NAMES_INCIDENT_ALERTS_LINK,
             self::ROLE_NAMES_POST_INCIDENT_TASKS_EDITOR,
+            self::ROLE_NAMES_READ_CONNECTOR_TOOLS_USE,
+            self::ROLE_NAMES_CONNECTOR_TOOLS_USE,
         ];
     }
 
