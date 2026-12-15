@@ -235863,10 +235863,10 @@
         "x-docs-group-name": "Telemetry V2",
         "x-docs-resource-type": "TelemetryDataSourceV2",
         "x-mint": {
-          "content": "🔑 Requires the `telemetry_data_source.update` scope."
+          "content": "🔑 Requires the `integrations.configure` scope."
         },
         "x-rbac-scopes": [
-          "telemetry_data_source.update"
+          "integrations.configure"
         ]
       }
     },
