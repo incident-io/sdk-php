@@ -311,7 +311,7 @@ class AuditLogTelemetryDataSourceQueriedMetadataV2V2 implements ModelInterface, 
     /**
      * Sets accessMode
      *
-     * @param string $accessMode The data source's access mode at query time (default, restricted)
+     * @param string $accessMode Deprecated: always default. Access grants decide who can query a data source.
      *
      * @return $this
      */

@@ -76,6 +76,9 @@ class CatalogV3Api
         'catalogV3BulkUpdateEntries' => [
             'application/json',
         ],
+        'catalogV3BulkUpsertEntries' => [
+            'application/json',
+        ],
         'catalogV3CreateEntry' => [
             'application/json',
         ],
@@ -813,6 +816,360 @@ class CatalogV3Api
                 }
             } else {
                 $httpBody = $catalogBulkUpdateEntriesPayloadV3;
+            }
+        } elseif (count($formParams) > 0) {
+            if ($multipart) {
+                $multipartContents = [];
+                foreach ($formParams as $formParamName => $formParamValue) {
+                    $formParamValueItems = is_array($formParamValue) ? $formParamValue : [$formParamValue];
+                    foreach ($formParamValueItems as $formParamValueItem) {
+                        $multipartContents[] = [
+                            'name' => $formParamName,
+                            'contents' => $formParamValueItem
+                        ];
+                    }
+                }
+                // for HTTP post (form)
+                $httpBody = new \GuzzleHttp\Psr7\MultipartStream($multipartContents);
+
+            } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the form parameters
+                try {
+                    $httpBody = json_encode($formParams, JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                // for HTTP post (form)
+                $httpBody = ObjectSerializer::buildQuery($formParams);
+            }
+        }
+
+        // this endpoint requires Bearer authentication (access token)
+        if (!empty($this->config->getAccessToken())) {
+            $headers['Authorization'] = 'Bearer ' . $this->config->getAccessToken();
+        }
+
+        $defaultHeaders = [];
+        if ($this->config->getUserAgent()) {
+            $defaultHeaders['User-Agent'] = $this->config->getUserAgent();
+        }
+
+        $headers = array_merge(
+            $defaultHeaders,
+            $headerParams,
+            $headers
+        );
+
+        $operationHost = $this->config->getHost();
+        $query = ObjectSerializer::buildQuery($queryParams);
+        return new Request(
+            'POST',
+            $operationHost . $resourcePath . ($query ? "?{$query}" : ''),
+            $headers,
+            $httpBody
+        );
+    }
+
+    /**
+     * Operation catalogV3BulkUpsertEntries
+     *
+     * BulkUpsertEntries Catalog V3
+     *
+     * @param  \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3 catalogBulkUpsertEntriesPayloadV3 (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['catalogV3BulkUpsertEntries'] to see the possible values for this operation
+     *
+     * @throws ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws InvalidArgumentException
+     * @return \IncidentIo\Model\ErrorResponse|null
+     */
+    public function catalogV3BulkUpsertEntries(
+        \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3,
+        string $contentType = self::contentTypes['catalogV3BulkUpsertEntries'][0]
+    ): ?\IncidentIo\Model\ErrorResponse
+    {
+        list($response) = $this->catalogV3BulkUpsertEntriesWithHttpInfo($catalogBulkUpsertEntriesPayloadV3, $contentType);
+        return $response;
+    }
+
+    /**
+     * Operation catalogV3BulkUpsertEntriesWithHttpInfo
+     *
+     * BulkUpsertEntries Catalog V3
+     *
+     * @param  \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3 (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['catalogV3BulkUpsertEntries'] to see the possible values for this operation
+     *
+     * @throws ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws InvalidArgumentException
+     * @return array{0: null, 1: int, 2: array<string, string[]>} [response data, HTTP status code, HTTP response headers]
+     */
+    public function catalogV3BulkUpsertEntriesWithHttpInfo(
+        \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3,
+        string $contentType = self::contentTypes['catalogV3BulkUpsertEntries'][0]
+    ): array
+    {
+        $request = $this->catalogV3BulkUpsertEntriesRequest($catalogBulkUpsertEntriesPayloadV3, $contentType);
+
+        try {
+            $options = $this->createHttpClientOption();
+            try {
+                $response = $this->client->send($request, $options);
+            } catch (RequestException $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    $e->getResponse() ? $e->getResponse()->getHeaders() : null,
+                    $e->getResponse() ? (string) $e->getResponse()->getBody() : null
+                );
+            } catch (ConnectException $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    null,
+                    null
+                );
+            }
+
+            $statusCode = $response->getStatusCode();
+
+
+            return [null, $statusCode, $response->getHeaders()];
+        } catch (ApiException $e) {
+            switch ($e->getCode()) {
+                case 400:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 403:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 404:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 405:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 406:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 408:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 409:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 412:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 413:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 422:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 429:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 500:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\IncidentIo\Model\ErrorResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+            }
+        
+            throw $e;
+        }
+    }
+
+    /**
+     * Operation catalogV3BulkUpsertEntriesAsync
+     *
+     * BulkUpsertEntries Catalog V3
+     *
+     * @param  \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3 (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['catalogV3BulkUpsertEntries'] to see the possible values for this operation
+     *
+     * @throws InvalidArgumentException
+     * @return PromiseInterface
+     */
+    public function catalogV3BulkUpsertEntriesAsync(
+        \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3,
+        string $contentType = self::contentTypes['catalogV3BulkUpsertEntries'][0]
+    ): PromiseInterface
+    {
+        return $this->catalogV3BulkUpsertEntriesAsyncWithHttpInfo($catalogBulkUpsertEntriesPayloadV3, $contentType)
+            ->then(
+                function ($response) {
+                    return $response[0];
+                }
+            );
+    }
+
+    /**
+     * Operation catalogV3BulkUpsertEntriesAsyncWithHttpInfo
+     *
+     * BulkUpsertEntries Catalog V3
+     *
+     * @param  \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3 (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['catalogV3BulkUpsertEntries'] to see the possible values for this operation
+     *
+     * @throws InvalidArgumentException
+     * @return PromiseInterface
+     */
+    public function catalogV3BulkUpsertEntriesAsyncWithHttpInfo(
+        \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3,
+        string $contentType = self::contentTypes['catalogV3BulkUpsertEntries'][0]
+    ): PromiseInterface
+    {
+        $returnType = '';
+        $request = $this->catalogV3BulkUpsertEntriesRequest($catalogBulkUpsertEntriesPayloadV3, $contentType);
+
+        return $this->client
+            ->sendAsync($request, $this->createHttpClientOption())
+            ->then(
+                function ($response) use ($returnType) {
+                    return [null, $response->getStatusCode(), $response->getHeaders()];
+                },
+                function ($exception) {
+                    $response = $exception->getResponse();
+                    $statusCode = $response->getStatusCode();
+                    throw new ApiException(
+                        sprintf(
+                            '[%d] Error connecting to the API (%s)',
+                            $statusCode,
+                            $exception->getRequest()->getUri()
+                        ),
+                        $statusCode,
+                        $response->getHeaders(),
+                        (string) $response->getBody()
+                    );
+                }
+            );
+    }
+
+    /**
+     * Create request for operation 'catalogV3BulkUpsertEntries'
+     *
+     * @param  \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3 (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['catalogV3BulkUpsertEntries'] to see the possible values for this operation
+     *
+     * @throws InvalidArgumentException
+     * @return \GuzzleHttp\Psr7\Request
+     */
+    public function catalogV3BulkUpsertEntriesRequest(
+        \IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 $catalogBulkUpsertEntriesPayloadV3,
+        string $contentType = self::contentTypes['catalogV3BulkUpsertEntries'][0]
+    ): Request
+    {
+        // verify the required parameter 'catalogBulkUpsertEntriesPayloadV3' is set
+        if ($catalogBulkUpsertEntriesPayloadV3 === null || (is_array($catalogBulkUpsertEntriesPayloadV3) && count($catalogBulkUpsertEntriesPayloadV3) === 0)) {
+            throw new InvalidArgumentException(
+                'Missing the required parameter $catalogBulkUpsertEntriesPayloadV3 when calling catalogV3BulkUpsertEntries'
+            );
+        }
+
+        $resourcePath = '/v3/catalog_entries/actions/bulk_upsert';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $httpBody = '';
+        $multipart = false;
+
+
+
+
+
+        $headers = $this->headerSelector->selectHeaders(
+            ['application/json', ],
+            $contentType,
+            $multipart
+        );
+
+        // for model (json/xml)
+        if (isset($catalogBulkUpsertEntriesPayloadV3)) {
+            if (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the body
+                try {
+                    $httpBody = json_encode(ObjectSerializer::sanitizeForSerialization($catalogBulkUpsertEntriesPayloadV3), JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                $httpBody = $catalogBulkUpsertEntriesPayloadV3;
             }
         } elseif (count($formParams) > 0) {
             if ($multipart) {

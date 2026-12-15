@@ -373,6 +373,7 @@ class IncidentIo\Model\AuditLogTelemetryDataSourceCallerIdentitySharingChangedMe
 class IncidentIo\Model\AuditLogTelemetryDataSourcePassthroughChangedMetadataV2
 class IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2
 class IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2V2
+class IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV3V2
 class IncidentIo\Model\AuditLogTelemetryDataSourceRequestedMetadataV2
 class IncidentIo\Model\AuditLogTelemetryDataSourceToolAccessChangedMetadataV2
 class IncidentIo\Model\AuditLogTelemetryDataSourceToolOverridesChangedMetadataV2
@@ -841,6 +842,7 @@ class IncidentIo\Model\AuditLogsTelemetryDataSourcePassthroughChangedV2
 class IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV1
 class IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV2
 class IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV3
+class IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4
 class IncidentIo\Model\AuditLogsTelemetryDataSourceRequestedV1
 class IncidentIo\Model\AuditLogsTelemetryDataSourceRequestedV2
 class IncidentIo\Model\AuditLogsTelemetryDataSourceToolAccessChangedV1
@@ -888,6 +890,7 @@ class IncidentIo\Model\AuditLogsWorkflowTestedV1
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV1
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV2
 class IncidentIo\Model\AuditLogsWorkflowUpdatedV3
+class IncidentIo\Model\BulkUpsertEntryPayloadV3
 class IncidentIo\Model\CallRouteAllowedCallerV2
 class IncidentIo\Model\CallRouteOptionV2
 class IncidentIo\Model\CallRouteOptionV3
@@ -940,6 +943,7 @@ class IncidentIo\Model\CallTranscriptEntriesListResultV2
 class IncidentIo\Model\CallTranscriptEntryV2
 class IncidentIo\Model\CatalogBulkArchiveEntriesPayloadV3
 class IncidentIo\Model\CatalogBulkUpdateEntriesPayloadV3
+class IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3
 class IncidentIo\Model\CatalogCreateEntryPayloadV2
 class IncidentIo\Model\CatalogCreateEntryPayloadV3
 class IncidentIo\Model\CatalogCreateEntryResultV2
@@ -2806,6 +2810,7 @@ const IncidentIo\Model\AuditLogTelemetryDataSourceCallerIdentitySharingChangedMe
 const IncidentIo\Model\AuditLogTelemetryDataSourcePassthroughChangedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2V2::DISCRIMINATOR
+const IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV3V2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogTelemetryDataSourceRequestedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogTelemetryDataSourceToolAccessChangedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogTelemetryDataSourceToolOverridesChangedMetadataV2::DISCRIMINATOR
@@ -3274,6 +3279,7 @@ const IncidentIo\Model\AuditLogsTelemetryDataSourcePassthroughChangedV2::DISCRIM
 const IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV3::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsTelemetryDataSourceRequestedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsTelemetryDataSourceRequestedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsTelemetryDataSourceToolAccessChangedV1::DISCRIMINATOR
@@ -3321,6 +3327,7 @@ const IncidentIo\Model\AuditLogsWorkflowTestedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsWorkflowUpdatedV3::DISCRIMINATOR
+const IncidentIo\Model\BulkUpsertEntryPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CallRouteAllowedCallerV2::DISCRIMINATOR
 const IncidentIo\Model\CallRouteOptionV2::DIGIT__1
 const IncidentIo\Model\CallRouteOptionV2::DIGIT__2
@@ -3515,6 +3522,7 @@ const IncidentIo\Model\CallTranscriptEntryV2::MEDIUM_CALL_CHAT
 const IncidentIo\Model\CallTranscriptEntryV2::MEDIUM_SPOKEN
 const IncidentIo\Model\CatalogBulkArchiveEntriesPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CatalogBulkUpdateEntriesPayloadV3::DISCRIMINATOR
+const IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CatalogCreateEntryPayloadV2::DISCRIMINATOR
 const IncidentIo\Model\CatalogCreateEntryPayloadV3::DISCRIMINATOR
 const IncidentIo\Model\CatalogCreateEntryResultV2::DISCRIMINATOR
@@ -7985,6 +7993,11 @@ method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesAsync
 method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesAsyncWithHttpInfo
 method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesRequest
 method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesWithHttpInfo
+method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntries
+method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesAsync
+method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesAsyncWithHttpInfo
+method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesRequest
+method IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesWithHttpInfo
 method IncidentIo\Api\CatalogV3Api::catalogV3CreateEntry
 method IncidentIo\Api\CatalogV3Api::catalogV3CreateEntryAsync
 method IncidentIo\Api\CatalogV3Api::catalogV3CreateEntryAsyncWithHttpInfo
@@ -11372,6 +11385,16 @@ param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesRequest $catalogBul
 param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesRequest $contentType
 param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesWithHttpInfo $catalogBulkUpdateEntriesPayloadV3
 param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpdateEntriesWithHttpInfo $contentType
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntries $catalogBulkUpsertEntriesPayloadV3
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntries $contentType
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesAsync $catalogBulkUpsertEntriesPayloadV3
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesAsync $contentType
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesAsyncWithHttpInfo $catalogBulkUpsertEntriesPayloadV3
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesAsyncWithHttpInfo $contentType
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesRequest $catalogBulkUpsertEntriesPayloadV3
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesRequest $contentType
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesWithHttpInfo $catalogBulkUpsertEntriesPayloadV3
+param IncidentIo\Api\CatalogV3Api::catalogV3BulkUpsertEntriesWithHttpInfo $contentType
 param IncidentIo\Api\CatalogV3Api::catalogV3CreateEntry $catalogCreateEntryPayloadV3
 param IncidentIo\Api\CatalogV3Api::catalogV3CreateEntry $contentType
 param IncidentIo\Api\CatalogV3Api::catalogV3CreateEntryAsync $catalogCreateEntryPayloadV3
@@ -16418,6 +16441,10 @@ property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2V2 investi
 property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2V2 outcome
 property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2V2 surface
 property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV2V2 telemetryQueryId
+property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV3V2 investigationId
+property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV3V2 outcome
+property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV3V2 surface
+property IncidentIo\Model\AuditLogTelemetryDataSourceQueriedMetadataV3V2 telemetryQueryId
 property IncidentIo\Model\AuditLogTelemetryDataSourceRequestedMetadataV2 host
 property IncidentIo\Model\AuditLogTelemetryDataSourceRequestedMetadataV2 method
 property IncidentIo\Model\AuditLogTelemetryDataSourceRequestedMetadataV2 origin
@@ -19329,6 +19356,13 @@ property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV3 metadata
 property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV3 occurredAt
 property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV3 targets
 property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV3 version
+property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4 action
+property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4 actor
+property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4 context
+property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4 metadata
+property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4 occurredAt
+property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4 targets
+property IncidentIo\Model\AuditLogsTelemetryDataSourceQueriedV4 version
 property IncidentIo\Model\AuditLogsTelemetryDataSourceRequestedV1 action
 property IncidentIo\Model\AuditLogsTelemetryDataSourceRequestedV1 actor
 property IncidentIo\Model\AuditLogsTelemetryDataSourceRequestedV1 context
@@ -19635,6 +19669,11 @@ property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 metadata
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 occurredAt
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 targets
 property IncidentIo\Model\AuditLogsWorkflowUpdatedV3 version
+property IncidentIo\Model\BulkUpsertEntryPayloadV3 aliases
+property IncidentIo\Model\BulkUpsertEntryPayloadV3 attributeValues
+property IncidentIo\Model\BulkUpsertEntryPayloadV3 externalId
+property IncidentIo\Model\BulkUpsertEntryPayloadV3 name
+property IncidentIo\Model\BulkUpsertEntryPayloadV3 rank
 property IncidentIo\Model\CallRouteAllowedCallerV2 id
 property IncidentIo\Model\CallRouteAllowedCallerV2 name
 property IncidentIo\Model\CallRouteAllowedCallerV2 phoneNumber
@@ -19775,6 +19814,8 @@ property IncidentIo\Model\CatalogBulkArchiveEntriesPayloadV3 entryIds
 property IncidentIo\Model\CatalogBulkUpdateEntriesPayloadV3 catalogTypeId
 property IncidentIo\Model\CatalogBulkUpdateEntriesPayloadV3 entries
 property IncidentIo\Model\CatalogBulkUpdateEntriesPayloadV3 updateAttributes
+property IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 catalogTypeId
+property IncidentIo\Model\CatalogBulkUpsertEntriesPayloadV3 entries
 property IncidentIo\Model\CatalogCreateEntryPayloadV2 aliases
 property IncidentIo\Model\CatalogCreateEntryPayloadV2 attributeValues
 property IncidentIo\Model\CatalogCreateEntryPayloadV2 catalogTypeId

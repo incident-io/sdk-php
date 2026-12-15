@@ -373,6 +373,7 @@ src/Model/AuditLogTelemetryDataSourceCallerIdentitySharingChangedMetadataV2.php
 src/Model/AuditLogTelemetryDataSourcePassthroughChangedMetadataV2.php
 src/Model/AuditLogTelemetryDataSourceQueriedMetadataV2.php
 src/Model/AuditLogTelemetryDataSourceQueriedMetadataV2V2.php
+src/Model/AuditLogTelemetryDataSourceQueriedMetadataV3V2.php
 src/Model/AuditLogTelemetryDataSourceRequestedMetadataV2.php
 src/Model/AuditLogTelemetryDataSourceToolAccessChangedMetadataV2.php
 src/Model/AuditLogTelemetryDataSourceToolOverridesChangedMetadataV2.php
@@ -841,6 +842,7 @@ src/Model/AuditLogsTelemetryDataSourcePassthroughChangedV2.php
 src/Model/AuditLogsTelemetryDataSourceQueriedV1.php
 src/Model/AuditLogsTelemetryDataSourceQueriedV2.php
 src/Model/AuditLogsTelemetryDataSourceQueriedV3.php
+src/Model/AuditLogsTelemetryDataSourceQueriedV4.php
 src/Model/AuditLogsTelemetryDataSourceRequestedV1.php
 src/Model/AuditLogsTelemetryDataSourceRequestedV2.php
 src/Model/AuditLogsTelemetryDataSourceToolAccessChangedV1.php
@@ -888,6 +890,7 @@ src/Model/AuditLogsWorkflowTestedV1.php
 src/Model/AuditLogsWorkflowUpdatedV1.php
 src/Model/AuditLogsWorkflowUpdatedV2.php
 src/Model/AuditLogsWorkflowUpdatedV3.php
+src/Model/BulkUpsertEntryPayloadV3.php
 src/Model/CallRouteAllowedCallerV2.php
 src/Model/CallRouteOptionV2.php
 src/Model/CallRouteOptionV3.php
@@ -940,6 +943,7 @@ src/Model/CallTranscriptEntriesListResultV2.php
 src/Model/CallTranscriptEntryV2.php
 src/Model/CatalogBulkArchiveEntriesPayloadV3.php
 src/Model/CatalogBulkUpdateEntriesPayloadV3.php
+src/Model/CatalogBulkUpsertEntriesPayloadV3.php
 src/Model/CatalogCreateEntryPayloadV2.php
 src/Model/CatalogCreateEntryPayloadV3.php
 src/Model/CatalogCreateEntryResultV2.php
