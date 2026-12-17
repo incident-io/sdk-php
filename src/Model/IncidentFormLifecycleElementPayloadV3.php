@@ -296,6 +296,7 @@ class IncidentFormLifecycleElementPayloadV3 implements ModelInterface, ArrayAcce
     public const ELEMENT_TYPE_SLACK_CHANNEL = 'slack_channel';
     public const ELEMENT_TYPE_ANNOUNCE_RETRO_INCIDENT = 'announce_retro_incident';
     public const ELEMENT_TYPE_ENTER_POST_INCIDENT_FLOW = 'enter_post_incident_flow';
+    public const ELEMENT_TYPE_CREATE_RETRO_INCIDENT_CHANNEL = 'create_retro_incident_channel';
     public const ELEMENT_TYPE_INVESTIGATION_FEEDBACK = 'investigation_feedback';
     public const REQUIRED_IF_CHECK_ENGINE_CONFIG = 'check_engine_config';
     public const REQUIRED_IF_ALWAYS_REQUIRE = 'always_require';
@@ -327,6 +328,7 @@ class IncidentFormLifecycleElementPayloadV3 implements ModelInterface, ArrayAcce
             self::ELEMENT_TYPE_SLACK_CHANNEL,
             self::ELEMENT_TYPE_ANNOUNCE_RETRO_INCIDENT,
             self::ELEMENT_TYPE_ENTER_POST_INCIDENT_FLOW,
+            self::ELEMENT_TYPE_CREATE_RETRO_INCIDENT_CHANNEL,
             self::ELEMENT_TYPE_INVESTIGATION_FEEDBACK,
         ];
     }

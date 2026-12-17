@@ -115340,6 +115340,7 @@
               "slack_channel",
               "announce_retro_incident",
               "enter_post_incident_flow",
+              "create_retro_incident_channel",
               "investigation_feedback"
             ],
             "example": "name",
@@ -115573,6 +115574,7 @@
               "slack_channel",
               "announce_retro_incident",
               "enter_post_incident_flow",
+              "create_retro_incident_channel",
               "investigation_feedback"
             ],
             "example": "name",
