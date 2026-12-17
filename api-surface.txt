@@ -311,6 +311,7 @@ class IncidentIo\Model\AuditLogAccessGrantChangedMetadataV2
 class IncidentIo\Model\AuditLogAccessGrantSettingChangedMetadataV2
 class IncidentIo\Model\AuditLogActorMetadataV2
 class IncidentIo\Model\AuditLogActorV2
+class IncidentIo\Model\AuditLogAlertRuleChangedMetadataV2
 class IncidentIo\Model\AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2
 class IncidentIo\Model\AuditLogAnnouncementRuleMetadataV2
 class IncidentIo\Model\AuditLogCatalogAttributeUpdatedMetadataV2
@@ -425,8 +426,10 @@ class IncidentIo\Model\AuditLogsAlertRouteDeletedV2
 class IncidentIo\Model\AuditLogsAlertRouteUpdatedV1
 class IncidentIo\Model\AuditLogsAlertRouteUpdatedV2
 class IncidentIo\Model\AuditLogsAlertRuleCreatedV1
+class IncidentIo\Model\AuditLogsAlertRuleCreatedV2
 class IncidentIo\Model\AuditLogsAlertRuleDeletedV1
 class IncidentIo\Model\AuditLogsAlertRuleUpdatedV1
+class IncidentIo\Model\AuditLogsAlertRuleUpdatedV2
 class IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1
 class IncidentIo\Model\AuditLogsAlertSchemaUpdatedV2
 class IncidentIo\Model\AuditLogsAlertScrubbedV1
@@ -2640,6 +2643,7 @@ const IncidentIo\Model\AuditLogActorV2::TYPE_EXTERNAL_RESOURCE
 const IncidentIo\Model\AuditLogActorV2::TYPE_SYSTEM
 const IncidentIo\Model\AuditLogActorV2::TYPE_USER
 const IncidentIo\Model\AuditLogActorV2::TYPE_WORKFLOW
+const IncidentIo\Model\AuditLogAlertRuleChangedMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogAnnouncementRuleMetadataV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogCatalogAttributeUpdatedMetadataV2::DISCRIMINATOR
@@ -2862,8 +2866,10 @@ const IncidentIo\Model\AuditLogsAlertRouteDeletedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRouteUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRouteUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRuleCreatedV1::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertRuleCreatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRuleDeletedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertRuleUpdatedV1::DISCRIMINATOR
+const IncidentIo\Model\AuditLogsAlertRuleUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertSchemaUpdatedV2::DISCRIMINATOR
 const IncidentIo\Model\AuditLogsAlertScrubbedV1::DISCRIMINATOR
@@ -16173,6 +16179,7 @@ property IncidentIo\Model\AuditLogActorV2 id
 property IncidentIo\Model\AuditLogActorV2 metadata
 property IncidentIo\Model\AuditLogActorV2 name
 property IncidentIo\Model\AuditLogActorV2 type
+property IncidentIo\Model\AuditLogAlertRuleChangedMetadataV2 changed
 property IncidentIo\Model\AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2 afterOwningTeamIds
 property IncidentIo\Model\AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2 beforeOwningTeamIds
 property IncidentIo\Model\AuditLogAnnouncementRuleMetadataV2 afterOwningTeamIds
@@ -16732,6 +16739,13 @@ property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 context
 property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 occurredAt
 property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 targets
 property IncidentIo\Model\AuditLogsAlertRuleCreatedV1 version
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV2 action
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV2 actor
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV2 context
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV2 metadata
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV2 occurredAt
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV2 targets
+property IncidentIo\Model\AuditLogsAlertRuleCreatedV2 version
 property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 action
 property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 actor
 property IncidentIo\Model\AuditLogsAlertRuleDeletedV1 context
@@ -16744,6 +16758,13 @@ property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 context
 property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 occurredAt
 property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 targets
 property IncidentIo\Model\AuditLogsAlertRuleUpdatedV1 version
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV2 action
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV2 actor
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV2 context
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV2 metadata
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV2 occurredAt
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV2 targets
+property IncidentIo\Model\AuditLogsAlertRuleUpdatedV2 version
 property IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1 action
 property IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1 actor
 property IncidentIo\Model\AuditLogsAlertSchemaUpdatedV1 context

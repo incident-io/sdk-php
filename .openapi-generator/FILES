@@ -311,6 +311,7 @@ src/Model/AuditLogAccessGrantChangedMetadataV2.php
 src/Model/AuditLogAccessGrantSettingChangedMetadataV2.php
 src/Model/AuditLogActorMetadataV2.php
 src/Model/AuditLogActorV2.php
+src/Model/AuditLogAlertRuleChangedMetadataV2.php
 src/Model/AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2.php
 src/Model/AuditLogAnnouncementRuleMetadataV2.php
 src/Model/AuditLogCatalogAttributeUpdatedMetadataV2.php
@@ -425,8 +426,10 @@ src/Model/AuditLogsAlertRouteDeletedV2.php
 src/Model/AuditLogsAlertRouteUpdatedV1.php
 src/Model/AuditLogsAlertRouteUpdatedV2.php
 src/Model/AuditLogsAlertRuleCreatedV1.php
+src/Model/AuditLogsAlertRuleCreatedV2.php
 src/Model/AuditLogsAlertRuleDeletedV1.php
 src/Model/AuditLogsAlertRuleUpdatedV1.php
+src/Model/AuditLogsAlertRuleUpdatedV2.php
 src/Model/AuditLogsAlertSchemaUpdatedV1.php
 src/Model/AuditLogsAlertSchemaUpdatedV2.php
 src/Model/AuditLogsAlertScrubbedV1.php
