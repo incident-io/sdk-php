@@ -1830,6 +1830,7 @@ const IncidentIo\Model\APIKeyRoleV1::NAME_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\APIKeyRoleV1::NAME_CALL_TRANSCRIPTS_VIEWER
 const IncidentIo\Model\APIKeyRoleV1::NAME_CATALOG_EDITOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_CATALOG_VIEWER
+const IncidentIo\Model\APIKeyRoleV1::NAME_CODE_VIEWER
 const IncidentIo\Model\APIKeyRoleV1::NAME_CONNECTOR_TOOLS_USE
 const IncidentIo\Model\APIKeyRoleV1::NAME_DOCUMENTS_VIEWER
 const IncidentIo\Model\APIKeyRoleV1::NAME_ESCALATION_CREATOR
@@ -1903,6 +1904,7 @@ const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_CALL_TRANSCRIPTS_VIEWER
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_CATALOG_EDITOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_CATALOG_VIEWER
+const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_CODE_VIEWER
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_CONNECTOR_TOOLS_USE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_DOCUMENTS_VIEWER
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ESCALATION_CREATOR
@@ -1979,6 +1981,7 @@ const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_CALL_TRANSCRIPTS_VIEWER
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_CATALOG_EDITOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_CATALOG_VIEWER
+const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_CODE_VIEWER
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_CONNECTOR_TOOLS_USE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_DOCUMENTS_VIEWER
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ESCALATION_CREATOR
@@ -4611,6 +4614,7 @@ const IncidentIo\Model\IdentityV1::ROLES_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\IdentityV1::ROLES_CALL_TRANSCRIPTS_VIEWER
 const IncidentIo\Model\IdentityV1::ROLES_CATALOG_EDITOR
 const IncidentIo\Model\IdentityV1::ROLES_CATALOG_VIEWER
+const IncidentIo\Model\IdentityV1::ROLES_CODE_VIEWER
 const IncidentIo\Model\IdentityV1::ROLES_CONNECTOR_TOOLS_USE
 const IncidentIo\Model\IdentityV1::ROLES_DOCUMENTS_VIEWER
 const IncidentIo\Model\IdentityV1::ROLES_ESCALATION_CREATOR

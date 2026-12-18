@@ -116,7 +116,8 @@
               "incident_alerts_link",
               "post_incident_tasks_editor",
               "read_connector_tools_use",
-              "connector_tools_use"
+              "connector_tools_use",
+              "code_viewer"
             ],
             "example": "viewer",
             "type": "string",
@@ -402,7 +403,8 @@
                 "incident_alerts_link",
                 "post_incident_tasks_editor",
                 "read_connector_tools_use",
-                "connector_tools_use"
+                "connector_tools_use",
+                "code_viewer"
               ],
               "example": "viewer",
               "type": "string"
@@ -842,7 +844,8 @@
                 "incident_alerts_link",
                 "post_incident_tasks_editor",
                 "read_connector_tools_use",
-                "connector_tools_use"
+                "connector_tools_use",
+                "code_viewer"
               ],
               "example": "viewer",
               "type": "string"
@@ -112075,7 +112078,8 @@
                 "incident_alerts_link",
                 "post_incident_tasks_editor",
                 "read_connector_tools_use",
-                "connector_tools_use"
+                "connector_tools_use",
+                "code_viewer"
               ],
               "example": "viewer",
               "type": "string",

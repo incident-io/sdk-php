@@ -286,6 +286,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
     public const ROLES_POST_INCIDENT_TASKS_EDITOR = 'post_incident_tasks_editor';
     public const ROLES_READ_CONNECTOR_TOOLS_USE = 'read_connector_tools_use';
     public const ROLES_CONNECTOR_TOOLS_USE = 'connector_tools_use';
+    public const ROLES_CODE_VIEWER = 'code_viewer';
     public const TEAM_ROLES_CATALOG_EDITOR = 'catalog_editor';
     public const TEAM_ROLES_SCHEDULES_EDITOR = 'schedules_editor';
     public const TEAM_ROLES_SCHEDULES_READER = 'schedules_reader';
@@ -365,6 +366,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
             self::ROLES_POST_INCIDENT_TASKS_EDITOR,
             self::ROLES_READ_CONNECTOR_TOOLS_USE,
             self::ROLES_CONNECTOR_TOOLS_USE,
+            self::ROLES_CODE_VIEWER,
         ];
     }
 
