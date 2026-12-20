@@ -114910,6 +114910,7 @@
               "incident_call_participants_updated",
               "microsoft_teams_message",
               "microsoft_teams_announcement_reply",
+              "slack_declare_thread_message",
               "incident_call_transcript_message",
               "incident_call_transcript_summary_generated",
               "incident_call_transcript_key_moment_generated",

@@ -4736,6 +4736,7 @@ const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_ROLE_UPDATE
 const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_SCRIBE_ADDED
 const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_SCRIBE_REMOVED
 const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_SCRUB
+const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_SLACK_DECLARE_THREAD_MESSAGE
 const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_SLACK_IMAGE
 const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_SLACK_INFER_SENTRY
 const IncidentIo\Model\IncidentActivityLogEntryV2::TYPE_SLACK_MESSAGE

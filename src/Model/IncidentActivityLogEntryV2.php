@@ -296,6 +296,7 @@ class IncidentActivityLogEntryV2 implements ModelInterface, ArrayAccess, JsonSer
     public const TYPE_INCIDENT_CALL_PARTICIPANTS_UPDATED = 'incident_call_participants_updated';
     public const TYPE_MICROSOFT_TEAMS_MESSAGE = 'microsoft_teams_message';
     public const TYPE_MICROSOFT_TEAMS_ANNOUNCEMENT_REPLY = 'microsoft_teams_announcement_reply';
+    public const TYPE_SLACK_DECLARE_THREAD_MESSAGE = 'slack_declare_thread_message';
     public const TYPE_INCIDENT_CALL_TRANSCRIPT_MESSAGE = 'incident_call_transcript_message';
     public const TYPE_INCIDENT_CALL_TRANSCRIPT_SUMMARY_GENERATED = 'incident_call_transcript_summary_generated';
     public const TYPE_INCIDENT_CALL_TRANSCRIPT_KEY_MOMENT_GENERATED = 'incident_call_transcript_key_moment_generated';
@@ -369,6 +370,7 @@ class IncidentActivityLogEntryV2 implements ModelInterface, ArrayAccess, JsonSer
             self::TYPE_INCIDENT_CALL_PARTICIPANTS_UPDATED,
             self::TYPE_MICROSOFT_TEAMS_MESSAGE,
             self::TYPE_MICROSOFT_TEAMS_ANNOUNCEMENT_REPLY,
+            self::TYPE_SLACK_DECLARE_THREAD_MESSAGE,
             self::TYPE_INCIDENT_CALL_TRANSCRIPT_MESSAGE,
             self::TYPE_INCIDENT_CALL_TRANSCRIPT_SUMMARY_GENERATED,
             self::TYPE_INCIDENT_CALL_TRANSCRIPT_KEY_MOMENT_GENERATED,
