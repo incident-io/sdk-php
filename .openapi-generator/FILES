@@ -329,6 +329,7 @@ src/Model/AuditLogExtensionPluginCreatedMetadataV2.php
 src/Model/AuditLogExtensionPluginUpdatedMetadataV2.php
 src/Model/AuditLogHrisTimeOffPolicyUpdatedMetadataV2.php
 src/Model/AuditLogIPAllowlistUpdatedMetadataV2.php
+src/Model/AuditLogImpersonationOptOutSettingUpdatedMetadataV2.php
 src/Model/AuditLogIncidentSummaryConfigUpdatedMetadataV2.php
 src/Model/AuditLogIncidentTypeDefaultTeamsMetadataV2.php
 src/Model/AuditLogIncidentUpdateConfigUpdatedMetadataV2.php
@@ -548,6 +549,7 @@ src/Model/AuditLogsHrisTimeOffPolicyUpdatedV1.php
 src/Model/AuditLogsHrisTimeOffPolicyUpdatedV2.php
 src/Model/AuditLogsIPAllowlistUpdatedV1.php
 src/Model/AuditLogsIPAllowlistUpdatedV2.php
+src/Model/AuditLogsImpersonationOptOutSettingUpdatedV1.php
 src/Model/AuditLogsIncidentCallSettingUpdatedV1.php
 src/Model/AuditLogsIncidentCallSettingUpdatedV2.php
 src/Model/AuditLogsIncidentCallTranscriptionSessionDeletedV1.php
