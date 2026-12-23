@@ -950,7 +950,7 @@
         "type": "object"
       },
       "AccessGroupV2": {
-        "description": "An access group is a named group of users. Access grants give a group its\nprivileges, and every member of the group gets them.\n\nEvery organisation has base groups (Owner, Admin and Standard), which can be listed and\ngranted privileges but not changed or deleted. Membership is managed in the dashboard or\nthrough SCIM, not through this API.",
+        "description": "An access group is a named group of users. Access grants give a group its\npermissions, and every member of the group gets them.\n\nEvery organisation has base groups (Owner, Admin and Standard), which can be listed and\ngranted permissions but not changed or deleted. Membership is managed in the dashboard or\nthrough SCIM, not through this API.",
         "example": {
           "description": "Engineers who run the platform and its tooling",
           "id": "01FCNDV6P870EA6S7TK1DSYDG0",

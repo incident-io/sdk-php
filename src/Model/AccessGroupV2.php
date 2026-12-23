@@ -34,7 +34,7 @@ use IncidentIo\ObjectSerializer;
 /**
  * AccessGroupV2 Class Doc Comment
  *
- * @description An access group is a named group of users. Access grants give a group its privileges, and every member of the group gets them.  Every organisation has base groups (Owner, Admin and Standard), which can be listed and granted privileges but not changed or deleted. Membership is managed in the dashboard or through SCIM, not through this API.
+ * @description An access group is a named group of users. Access grants give a group its permissions, and every member of the group gets them.  Every organisation has base groups (Owner, Admin and Standard), which can be listed and granted permissions but not changed or deleted. Membership is managed in the dashboard or through SCIM, not through this API.
  * @package  IncidentIo
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
