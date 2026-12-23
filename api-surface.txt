@@ -1828,6 +1828,8 @@ const IncidentIo\Model\APIKeyActorV1::DISCRIMINATOR
 const IncidentIo\Model\APIKeyActorV2::DISCRIMINATOR
 const IncidentIo\Model\APIKeyRoleV1::DISCRIMINATOR
 const IncidentIo\Model\APIKeyRoleV1::NAME_ACCESS_CONTROL_MANAGE
+const IncidentIo\Model\APIKeyRoleV1::NAME_ACCESS_GRANTS_MANAGE
+const IncidentIo\Model\APIKeyRoleV1::NAME_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_ACT_ON_BEHALF_OF_USERS
 const IncidentIo\Model\APIKeyRoleV1::NAME_API_KEYS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_AUDIT_LOGS_VIEWER
@@ -1902,6 +1904,8 @@ const IncidentIo\Model\APIKeyTeamRoleV1::NAME_WORKFLOWS_EDITOR
 const IncidentIo\Model\APIKeyV1::DISCRIMINATOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::DISCRIMINATOR
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACCESS_CONTROL_MANAGE
+const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACCESS_GRANTS_MANAGE
+const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACT_ON_BEHALF_OF_USERS
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_API_KEYS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_AUDIT_LOGS_VIEWER
@@ -1979,6 +1983,8 @@ const IncidentIo\Model\APIKeysRotateResultV1::DISCRIMINATOR
 const IncidentIo\Model\APIKeysShowResultV1::DISCRIMINATOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::DISCRIMINATOR
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACCESS_CONTROL_MANAGE
+const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACCESS_GRANTS_MANAGE
+const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACT_ON_BEHALF_OF_USERS
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_API_KEYS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_AUDIT_LOGS_VIEWER
@@ -4616,6 +4622,8 @@ const IncidentIo\Model\IPRangeV1::DISCRIMINATOR
 const IncidentIo\Model\IdentityTeamV1::DISCRIMINATOR
 const IncidentIo\Model\IdentityV1::DISCRIMINATOR
 const IncidentIo\Model\IdentityV1::ROLES_ACCESS_CONTROL_MANAGE
+const IncidentIo\Model\IdentityV1::ROLES_ACCESS_GRANTS_MANAGE
+const IncidentIo\Model\IdentityV1::ROLES_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_ACT_ON_BEHALF_OF_USERS
 const IncidentIo\Model\IdentityV1::ROLES_API_KEYS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_AUDIT_LOGS_VIEWER

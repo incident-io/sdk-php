@@ -263,6 +263,8 @@ class APIKeyRoleV1 implements ModelInterface, ArrayAccess, JsonSerializable
     public const NAME_USER_SESSIONS_REVOKE = 'user_sessions_revoke';
     public const NAME_USERS_VIEWER = 'users_viewer';
     public const NAME_ACCESS_CONTROL_MANAGE = 'access_control_manage';
+    public const NAME_ACCESS_GROUPS_MANAGE = 'access_groups_manage';
+    public const NAME_ACCESS_GRANTS_MANAGE = 'access_grants_manage';
     public const NAME_AUDIT_LOGS_VIEWER = 'audit_logs_viewer';
     public const NAME_INCIDENT_ALERTS_LINK = 'incident_alerts_link';
     public const NAME_POST_INCIDENT_TASKS_EDITOR = 'post_incident_tasks_editor';
@@ -329,6 +331,8 @@ class APIKeyRoleV1 implements ModelInterface, ArrayAccess, JsonSerializable
             self::NAME_USER_SESSIONS_REVOKE,
             self::NAME_USERS_VIEWER,
             self::NAME_ACCESS_CONTROL_MANAGE,
+            self::NAME_ACCESS_GROUPS_MANAGE,
+            self::NAME_ACCESS_GRANTS_MANAGE,
             self::NAME_AUDIT_LOGS_VIEWER,
             self::NAME_INCIDENT_ALERTS_LINK,
             self::NAME_POST_INCIDENT_TASKS_EDITOR,
