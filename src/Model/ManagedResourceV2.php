@@ -235,6 +235,7 @@ class ManagedResourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
     public const MANAGED_BY_EXTERNAL = 'external';
     public const RESOURCE_TYPE_ACCESS_GRANT = 'access_grant';
     public const RESOURCE_TYPE_ACCESS_GROUP = 'access_group';
+    public const RESOURCE_TYPE_AGENT_PRINCIPAL = 'agent_principal';
     public const RESOURCE_TYPE_ALERT_GROUPING_PREFERENCE = 'alert_grouping_preference';
     public const RESOURCE_TYPE_ALERT_ROUTE = 'alert_route';
     public const RESOURCE_TYPE_ALERT_RULE = 'alert_rule';
@@ -280,6 +281,7 @@ class ManagedResourceV2 implements ModelInterface, ArrayAccess, JsonSerializable
         return [
             self::RESOURCE_TYPE_ACCESS_GRANT,
             self::RESOURCE_TYPE_ACCESS_GROUP,
+            self::RESOURCE_TYPE_AGENT_PRINCIPAL,
             self::RESOURCE_TYPE_ALERT_GROUPING_PREFERENCE,
             self::RESOURCE_TYPE_ALERT_ROUTE,
             self::RESOURCE_TYPE_ALERT_RULE,

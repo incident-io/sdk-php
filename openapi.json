@@ -129883,6 +129883,7 @@
             "enum": [
               "access_grant",
               "access_group",
+              "agent_principal",
               "alert_grouping_preference",
               "alert_route",
               "alert_rule",
@@ -129952,6 +129953,7 @@
             "enum": [
               "access_grant",
               "access_group",
+              "agent_principal",
               "alert_grouping_preference",
               "alert_route",
               "alert_rule",
