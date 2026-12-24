@@ -1831,6 +1831,7 @@ const IncidentIo\Model\APIKeyRoleV1::NAME_ACCESS_CONTROL_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_ACCESS_GRANTS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_ACT_ON_BEHALF_OF_USERS
+const IncidentIo\Model\APIKeyRoleV1::NAME_AGENT_PRINCIPALS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_API_KEYS_MANAGE
 const IncidentIo\Model\APIKeyRoleV1::NAME_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\APIKeyRoleV1::NAME_CALL_TRANSCRIPTS_VIEWER
@@ -1907,6 +1908,7 @@ const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACCESS_CONTROL_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACCESS_GRANTS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_ACT_ON_BEHALF_OF_USERS
+const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_AGENT_PRINCIPALS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_API_KEYS_MANAGE
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\APIKeysCreatePayloadV1::ROLE_NAMES_CALL_TRANSCRIPTS_VIEWER
@@ -1986,6 +1988,7 @@ const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACCESS_CONTROL_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACCESS_GRANTS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_ACT_ON_BEHALF_OF_USERS
+const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_AGENT_PRINCIPALS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_API_KEYS_MANAGE
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\APIKeysUpdatePayloadV1::ROLE_NAMES_CALL_TRANSCRIPTS_VIEWER
@@ -4625,6 +4628,7 @@ const IncidentIo\Model\IdentityV1::ROLES_ACCESS_CONTROL_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_ACCESS_GRANTS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_ACCESS_GROUPS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_ACT_ON_BEHALF_OF_USERS
+const IncidentIo\Model\IdentityV1::ROLES_AGENT_PRINCIPALS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_API_KEYS_MANAGE
 const IncidentIo\Model\IdentityV1::ROLES_AUDIT_LOGS_VIEWER
 const IncidentIo\Model\IdentityV1::ROLES_CALL_TRANSCRIPTS_VIEWER

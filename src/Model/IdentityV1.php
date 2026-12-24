@@ -283,6 +283,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
     public const ROLES_ACCESS_CONTROL_MANAGE = 'access_control_manage';
     public const ROLES_ACCESS_GROUPS_MANAGE = 'access_groups_manage';
     public const ROLES_ACCESS_GRANTS_MANAGE = 'access_grants_manage';
+    public const ROLES_AGENT_PRINCIPALS_MANAGE = 'agent_principals_manage';
     public const ROLES_AUDIT_LOGS_VIEWER = 'audit_logs_viewer';
     public const ROLES_INCIDENT_ALERTS_LINK = 'incident_alerts_link';
     public const ROLES_POST_INCIDENT_TASKS_EDITOR = 'post_incident_tasks_editor';
@@ -365,6 +366,7 @@ class IdentityV1 implements ModelInterface, ArrayAccess, JsonSerializable
             self::ROLES_ACCESS_CONTROL_MANAGE,
             self::ROLES_ACCESS_GROUPS_MANAGE,
             self::ROLES_ACCESS_GRANTS_MANAGE,
+            self::ROLES_AGENT_PRINCIPALS_MANAGE,
             self::ROLES_AUDIT_LOGS_VIEWER,
             self::ROLES_INCIDENT_ALERTS_LINK,
             self::ROLES_POST_INCIDENT_TASKS_EDITOR,
