@@ -147262,6 +147262,72 @@
         },
         "type": "object"
       },
+      "StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2": {
+        "example": {
+          "incident_ids": [
+            "01FDAG4SAP5TYPT98WGR2N7W91"
+          ]
+        },
+        "properties": {
+          "incident_ids": {
+            "description": "IDs of the incidents to link",
+            "example": [
+              "01FDAG4SAP5TYPT98WGR2N7W91"
+            ],
+            "items": {
+              "example": "abc123",
+              "type": "string"
+            },
+            "maxItems": 25,
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "incident_ids"
+        ],
+        "type": "object"
+      },
+      "StatusPagesLinkIncidentsToStatusPageIncidentResultV2": {
+        "example": {
+          "status_page_incident": {
+            "component_impacts": [
+              {
+                "component_id": "01GW7P4ES31Q6V1ZQH321T0GJN",
+                "component_status": "degraded_performance",
+                "end_at": "2021-08-17T13:28:57.801578Z",
+                "start_at": "2021-08-17T13:28:57.801578Z"
+              }
+            ],
+            "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "incident_status": "investigating",
+            "name": "Elevated API latency",
+            "published_at": "2021-08-17T13:28:57.801578Z",
+            "status_page_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+            "updates": [
+              {
+                "component_statuses": [
+                  {
+                    "component_id": "01FCNDV6P870EA6S7TK1DSYDG2",
+                    "component_status": "operational"
+                  }
+                ],
+                "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                "incident_status": "investigating",
+                "message": "abc123",
+                "published_at": "2021-08-17T13:28:57.801578Z",
+                "status_page_incident_id": "01FCNDV6P870EA6S7TK1DSYDG1"
+              }
+            ]
+          }
+        },
+        "properties": {
+          "status_page_incident": {
+            "$ref": "#/components/schemas/StatusPageIncidentV2"
+          }
+        },
+        "type": "object"
+      },
       "StatusPagesListResponseIncidentsResultV1": {
         "example": {
           "incidents": [
@@ -233835,6 +233901,239 @@
         ],
         "x-display-name": "Update",
         "x-docs-display-name": "Update",
+        "x-docs-group-name": "Status Page Incidents V2",
+        "x-docs-resource-type": "StatusPageIncidentV2",
+        "x-mint": {
+          "content": "🔑 Requires the `status_pages.publish` scope."
+        },
+        "x-rbac-scopes": [
+          "status_pages.publish"
+        ]
+      }
+    },
+    "/v2/status_page_incidents/{status_page_incident_id}/actions/link_incidents": {
+      "post": {
+        "description": "Link incidents to a status page incident.\n\nEach linked incident's channel gets a message saying the status page incident is linked. Linking an incident that's already linked does nothing.\n\nLinking an incident that was merged into another incident links that other incident too.\n\nThis endpoint requires an API key with the \"Create status page incidents, status page maintenance windows, and publish status page updates\" scope.",
+        "operationId": "Status Pages V2#LinkIncidentsToStatusPageIncident",
+        "parameters": [
+          {
+            "description": "ID of the status page incident",
+            "example": "01FCNDV6P870EA6S7TK1DSYDG1",
+            "in": "path",
+            "name": "status_page_incident_id",
+            "required": true,
+            "schema": {
+              "description": "ID of the status page incident",
+              "example": "01FCNDV6P870EA6S7TK1DSYDG1",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": {
+                "incident_ids": [
+                  "01FDAG4SAP5TYPT98WGR2N7W91"
+                ]
+              },
+              "schema": {
+                "$ref": "#/components/schemas/StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "status_page_incident": {
+                    "component_impacts": [
+                      {
+                        "component_id": "01GW7P4ES31Q6V1ZQH321T0GJN",
+                        "component_status": "degraded_performance",
+                        "end_at": "2021-08-17T13:28:57.801578Z",
+                        "start_at": "2021-08-17T13:28:57.801578Z"
+                      }
+                    ],
+                    "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "incident_status": "investigating",
+                    "name": "Elevated API latency",
+                    "published_at": "2021-08-17T13:28:57.801578Z",
+                    "status_page_id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                    "updates": [
+                      {
+                        "component_statuses": [
+                          {
+                            "component_id": "01FCNDV6P870EA6S7TK1DSYDG2",
+                            "component_status": "operational"
+                          }
+                        ],
+                        "id": "01FCNDV6P870EA6S7TK1DSYDG0",
+                        "incident_status": "investigating",
+                        "message": "abc123",
+                        "published_at": "2021-08-17T13:28:57.801578Z",
+                        "status_page_incident_id": "01FCNDV6P870EA6S7TK1DSYDG1"
+                      }
+                    ]
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/StatusPagesLinkIncidentsToStatusPageIncidentResultV2"
+                }
+              }
+            },
+            "description": "OK response."
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "invalid_request_error: There was a problem with the request, like a missing header or querying a resource that doesn't exist."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "authentication_error: Authentication failed."
+          },
+          "402": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "payment_required: The organisation has no credits left for this feature."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "resource_forbidden: Access to this resource is forbidden for the authenticated user."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "not_found: The referenced resource could not be found."
+          },
+          "405": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "method_not_allowed: The endpoint does not support this operation for the specified resource."
+          },
+          "406": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "not_acceptable: Requested a media type this endpoint does not support."
+          },
+          "408": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "request_timeout: The request took too long to process.\n\nclient_timeout: The request was cancelled by the client."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "conflict: Request conflicted with current state of the resource, likely a concurrent update."
+          },
+          "412": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "precondition_failed: A required condition hasn't been met."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "payload_too_large: The request payload is too large."
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "validation_error: A required field was not provided, or the provided data was invalid."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "too_many_requests: Too many requests hit the API too quickly. We recommend an exponential backoff of your requests.\n\nrate_limit_reached: The rate limit associated with this resource or API key has been exceeded. Try again later."
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "api_error: Something went wrong and has been reported internally."
+          }
+        },
+        "summary": "LinkIncidentsToStatusPageIncident Status Pages V2",
+        "tags": [
+          "Status Pages V2"
+        ],
+        "x-display-name": "Link incidents",
+        "x-docs-display-name": "Link incidents",
         "x-docs-group-name": "Status Page Incidents V2",
         "x-docs-resource-type": "StatusPageIncidentV2",
         "x-mint": {
