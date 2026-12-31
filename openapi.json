@@ -146738,6 +146738,7 @@
             }
           ],
           "idempotency_key": "alert-12345-abcde",
+          "incident_id": "01FDAG4SAP5TYPT98WGR2N7W91",
           "incident_status": "investigating",
           "message": "We are currently investigating reports of elevated error rates affecting our API.",
           "name": "Elevated API latency",
@@ -146761,6 +146762,11 @@
           "idempotency_key": {
             "description": "A unique key to de-duplicate requests. If you send a request with an idempotency_key that was already used, the original response will be returned.",
             "example": "alert-12345-abcde",
+            "type": "string"
+          },
+          "incident_id": {
+            "description": "ID of an incident to link to this status page incident.",
+            "example": "01FDAG4SAP5TYPT98WGR2N7W91",
             "type": "string"
           },
           "incident_status": {
@@ -233184,6 +233190,7 @@
                   }
                 ],
                 "idempotency_key": "alert-12345-abcde",
+                "incident_id": "01FDAG4SAP5TYPT98WGR2N7W91",
                 "incident_status": "investigating",
                 "message": "We are currently investigating reports of elevated error rates affecting our API.",
                 "name": "Elevated API latency",

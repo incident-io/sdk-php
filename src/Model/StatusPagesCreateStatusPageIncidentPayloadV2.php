@@ -58,6 +58,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
     protected static array $openAPITypes = [
         'componentStatuses' => '\IncidentIo\Model\StatusPageIncidentAffectedComponentV2[]',
         'idempotencyKey' => 'string',
+        'incidentId' => 'string',
         'incidentStatus' => 'string',
         'message' => 'string',
         'name' => 'string',
@@ -73,6 +74,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
     protected static array $openAPIFormats = [
         'componentStatuses' => null,
         'idempotencyKey' => null,
+        'incidentId' => null,
         'incidentStatus' => null,
         'message' => null,
         'name' => null,
@@ -88,6 +90,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
     protected static array $openAPINullables = [
         'componentStatuses' => false,
         'idempotencyKey' => false,
+        'incidentId' => false,
         'incidentStatus' => false,
         'message' => false,
         'name' => false,
@@ -173,6 +176,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
     protected static array $attributeMap = [
         'componentStatuses' => 'component_statuses',
         'idempotencyKey' => 'idempotency_key',
+        'incidentId' => 'incident_id',
         'incidentStatus' => 'incident_status',
         'message' => 'message',
         'name' => 'name',
@@ -188,6 +192,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
     protected static array $setters = [
         'componentStatuses' => 'setComponentStatuses',
         'idempotencyKey' => 'setIdempotencyKey',
+        'incidentId' => 'setIncidentId',
         'incidentStatus' => 'setIncidentStatus',
         'message' => 'setMessage',
         'name' => 'setName',
@@ -203,6 +208,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
     protected static array $getters = [
         'componentStatuses' => 'getComponentStatuses',
         'idempotencyKey' => 'getIdempotencyKey',
+        'incidentId' => 'getIncidentId',
         'incidentStatus' => 'getIncidentStatus',
         'message' => 'getMessage',
         'name' => 'getName',
@@ -278,6 +284,7 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
     {
         $this->setIfExists('componentStatuses', $data ?? [], null);
         $this->setIfExists('idempotencyKey', $data ?? [], null);
+        $this->setIfExists('incidentId', $data ?? [], null);
         $this->setIfExists('incidentStatus', $data ?? [], null);
         $this->setIfExists('message', $data ?? [], null);
         $this->setIfExists('name', $data ?? [], null);
@@ -398,6 +405,33 @@ class StatusPagesCreateStatusPageIncidentPayloadV2 implements ModelInterface, Ar
             throw new InvalidArgumentException('non-nullable idempotencyKey cannot be null');
         }
         $this->container['idempotencyKey'] = $idempotencyKey;
+
+        return $this;
+    }
+
+    /**
+     * Gets incidentId
+     *
+     * @return string|null
+     */
+    public function getIncidentId(): ?string
+    {
+        return $this->container['incidentId'];
+    }
+
+    /**
+     * Sets incidentId
+     *
+     * @param string|null $incidentId ID of an incident to link to this status page incident.
+     *
+     * @return $this
+     */
+    public function setIncidentId(?string $incidentId): static
+    {
+        if (is_null($incidentId)) {
+            throw new InvalidArgumentException('non-nullable incidentId cannot be null');
+        }
+        $this->container['incidentId'] = $incidentId;
 
         return $this;
     }
